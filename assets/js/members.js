@@ -29,6 +29,15 @@ export function safeNext(next) {
   return typeof next === "string" && next.startsWith("/") && !next.startsWith("//") ? next : "/field-guide";
 }
 
+/* The link source saved by site.js, or "direct". */
+function signupSource() {
+  try {
+    const held = JSON.parse(localStorage.getItem("gg_src") || "null");
+    if (held && /^[a-z0-9-]{1,40}$/.test(held.s) && Date.now() - held.t < 30 * 864e5) return held.s;
+  } catch (e) {}
+  return "direct";
+}
+
 export async function sendLink(email, { ageConfirmed, wantsNote, next }) {
   const sb = await client();
   if (!sb) return { off: true };
@@ -39,7 +48,7 @@ export async function sendLink(email, { ageConfirmed, wantsNote, next }) {
     options: {
       emailRedirectTo: redirect.toString(),
       shouldCreateUser: true,
-      data: { age_13_confirmed: Boolean(ageConfirmed), wants_monthly_note: Boolean(wantsNote) }
+      data: { age_13_confirmed: Boolean(ageConfirmed), wants_monthly_note: Boolean(wantsNote), signup_source: signupSource() }
     }
   });
   return { error };

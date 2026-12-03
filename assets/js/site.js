@@ -1,3 +1,16 @@
+/* Remember where a visitor came from (the utm_source on the link they followed: member-note,
+   substack, ...), so a Field Guide account created later records it. First touch wins, kept 30 days,
+   in this browser only. Nothing is sent anywhere unless the person creates an account. */
+(() => {
+  try {
+    const src = new URLSearchParams(location.search).get("utm_source");
+    if (!src || !/^[a-z0-9-]{1,40}$/.test(src)) return;
+    const held = JSON.parse(localStorage.getItem("gg_src") || "null");
+    if (held && Date.now() - held.t < 30 * 864e5) return;
+    localStorage.setItem("gg_src", JSON.stringify({ s: src, t: Date.now() }));
+  } catch (e) { /* storage blocked: the account records "direct" */ }
+})();
+
 (() => {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
