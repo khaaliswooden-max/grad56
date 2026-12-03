@@ -1,8 +1,8 @@
-# Transcription check: Kokoro v1.0 am_michael render (speed 1.0), transcribed with faster-whisper small.en (Nov 26, 2026), compared word by word with module-10-narration.txt.
+# Transcription check: Kokoro v1.0 am_michael render (speed 1.0), transcribed with faster-whisper small.en (Dec 3, 2026), compared word by word with module-10-narration.txt.
 # duration 27.4 min; mean_volume: -20.0 dB; max_volume: -1.0 dB
-# Every difference is digits vs. words, a homophone or near-homophone, a dropped plural or possessive, a compound split or joined, a spelled-out acronym, or a surname. No sentence was skipped or added.
+# Re-rendered Dec 3, 2026 from the corrected script (S.B. 6 scope: customers connecting at transmission voltage, not "75 megawatts or more"). The corrected sentence was heard as written. Every difference below is digits vs. words, a homophone or near-homophone, a dropped plural or possessive, a compound split or joined, a spelled-out acronym, or a surname. No sentence was skipped or added.
 
-ref words 4088 diff words 274 WER~ 6.70 %
+ref words 4081 diff words 275 WER~ 6.74 %
 replace: SCRIPT[ten] HEARD[10]
 replace: SCRIPT[reasoned] HEARD[reason]
 replace: SCRIPT[and] HEARD[in]
@@ -107,22 +107,22 @@ replace: SCRIPT[five] HEARD[5]
 replace: SCRIPT[one] HEARD[1]
 replace: SCRIPT[seven] HEARD[7]
 replace: SCRIPT[six] HEARD[6]
-replace: SCRIPT[seventy five] HEARD[75]
 replace: SCRIPT[thirty one twenty twenty five] HEARD[31 2025]
 replace: SCRIPT[twenty four] HEARD[24]
 replace: SCRIPT[twenty twenty five] HEARD[2025]
 replace: SCRIPT[named] HEARD[name]
-replace: SCRIPT[will] HEARD[well]
 replace: SCRIPT[ongaro] HEARD[on garo]
 replace: SCRIPT[twenty fourteen] HEARD[2014]
 replace: SCRIPT[p r] HEARD[pr]
 replace: SCRIPT[twenty twenty six] HEARD[2026]
+replace: SCRIPT[sabin] HEARD[saban]
 replace: SCRIPT[twenty twenty six] HEARD[2026]
 replace: SCRIPT[twenty thousand] HEARD[20 000]
 replace: SCRIPT[ten] HEARD[10]
 delete: SCRIPT[dollar] HEARD[]
+replace: SCRIPT[sabin] HEARD[saban]
 replace: SCRIPT[p r] HEARD[pr]
 replace: SCRIPT[eight percent] HEARD[8]
 replace: SCRIPT[nondisclosure] HEARD[non disclosure]
 replace: SCRIPT[ten] HEARD[10]
-replace: SCRIPT[getruralamericadone] HEARD[getralamericadone]
+replace: SCRIPT[getruralamericadone com] HEARD[getra ralamericadone calm]
