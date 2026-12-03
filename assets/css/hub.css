@@ -70,6 +70,8 @@
 .hub-card__meta .tag { margin-left: 0; vertical-align: 0; }
 .hub-card__e { color: var(--muted); font-size: 15px; }
 .hub-card__e cite { font-style: normal; color: var(--ink); }
+/* Links inside a card note (e.g. "Corrected") sit above the card-wide title link so they can be clicked. */
+.hub-card__e a { position: relative; z-index: 1; text-decoration: underline; text-underline-offset: 3px; }
 .hub-card__ask { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 15px; }
 .hub-card__ask b { font-weight: 500; }
 .hub-status { margin-top: 20px; font-size: 15px; color: var(--muted); }
@@ -147,16 +149,9 @@ a.hub-mod__t:hover { text-decoration-color: var(--ink); }
 .crules li + li { margin-top: 8px; }
 .crules b { font-weight: 500; color: var(--ink); }
 
-/* Five nav links plus a button crowd the bar on tablets: tighten, then drop the button. */
-@media (min-width: 761px) and (max-width: 1100px) {
-  .hub .nav__links { gap: 18px; }
-  .hub .nav__inner { column-gap: 16px; }
-}
-@media (min-width: 761px) and (max-width: 940px) {
-  .hub .nav__cta { display: none; }
-  .hub .nav__inner { grid-template-columns: auto 1fr; }
-  .hub .nav__links { justify-self: end; }
-  .hub .nav__logo img { height: 22px; }
+/* The nav collapses to the menu button below 1100px (site.css); menu links need a 44px target. */
+@media (max-width: 1100px) {
+  .nav.is-open .nav__links a { min-height: 44px; }
 }
 @media (max-width: 980px) {
   .hub-steps, .hub-cards, .hub-kitgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -172,8 +167,6 @@ a.hub-mod__t:hover { text-decoration-color: var(--ink); }
   .clog dl { grid-template-columns: 1fr; gap: 6px; }
   .clog dd { margin-bottom: 10px; }
   .clog dd + dd { grid-column: 1; }
-  /* Menu links need a 44px target on a phone */
-  .nav.is-open .nav__links a { min-height: 44px; }
 }
 @media print {
   .hub-bar { display: none; }

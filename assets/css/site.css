@@ -392,15 +392,8 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 .reveal.is-in { opacity: 1; transform: none; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 980px) {
-  .split, .notes-head { grid-template-columns: 1fr; }
-  .stage { position: relative; top: 0; }
-  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .principles { grid-template-columns: 1fr; }
-  .principle { min-height: 220px; }
-  .footer__top { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 760px) {
+/* Nav collapses to the menu button below 1100px: with five or more links it ran into the logo between 761 and ~1100px. */
+@media (max-width: 1100px) {
   .nav__inner { grid-template-columns: 1fr auto; }
   .nav__links { display: none; }
   .nav__logo img { height: 22px; }
@@ -412,6 +405,16 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
   .nav__cta .btn { display: none; }
   .nav__toggle { display: inline-flex; all: unset; cursor: pointer; width: 40px; height: 40px; display: grid; place-items: center; }
   .nav__toggle span { width: 20px; height: 1.5px; background: var(--ink); display: block; box-shadow: 0 6px 0 var(--ink); transform: translateY(-3px); }
+}
+@media (max-width: 980px) {
+  .split, .notes-head { grid-template-columns: 1fr; }
+  .stage { position: relative; top: 0; }
+  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principles { grid-template-columns: 1fr; }
+  .principle { min-height: 220px; }
+  .footer__top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
   .hero { margin: 0 6px; min-height: calc(100svh - 70px); }
   .hero__sub { position: static; margin-top: 8px; }
   .hero { justify-content: center; padding-bottom: 32px; }
