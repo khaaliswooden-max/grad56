@@ -97,3 +97,5 @@ replace: SCRIPT[grain's] HEARD[grains]
 replace: SCRIPT[fault's] HEARD[faults]
 replace: SCRIPT[one] HEARD[1]
 replace: SCRIPT[right] HEARD[write]
+
+# Dec 3, 2026: the land-share clause ("covering about three-quarters of the land") was removed from paragraph 47 at Khaalis's decision. Only that sentence was re-rendered (Kokoro v1.0 am_michael, speed 1.0) and spliced in at 16:27.7, located by cross-correlation (r = 0.98) and level-matched to the original; the rest of the audio is the Nov 26 render. Not re-transcribed (no Whisper in that environment). New length 18:37.
