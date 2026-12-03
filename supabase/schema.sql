@@ -36,8 +36,11 @@ create table if not exists public.members (
   created_at          timestamptz not null default now(),
   age_13_confirmed    boolean not null default false,
   wants_monthly_note  boolean not null default false,
-  role                text check (role in ('official', 'coop', 'resident', 'hospital', 'farm', 'student', 'other'))
+  role                text check (role in ('official', 'coop', 'resident', 'hospital', 'farm', 'student', 'other')),
+  signup_source       text not null default 'direct'
 );
+-- Where an account came from (the utm_source on the link that brought the person in: member-note, substack, ...). Used for the Q1 gate.
+alter table public.members add column if not exists signup_source text not null default 'direct';
 alter table public.members enable row level security;
 drop policy if exists "members read own row" on public.members;
 create policy "members read own row" on public.members for select using (id = auth.uid());
@@ -53,11 +56,14 @@ begin
   if coalesce((new.raw_user_meta_data ->> 'age_13_confirmed')::boolean, false) is not true then
     raise exception 'age_13_confirmed is required to create an account';
   end if;
-  insert into public.members (id, age_13_confirmed, wants_monthly_note)
+  insert into public.members (id, age_13_confirmed, wants_monthly_note, signup_source)
   values (
     new.id,
     coalesce((new.raw_user_meta_data ->> 'age_13_confirmed')::boolean, false),
-    coalesce((new.raw_user_meta_data ->> 'wants_monthly_note')::boolean, false)
+    coalesce((new.raw_user_meta_data ->> 'wants_monthly_note')::boolean, false),
+    -- Only short lowercase tags are kept; anything else is recorded as 'direct'.
+    case when (new.raw_user_meta_data ->> 'signup_source') ~ '^[a-z0-9-]{1,40}$'
+         then new.raw_user_meta_data ->> 'signup_source' else 'direct' end
   )
   on conflict (id) do nothing;
   return new;
