@@ -1,8 +1,8 @@
-# Transcription check: Kokoro v1.0 am_michael render (speed 1.0), transcribed with faster-whisper small.en (Nov 26, 2026), compared word by word with the script.
-# Duration 17.1 min. mean_volume: -20.0 dB max_volume: -1.0 dB
-# One round. Every difference is digits vs. words, a split compound or spelled-out initials (pipefitters, G I, W Y P R), a homophone or near-homophone (halls/hauls, two/too, plant/plan, "at its" heard as "added", Loudoun heard as "lowdown"), a dropped article, or a contraction. No content word was skipped or added. Note for a human re-record: Loudoun is said LOUD-un.
+# Transcription check: Kokoro v1.0 am_michael render (speed 1.0), transcribed with faster-whisper small.en (Dec 03, 2026), compared word by word with the script.
+# Duration 17.2 min. mean_volume: -20.0 dB max_volume: -1.0 dB
+# Re-rendered Dec 3, 2026 from the script as corrected by HQ (Loudoun County: tax on data center equipment, about 29% of local tax revenue, fiscal 2024). One round. The corrected passage was heard word for word, including "Loudoun". Every difference is digits vs. words, a split compound or spelled-out initials (pipefitters, G I, W Y P R), a homophone or near-homophone (halls/hauls, two/too, plant/plan, "at its" heard as "added"), a dropped article, a dropped "dollars" where the transcriber wrote a $ sign, or a contraction. No content word was skipped or added.
 
-ref words 2543 diff words 122 WER~ 4.80 %
+ref words 2556 diff words 127 WER~ 4.97 %
 replace: SCRIPT[eight] HEARD[8]
 replace: SCRIPT[pipefitters] HEARD[pipe fitters]
 replace: SCRIPT[eighteen] HEARD[18]
@@ -51,7 +51,8 @@ replace: SCRIPT[twenty one hundred] HEARD[2 100]
 replace: SCRIPT[fourteen] HEARD[14]
 replace: SCRIPT[first twenty twenty seven] HEARD[1st 2027]
 replace: SCRIPT[w y p r] HEARD[wypr]
-replace: SCRIPT[loudoun] HEARD[lowdown]
+replace: SCRIPT[twenty nine percent] HEARD[29]
+replace: SCRIPT[twenty twenty four] HEARD[2024]
 replace: SCRIPT[eighty percent] HEARD[80]
 replace: SCRIPT[thirty five] HEARD[35]
 replace: SCRIPT[theyre] HEARD[they are]
