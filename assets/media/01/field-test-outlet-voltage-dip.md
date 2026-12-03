@@ -1,6 +1,8 @@
 # Field Test 01: Outlet voltage dip when the microwave starts
 
-Module 1, *The Wire to Your Porch*. Khaalis films; about 4 to 5 minutes finished. Horizontal 1920×1080 for the module page and YouTube; a vertical 1080×1920 cut of shots 4–7 for Shorts and Facebook.
+Module 1, *The Wire to Your Porch*.
+
+**How the published video was made.** Nothing was filmed. The video is a Try-It walkthrough presented by Earl, an AI character, built with the Grid & Grain video kit (V5, Dec 2026; https://youtu.be/4a-5m_zF2Nc, embedded on the module page). Any number on screen is labelled "Example, not a measurement." The shot list, log, and script below are kept as the guide for a reader who runs the test at home; where they say "Khaalis," read "you." A real reading would only be published as a Data Test with its meter, device, and date.
 
 ## Safety and rules (read before filming)
 
