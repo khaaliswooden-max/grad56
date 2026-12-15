@@ -72,6 +72,8 @@
 <main>
   <section class="hero on-dark" aria-labelledby="hero-title">
     <div class="hero__scene" aria-hidden="true">
+      <video class="hero__reel" muted loop playsinline preload="none" tabindex="-1"></video>
+      <div class="hero__scrim"></div>
       <canvas class="hero__stars" data-stars="56"></canvas>
       <div class="hero__glow"></div>
       <svg class="hero__field" data-field viewBox="0 0 1600 500" preserveAspectRatio="none"></svg>
@@ -386,6 +388,19 @@
 </footer>
 
 <script src="/assets/js/site.js" defer></script>
+<script>
+  /* Hero reel: drawn scenes of working rural America, silent loop. Skipped for reduced motion and Save-Data (poster only). */
+  (function () {
+    var v = document.querySelector(".hero__reel"); if (!v) return;
+    var hero = v.closest(".hero"), small = matchMedia("(max-width: 760px)").matches, tag = small ? "v" : "h";
+    v.poster = "/assets/media/reel/working-ground-loop-" + tag + ".jpg";
+    hero.classList.add("has-reel");
+    var calm = matchMedia("(prefers-reduced-motion: reduce)").matches || (navigator.connection && navigator.connection.saveData);
+    if (calm) return;
+    v.src = "/assets/media/reel/working-ground-loop-" + tag + ".mp4";
+    var p = v.play(); if (p && p.catch) p.catch(function () {});
+  })();
+</script>
 <script type="module">
   import { markNav } from "/assets/js/members.js";
   markNav();

@@ -147,6 +147,12 @@ h1, h2, h3, h4 { margin: 0; font-weight: 400; }
 }
 .hero__scene { position: absolute; inset: 0; z-index: -1; }
 .hero__stars, .hero__field { position: absolute; left: 0; width: 100%; }
+.hero__reel { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; filter: saturate(.75); }
+.hero__scrim { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease;
+  background: radial-gradient(70% 60% at 50% 48%, rgba(7, 13, 23, .82) 0%, rgba(7, 13, 23, .64) 60%, rgba(7, 13, 23, .74) 100%); }
+.hero.has-reel .hero__reel { opacity: .9; }
+.hero.has-reel .hero__scrim { opacity: 1; }
+.hero.has-reel .hero__stars { opacity: 0; }
 .hero__stars { top: 0; height: 62%; }
 .hero__field {
   bottom: 0; height: 48%;
