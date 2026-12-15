@@ -1,0 +1,149 @@
+/* Professional pass (Dec 2026). Loads last on every page.
+   Aim: a reference tool people use every day, not a brochure.
+   Square corners, one text size per job, no decorative motion, denser lists,
+   tables where the content is a table. Overrides only; remove this file to roll back. */
+
+:root {
+  --radius: 3px;
+  --pro-r: 3px;
+  --row: 14px;
+}
+
+/* ---------- Motion: nothing moves unless the person moves it ---------- */
+html { scroll-behavior: auto; }
+/* .reveal is now a no-op: the scroll-in animation was removed. */
+.btn span { transition: none; }
+.btn span + span { display: none; }
+.btn:hover span:first-child { transform: none; }
+.nav__links a::after { display: none; }
+.nav__links a:hover { color: var(--red); }
+.nav__links a[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--ink); }
+.fam:hover, .pillar:hover { transform: none; }
+.hub-card:hover, .hub-kit--open:hover, .related a:hover { border-color: var(--ink); }
+
+/* ---------- Corners ---------- */
+.btn, .subscribe input, .hub-search__field, .hub-search .btn, .hub-chips a, .hub-tab,
+.hub-step, .hub-card, .hub-card__q a::after, .hub-kit, .hub-kit__t a::after, .hub-mod, .hub-earl, .hub-earl__go, .hub-earl__go i,
+.fam, .org, .verdict-box, .evidence li, .critics, .related a, .related div, .checklist li, .tally,
+.qa__item, .earl__card, .talk__item, .ai-badge, .form input, .form select, .form button { border-radius: var(--pro-r); }
+
+/* ---------- Type: smaller display, same families ---------- */
+.display { font-size: clamp(32px, 3.6vw, 44px); line-height: 1.1; letter-spacing: -0.02em; }
+.headline { font-size: clamp(28px, 3vw, 38px); line-height: 1.12; letter-spacing: -0.02em; }
+.hub-h { font-size: clamp(24px, 2.4vw, 30px); }
+.claim { font-size: clamp(28px, 3vw, 38px); }
+.eyebrow::before { border-radius: 0; width: 6px; height: 6px; }
+
+/* ---------- Nav: thin, always ruled ---------- */
+.nav { background: var(--white); backdrop-filter: none; -webkit-backdrop-filter: none; border-bottom-color: var(--rule); }
+.nav__inner { height: 56px; }
+.nav__links { gap: 22px; }
+.nav__links a { font-size: 14px; }
+.btn { height: 36px; padding: 0 14px; font-size: 14px; }
+
+/* ---------- Section rhythm ---------- */
+.section { padding: clamp(48px, 6vw, 72px) 0; }
+.section--tight { padding: clamp(36px, 4.5vw, 56px) 0; }
+.hub-band { padding: clamp(40px, 5vw, 64px) 0; }
+.hub-hero, .guide-hero, .page-hero { padding: clamp(36px, 5vw, 64px) 0 clamp(28px, 4vw, 44px); }
+.footer { padding: 48px 0 28px; }
+.footer__bottom { margin-top: 40px; }
+
+/* ---------- Home: console header ---------- */
+.console { background: var(--ink); color: var(--paper); border-bottom: 1px solid var(--night); }
+.console__inner { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 72px); align-items: end; padding-top: clamp(40px, 5vw, 64px); padding-bottom: clamp(36px, 4.5vw, 56px); }
+.console .eyebrow { color: var(--muted-dark); }
+.console .eyebrow::before { background: var(--red-bright); }
+.console__h { margin-top: 14px; font-family: var(--serif); font-size: clamp(30px, 3.4vw, 42px); line-height: 1.1; letter-spacing: -0.02em; max-width: 22ch; }
+.console__sub { margin-top: 14px; color: #C3CAD6; max-width: 58ch; font-size: 16px; }
+.lookup label { display: block; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted-dark); margin-bottom: 10px; }
+.lookup__row { display: flex; gap: 8px; }
+.lookup input { flex: 1; min-width: 0; height: 44px; padding: 0 14px; border-radius: var(--pro-r); border: 1px solid var(--rule-dark); background: rgba(246,244,239,.06); color: var(--paper); font: 400 16px/1 var(--sans); }
+.lookup input::placeholder { color: var(--muted-dark); }
+.lookup input:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
+.lookup .btn { height: 44px; cursor: pointer; background: var(--paper); color: var(--ink); }
+.lookup__note { display: block; margin-top: 10px; font-size: 13px; color: var(--muted-dark); }
+kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px solid currentColor; border-radius: 2px; opacity: .85; }
+
+/* ---------- Section heads ---------- */
+.sec-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 8px clamp(28px, 5vw, 72px); align-items: baseline; margin-bottom: 20px; }
+.sec-h { font-family: var(--sans); font-weight: 500; font-size: 20px; letter-spacing: -0.01em; }
+.sec-sub { color: var(--muted); font-size: 15px; max-width: 64ch; }
+.about__text p { font-size: 16px; color: #2A3445; max-width: 68ch; }
+.about__text p + p { margin-top: 12px; color: var(--muted); }
+#field-notes .subscribe { margin-top: 0; }
+#field-notes .subscribe__note a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Data tables ---------- */
+.dtable { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--white); border: 1px solid var(--rule); }
+.dtable th, .dtable td { text-align: left; vertical-align: top; padding: var(--row) 16px; border-bottom: 1px solid var(--rule); }
+.dtable thead th { font-family: var(--mono); font-weight: 400; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); background: var(--paper); padding-top: 10px; padding-bottom: 10px; }
+.dtable tbody th { font-weight: 500; white-space: nowrap; }
+.dtable tbody tr:last-child th, .dtable tbody tr:last-child td { border-bottom: 0; }
+.dtable tbody tr:hover { background: #FAF9F6; }
+.dtable a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rule); }
+.dtable a:hover { text-decoration-color: var(--ink); }
+.dtable td:last-child { color: var(--muted); }
+.section--paper .dtable thead th { background: var(--paper-2); }
+
+/* Ownership section on the home page: same frame as the tables */
+#trust .split { align-items: start; }
+#trust .lede { font-size: 20px; }
+.org { background: var(--white); border: 1px solid var(--rule); }
+
+/* ---------- Grid & Grain hub: Straight Talk as a table ---------- */
+.hub-cols { display: none; }
+@media (min-width: 981px) {
+  .hub-cols { display: grid; grid-template-columns: 68px minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1.35fr); gap: 0 20px; margin-top: 24px; padding: 10px 16px; background: var(--paper); border: 1px solid var(--rule); border-bottom: 0;
+    font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .hub-cards { margin-top: 0; grid-template-columns: 1fr; gap: 0; border: 1px solid var(--rule); }
+  .hub-cards > li + li .hub-card { border-top: 1px solid var(--rule); }
+  .hub-card { display: grid; grid-template-columns: 68px minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1.6fr) minmax(0, 1.35fr); gap: 0 20px; align-items: start; padding: 16px; border: 0; border-radius: 0; height: auto; }
+  .hub-card:hover { background: #FAF9F6; }
+  .hub-card__n { grid-column: 1; grid-row: 1 / span 2; padding-top: 3px; }
+  .hub-card__q { grid-column: 2; font-size: 18px; line-height: 1.3; }
+  .hub-card__meta { grid-column: 3; grid-row: 1; flex-direction: column; align-items: flex-start; gap: 6px; }
+  .hub-card__e { grid-column: 4; grid-row: 1; font-size: 14px; }
+  .hub-card__ask { grid-column: 5; grid-row: 1; margin-top: 0; padding-top: 0; border-top: 0; font-size: 14px; }
+  .hub-card__ask b { display: none; }
+}
+.hub-card__q { font-style: normal; }
+.hub-step__t, .hub-kit__t { font-size: 20px; }
+.hub-mod { min-height: 84px; }
+.hub-chips a { min-height: 36px; }
+.hub-tab { min-height: 40px; }
+.hub-earl__go { min-height: 48px; }
+
+/* ---------- Libraries: Straight Talk, County Kits, Field Guide lists ---------- */
+.stlist a { padding: 14px 0; gap: 16px; }
+.stlist__q { font-size: 19px; font-style: normal; }
+.stlist__s { font-size: 14px; margin-top: 4px; }
+.kitlist li { padding: 14px 0; }
+.kitlist__t { font-size: 19px; }
+.kitlist__d { font-size: 14px; }
+.mlist__t { font-size: 19px; }
+
+/* Reading pages keep their measure; headings step down a size. */
+.read h2 { font-size: clamp(24px, 2.4vw, 30px); margin-top: 44px; }
+
+/* ---------- Ask Earl ---------- */
+.earl__card { aspect-ratio: auto; min-height: 0; }
+.earl__name { font-size: clamp(32px, 3.4vw, 44px); }
+.qa__q { font-size: 19px; }
+
+@media (max-width: 980px) {
+  .console__inner, .sec-head { grid-template-columns: 1fr; }
+  .dtable thead { display: none; }
+  .dtable, .dtable tbody, .dtable tr, .dtable th, .dtable td { display: block; width: 100%; }
+  .dtable tr { padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+  .dtable tbody tr:last-child { border-bottom: 0; }
+  .dtable th, .dtable td { padding: 2px 0; border: 0; }
+  .dtable tbody th { white-space: normal; font-size: 16px; }
+}
+@media (max-width: 760px) {
+  .lookup__row { flex-wrap: wrap; }
+  .lookup .btn { flex: 1 0 100%; }
+}
+@media print {
+  .console, .lookup { display: none; }
+}
