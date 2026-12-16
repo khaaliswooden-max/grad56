@@ -1,0 +1,13 @@
+# Proposed Rural Ontology schema v0.2 additions for R56 (extends grad-ops/ontology/schema-v0.yaml).
+objects:
+  vendor:             {keys: [public_id], props: [legal_name, sector, public_id_kind], public_id_kinds: [eia_utility_id, fcc_frn, cms_ccn, comptroller_agreement, sos_file_number]}
+  commitment:         {props: [metric, unit, promised_value, promised_on, due_on, kind, source_url], links: [made_by, to_county, checked_by]}
+  metric_observation: {props: [metric, period, value, tier, source_id, suppressed], links: [of_county, of_vendor]}
+  peer_cohort:        {props: [rule, rule_version, member_count], links: [has_member]}
+links:
+  made_by:     {from: commitment, to: vendor}
+  to_county:   {from: commitment, to: county}
+  checked_by:  {from: commitment, to: outcome}
+  of_county:   {from: metric_observation, to: county}
+  of_vendor:   {from: metric_observation, to: vendor}
+  has_member:  {from: peer_cohort, to: [county, vendor]}

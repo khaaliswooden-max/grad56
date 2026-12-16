@@ -1,0 +1,27 @@
+# One row = one dated, sourced promise by a vendor to a community.
+# Maps to the Rural Ontology: a row is an `assumption` (metric, expected_value, horizon)
+# underlying a `decision` or `proposal`; the delivered value is an `outcome` that `checks` it.
+version: 0.1.0
+fields:
+  commitment_id:   {type: string, rule: "c-<county fips>-<yyyymmdd>-<n>"}
+  county_fips:     {type: string, required: true}
+  vendor:          {type: string, required: true, note: "legal name as it appears in the source document"}
+  vendor_id:       {type: string, note: "public id where one exists: EIA utility id, FCC FRN, CMS CCN, Comptroller agreement number"}
+  sector:          {type: enum, values: [broadband, electric, health, large_project, other]}
+  kind:            {type: enum, values: [grant_buildout, jeti_agreement, chapter_313, abatement, contract, tariff, pledge]}
+  metric:          {type: string, example: "locations passed at 100/20 Mbps"}
+  unit:            {type: string}
+  promised_value:  {type: number, required: true}
+  promised_on:     {type: date, required: true}
+  due_on:          {type: date, required: true}
+  source_url:      {type: url, required: true}
+  source_tier:     {type: enum, values: [verified, reported]}
+  delivered_value: {type: number, note: "blank until checked"}
+  checked_on:      {type: date}
+  check_source_url: {type: url}
+  status:          {type: enum, values: [open, kept, missed, partial, withdrawn], derived: true}
+  supersedes:      {type: string, note: "commitment_id of the row this amends"}
+scoring:
+  kept:    "delivered_value >= promised_value (or <= for caps, e.g. water use) on or before due_on"
+  partial: "delivered at least 80% of promised_value by due_on"
+  vendor_score: "kept / (kept + partial + missed), over promises due in the last 5 years; shown with the count"
