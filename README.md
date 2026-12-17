@@ -4,7 +4,8 @@ Static site for **Get Rural America Done** (@GetRural56Done), the parent company
 
 - No build step. Plain HTML, CSS, and JS; deploys on Vercel as a static site.
 - `assets/css/pro.css` — loads last on every page: square corners, no decorative motion, denser lists and tables. Delete its `<link>` lines to roll the professional pass back.
-- `index.html` — home page. `brand.html` — logo downloads, palette, type (served at `/brand`).
+- **Navigation:** five tabs (Tools, Field Guide, Straight Talk, Family, About). The `<header class="nav">` in every page is generated: edit `tools/nav.py`, then run `python3 tools/nav.py` (and `--check` to verify). New pages get the nav by running it once.
+- `index.html` — home page. `about.html` — who we are, ownership, conflict list, corrections, contact. `brand.html` — logo downloads, palette, type (served at `/brand`).
 - `assets/brand/` — the Furrow & Star mark and wordmark lockups (outlined SVG, no font dependency) plus social avatar PNGs.
 - `assets/fonts/` — self-hosted Newsreader and Geist (SIL Open Font License).
 
