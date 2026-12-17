@@ -1,0 +1,43 @@
+# Every source R56 uses. status: in_use | written | planned | blocked
+# Each download is logged with url, retrieval date and sha256 in data/source-archive.jsonl.
+ookla-fixed-tiles:
+  name: Ookla for Good open data, fixed network performance tiles
+  url: https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=fixed/
+  license: CC BY-NC-SA 4.0 (attribution required; non-commercial)
+  vintage: quarterly, 2019 Q1 onward
+  status: in_use
+us-atlas-counties-2017:
+  name: us-atlas 3.0.1, Census cartographic county boundaries 2017, 1:10m
+  url: https://www.npmjs.com/package/us-atlas
+  status: retired (used before the Census host was reachable; kept as a fallback)
+census-tiger-2023:
+  name: Census TIGER/Line county boundaries 2023
+  url: https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip
+  status: in_use
+ers-rucc-2023:
+  name: USDA ERS Rural-Urban Continuum Codes 2023
+  url: https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv
+  page: https://www.ers.usda.gov/data-products/rural-urban-continuum-codes
+  status: in_use
+census-pep:
+  name: Census Population Estimates Program, county totals (vintage 2025)
+  url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv
+  status: in_use
+  note: the Census Data API (api.census.gov) now requires a key; PEP files need none
+eia-861:
+  name: EIA Form EIA-861 annual electric utility data (Reliability, Service Territory)
+  url: https://www.eia.gov/electricity/data/eia861/
+  vintage: 2021-2025 parsed; 2019-2020 layout differs
+  status: in_use
+fcc-bdc:
+  name: FCC Broadband Data Collection, fixed availability by provider
+  url: https://broadbandmap.fcc.gov/data-download
+  status: planned (phase 2; the download API needs an FCC account token)
+cms-pos:
+  name: CMS Provider of Services file (hospital service lines)
+  url: https://data.cms.gov/
+  status: planned (phase 2)
+tx-comptroller-jeti:
+  name: Texas Comptroller JETI and Chapter 313 agreement reports
+  url: https://comptroller.texas.gov/
+  status: planned (phase 2, Commitment Ledger)

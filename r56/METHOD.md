@@ -1,0 +1,79 @@
+# R56 benchmark: method v0
+
+R56 is GRAD's open benchmark of how vendors perform in the rural communities they serve: broadband providers, electric utilities, hospitals and their vendors, and large-project developers. The method, code and public scores are open. Anyone can recompute a public score from the public files listed in `sources.yaml`.
+
+Version 0, December 2026. Draft until method v1 is published with Rural Ontology schema v1 (target 2027-03-31).
+
+## Three layers, one time axis
+
+| Layer | Question | Scored? |
+| --- | --- | --- |
+| Context | Who is served? | No. It sets each county's peer cohort |
+| Performance | What was delivered? | Percentile in cohort, plus trend |
+| Commitment | What was promised, and was it kept? | Share of due promises kept on time |
+
+Time: past values are backfilled to the earliest comparable public release; present values update annually, or quarterly where the source allows; the future is scored through the Commitment Ledger, and through recorded forecasts, once their dates arrive.
+
+## Peer cohorts
+
+A county is compared only with counties like it. Cohort = USDA ERS Rural-Urban Continuum Code 2023 (codes 1-9) x Census region. R56 treats RUCC 4-9 (nonmetro) as rural. Metro cohorts are computed as a reference.
+
+Utilities are compared with peer utilities: same ownership type (cooperative, municipal, investor-owned, and so on) and the same customer-count band.
+
+## Metric admission tests
+
+A metric enters R56 only if all six hold:
+
+1. The vendor controls it.
+2. It comes from a public file, or from a vendor submission that can be audited.
+3. It resolves to a county.
+4. It is comparable year over year.
+5. It is hard to game.
+6. A resident would feel it.
+
+## Evidence tiers
+
+Every value carries its source id, retrieval date and a tier, following the Rural Ontology provenance rule:
+
+- **verified**: computed directly from a public file;
+- **reported**: submitted by a vendor, with documentation;
+- **estimated**: modeled, for example a utility value allocated to a county.
+
+## Scores
+
+- **Percentile in cohort** (0-100, 100 = best): rank among non-suppressed counties in the same cohort and period, direction set per metric (lower latency and fewer outage minutes are better). A county in a region cohort of fewer than 15 counties (Puerto Rico, the Island Areas, some Northeast codes) is ranked against every county nationwide with the same RUCC code; its cohort label ends in `-US`.
+- **1-year change**: against the same quarter or year one year earlier.
+- **Change since base**: against the same quarter or year of the first year on record.
+- **No composite score** in v0. A composite hides trade-offs and invites method disputes before the benchmark has a track record. A grade may come after two full cycles.
+
+## Small numbers
+
+A county-period below the minimum sample (100 speed tests for broadband) is published as suppressed, with no values and no rank.
+
+## v0 metrics
+
+| Sector | Metric | Source | Tier | Status |
+| --- | --- | --- | --- | --- |
+| Broadband | Measured mean download, upload, latency; share of tests at 100/20 Mbps or better (all providers combined) | Ookla open data, fixed tiles, quarterly since 2019 Q1 | verified | Built |
+| Electric | SAIDI and SAIFI with and without major event days, by utility, ranked against peer utilities | EIA-861, 2021-2025 | verified (utility), listed by county | Built |
+| Broadband | Locations served at 100/20 by provider | FCC Broadband Data Collection | verified | Phase 2 (needs FCC API access) |
+| Health | Service lines kept vs closed; operating margin trend | CMS Provider of Services; CMS cost reports | verified | Phase 2 |
+| Large projects | Jobs and taxable value promised vs delivered | Texas Comptroller JETI and Chapter 313 reports | verified | Phase 2, into the Commitment Ledger |
+
+## Independence rules
+
+1. Open, versioned method. Changes are logged in this file with a version number.
+2. No one buys a score. Vendors may pay for private analytics, never for a rating, badge or placement.
+3. Scores are computed by code. A score changes only when a source file or a submission changes.
+4. Right of reply: a vendor sees its public score 14 days before release and may file a correction with evidence. Corrections and rejections are logged.
+5. A buyer council (county, hospital, cooperative and state-program members) reviews the method once a year. Vendors comment; buyers decide.
+6. RuralSim and TrueCounty data enters public scores only as aggregates, and only under the Rural Ontology's county-consent rule.
+
+## Known limits of v0
+
+- County boundaries are Census TIGER/Line 2023, matching RUCC 2023 (Connecticut is counted by its nine planning regions).
+- EIA-861 lists utilities by county name. 218 of 59,279 utility-county rows (0.4%) do not match a 2023 county, mostly Connecticut's old counties and Alaska's old census areas; those rows are left unmatched rather than guessed.
+- EIA-861 2019-2020 files use a different layout and are not yet parsed.
+- Rural Texas under RUCC 2023 is 168 counties. GRAD adopted 168 as its working number on 2026-12-17, replacing the Texas Comptroller's 174 (Fiscal Notes, Aug 2023), which used the earlier metro delineation.
+- Ookla data comes from people who choose to run a speed test. It measures delivered speed well and coverage poorly; coverage comes from the FCC data in phase 2.
+- Ookla tile values are means, not medians, and are weighted by test count.
