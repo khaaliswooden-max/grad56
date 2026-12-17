@@ -55,6 +55,7 @@
       <img src="/assets/brand/wordmark-horizontal-light.svg" alt="Get Rural America Done" width="300" height="26">
     </a>
     <ul class="nav__links" id="nav-links">
+      <li><a href="/r56">R56 Benchmark</a></li>
       <li><a href="/grid-and-grain">Grid &amp; Grain</a></li>
       <li><a href="/straight-talk">Straight Talk</a></li>
       <li><a href="/kits">County Kits</a></li>
@@ -77,7 +78,16 @@
         <h1 class="console__h" id="home-title">Knowledge and open tools for rural decisions.</h1>
         <p class="console__sub">For county officials, co-op members, and rural hospital teams deciding on infrastructure, energy, and public services, across all 56 U.S. states and territories. Every claim graded. Every funder published.</p>
       </div>
-      <form class="lookup" role="search" action="/grid-and-grain#straight-talk" method="get">
+      <div>
+      <form class="lookup" role="search" action="/r56" method="get">
+        <label for="home-county">Look up a rural Texas county</label>
+        <div class="lookup__row">
+          <input id="home-county" name="county" type="search" placeholder="Anderson" autocomplete="off" maxlength="60">
+          <button class="btn btn--solid" type="submit"><span>R56 scorecard</span><span>R56 scorecard</span></button>
+        </div>
+        <span class="lookup__note">Broadband, electric, hospital and promise scores for the 168 rural Texas counties, from the <a href="/r56" style="color:inherit;text-decoration:underline">R56 benchmark</a>.</span>
+      </form>
+      <form class="lookup" role="search" action="/grid-and-grain#straight-talk" method="get" style="margin-top:28px">
         <label for="home-q">Look up a claim</label>
         <div class="lookup__row">
           <input id="home-q" name="q" type="search" placeholder="&ldquo;It will raise my power bill&rdquo;" autocomplete="off" maxlength="120">
@@ -85,6 +95,7 @@
         </div>
         <span class="lookup__note">Searches the graded Straight Talk library. Press <kbd>/</kbd> on any page with a search box to jump to it.</span>
       </form>
+      </div>
     </div>
   </section>
 
@@ -97,11 +108,11 @@
       <table class="dtable">
         <thead><tr><th scope="col">Tool</th><th scope="col">Use it to</th><th scope="col">Format</th></tr></thead>
         <tbody>
+          <tr><th scope="row"><a href="/r56">R56 benchmark</a></th><td>See how broadband providers, electric utilities, and hospitals perform in a rural Texas county, against peer counties, and what vendors promised.</td><td>168 county scorecards, run by GRAD</td></tr>
           <tr><th scope="row"><a href="/straight-talk">Straight Talk</a></th><td>Check a claim you heard against the evidence, with its verdict, grade, and what to ask for in writing.</td><td>12 graded entries</td></tr>
           <tr><th scope="row"><a href="/kits">County Kits</a></th><td>Hold a draft ordinance, tariff, or agreement against a checklist and see what it leaves out.</td><td>One page each, printable</td></tr>
           <tr><th scope="row"><a href="/field-guide">Field Guide</a></th><td>Learn one decision a month, from plain English to graduate depth, with a five-question self-check.</td><td>12 modules</td></tr>
           <tr><th scope="row"><a href="/earl">Ask Earl</a></th><td>Ask a plain question about power, chips, or data centers. Answers come only from the graded library.</td><td>AI character</td></tr>
-          <tr><th scope="row"><a href="/r56">R56 benchmark</a></th><td>See how broadband providers, electric utilities, and hospitals perform in a rural Texas county, against peer counties, and what vendors promised.</td><td>168 county scorecards, run by GRAD</td></tr>
           <tr><th scope="row"><a href="/corrections">Corrections log</a></th><td>See every error we fixed, the original wording, and the date.</td><td>Fixed within 48 hours</td></tr>
           <tr><th scope="row"><a href="/conflicts">Conflict list</a></th><td>Check every funder and data partner in the family, with exact amounts.</td><td>Updated on change</td></tr>
         </tbody>
