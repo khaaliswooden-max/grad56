@@ -4,7 +4,7 @@
 
 Latest period: 2026Q3. Generated 2026-12-17.
 
-Vendor view: [Texas electric utilities](utilities.md).
+Vendor views: [Texas electric utilities](utilities.md) · [rural Texas hospitals](hospitals.md) · [promises made in rural Texas](commitments.md).
 
 | County | RUCC 2023 | Population | Download, Mbps | Download percentile in cohort |
 | --- | --- | --- | --- | --- |

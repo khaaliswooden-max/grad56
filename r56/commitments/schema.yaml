@@ -1,7 +1,7 @@
 # One row = one dated, sourced promise by a vendor to a community.
 # Maps to the Rural Ontology: a row is an `assumption` (metric, expected_value, horizon)
 # underlying a `decision` or `proposal`; the delivered value is an `outcome` that `checks` it.
-version: 0.1.0
+version: 0.2.0
 fields:
   commitment_id:   {type: string, rule: "c-<county fips>-<yyyymmdd>-<n>"}
   county_fips:     {type: string, required: true}
@@ -21,6 +21,7 @@ fields:
   check_source_url: {type: url}
   status:          {type: enum, values: [open, kept, missed, partial, withdrawn], derived: true}
   supersedes:      {type: string, note: "commitment_id of the row this amends"}
+  note:            {type: string, note: "context, e.g. eligibility category or the other counties a project spans"}
 scoring:
   kept:    "delivered_value >= promised_value (or <= for caps, e.g. water use) on or before due_on"
   partial: "delivered at least 80% of promised_value by due_on"

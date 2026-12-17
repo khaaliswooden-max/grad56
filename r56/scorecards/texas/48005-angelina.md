@@ -13,6 +13,29 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 14.9 | 62 | -6.9 | -11.3 |
 | Tests at 100/20 Mbps or better | 76% | 29 | +7 pts | +33 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 76% | 5 | +16 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 16% | 5 | -14 pts |
+| Fiber to the home | 52% | 33 | +21 pts |
+| Gigabit available (1,000/100) | 52% | 24 | +21 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Fidium Holdings, LLC | 61% |
+| Optimum Communications | 60% |
+| T-Mobile USA, Inc. | 60% |
+| AT&T Inc. | 34% |
+| Verizon Communications Inc. | 16% |
+| Charter Communications | 13% |
+| Uniti Group Inc. | 12% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.
@@ -24,8 +47,23 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Jasper-Newton Elec Coop, Inc | Cooperative | 697.3 | 2 | -814.5 | 5.90 | 1 | IEEE 1366 |
 | Houston County Elec Coop Inc | Cooperative | 194.8 | 38 | -34.2 | 2.45 | 23 | other |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Chi St Lukes Health Memorial Lufkin (Lufkin) | Acute Care Hospitals | Yes | 2 | 17 | 2 |
+| Oceans Behavioral Hospital Of Lufkin Llc (Lufkin) | Psychiatric | No | not rated | — | 0 |
+| Woodland Heights Medical Center (Lufkin) | Acute Care Hospitals | Yes | 3 | 44 | 1 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Azalea Springs Solar Park LLC | chapter 313 | 3 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
+| Azalea Springs Solar Park LLC | chapter 313 | $199,421,053 qualified investment proposed in the application | 2025-01-01 | $2,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

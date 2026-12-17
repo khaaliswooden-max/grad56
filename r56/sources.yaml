@@ -31,13 +31,22 @@ eia-861:
   status: in_use
 fcc-bdc:
   name: FCC Broadband Data Collection, fixed availability by provider
-  url: https://broadbandmap.fcc.gov/data-download
-  status: planned (phase 2; the download API needs an FCC account token)
-cms-pos:
-  name: CMS Provider of Services file (hospital service lines)
-  url: https://data.cms.gov/
-  status: planned (phase 2)
+  url: https://broadbandmap.fcc.gov/api/public/map (files "Summary by Geography Type - Other Geographies", fixed; "Provider Summary by Geography Type"; "Provider List")
+  vintage: every availability release from 2022-12-31 (2022-06-30 has no county summary file)
+  license: public domain (U.S. government work)
+  status: in_use (headers username + hash_value; FCC account token)
+cms-hospital-general-information:
+  name: CMS Care Compare, Hospital General Information (dataset xubh-q36u)
+  url: https://data.cms.gov/provider-data/dataset/xubh-q36u
+  vintage: current release only (2026-10-26 at first build); earlier releases are in the CMS archive, not yet back-filled
+  status: in_use
+tx-comptroller-ch313:
+  name: Texas Comptroller, Chapter 313 biennial progress reports (open data table ch313-biennial-details)
+  url: https://api.comptroller.texas.gov/open-data/v1/tables/ch313-biennial-details?limit=1000
+  page: https://comptroller.texas.gov/economy/development/prop-tax/ch313/reports/96-1359-2025.php
+  vintage: report year 2023
+  status: in_use (Commitment Ledger)
 tx-comptroller-jeti:
-  name: Texas Comptroller JETI and Chapter 313 agreement reports
-  url: https://comptroller.texas.gov/
-  status: planned (phase 2, Commitment Ledger)
+  name: Texas Comptroller, JETI (Chapter 403) agreements
+  url: https://comptroller.texas.gov/economy/development/prop-tax/jeti/
+  status: planned (JETI agreements start in 2024; few promises are due yet)
