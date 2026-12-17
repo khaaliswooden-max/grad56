@@ -147,3 +147,40 @@ export async function markNav() {
   const user = await getUser();
   if (user) { link.textContent = "My account"; link.setAttribute("href", "/account"); }
 }
+
+/* R56 benchmark: vendors claim their profile and reply (tables r56_claims, r56_replies in supabase/schema.sql).
+   Claims and replies start pending; GRAD staff verify claims and publish replies. */
+export async function claimVendor({ vendorType, vendorRef, vendorName, claimantName, claimantTitle }) {
+  const sb = await client();
+  const user = sb && await getUser();
+  if (!user) return { off: !sb, error: sb ? { message: "not signed in" } : null };
+  const { error } = await sb.from("r56_claims").insert({
+    member_id: user.id, vendor_type: vendorType, vendor_ref: vendorRef, vendor_name: vendorName,
+    claimant_name: claimantName.trim(), claimant_title: claimantTitle.trim()
+  });
+  return { error };
+}
+
+export async function myClaims() {
+  const sb = await client();
+  if (!sb || !await getUser()) return [];
+  const { data } = await sb.from("r56_claims").select("id, vendor_type, vendor_ref, vendor_name, status, created_at").order("created_at", { ascending: false });
+  return data || [];
+}
+
+export async function fileReply({ claimId, countyFips, topic, body }) {
+  const sb = await client();
+  const user = sb && await getUser();
+  if (!user) return { off: !sb, error: sb ? { message: "not signed in" } : null };
+  const { error } = await sb.from("r56_replies").insert({
+    claim_id: claimId, member_id: user.id, county_fips: countyFips || null, topic: topic.trim(), body: body.trim()
+  });
+  return { error };
+}
+
+export async function myReplies() {
+  const sb = await client();
+  if (!sb || !await getUser()) return [];
+  const { data } = await sb.from("r56_replies").select("id, claim_id, county_fips, topic, status, created_at").order("created_at", { ascending: false });
+  return data || [];
+}

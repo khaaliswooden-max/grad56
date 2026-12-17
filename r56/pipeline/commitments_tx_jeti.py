@@ -19,9 +19,10 @@ Up to three promises per agreement:
   - required jobs (current-agreements table)
   - required investment (biennial report; only where a report is posted)
   - proposed investment (current-agreements table)
-Delivered values come from the biennial report. Agreements without a report
-carry no due date yet (the first incentive year is in the scanned agreement):
-due_on is blank, status open, and the note says why.
+Delivered values come from the biennial report. Where no report is posted, the
+first incentive year comes from Exhibit A of the scanned agreement, read by
+jeti_ocr.py (data/jeti_agreement_terms.csv); the note says so. If the two
+disagree, the report (filed later, by the company) wins and the note gives both.
 
 Privacy: the reports also name company contacts and signers. R56 reads only the
 numeric fields listed above and stores no names, emails or phone numbers.
@@ -113,6 +114,8 @@ def main() -> None:
     apps = {a["id"]: a for a in json.loads(
         fetch(API, WORK / "tx" / "jeti.json", source_id="tx-jeti-open-data").read_text())["data"]}
 
+    terms_path = ROOT / "data" / "jeti_agreement_terms.csv"  # written by jeti_ocr.py
+    terms = pd.read_csv(terms_path, dtype=str).set_index("id") if terms_path.exists() else pd.DataFrame()
     cols = list(pd.read_csv(LEDGER, nrows=0).columns)
     old = pd.read_csv(LEDGER, dtype=str)
     old = old[old.kind != "jeti_agreement"]
@@ -133,10 +136,18 @@ def main() -> None:
         executed = rep.get("executed") or (agmt["posted_date"] if agmt else None)
         promised_on = pd.to_datetime(executed, format="%m/%d/%Y").date().isoformat() if executed else ""
         fy = rep.get("first_incentive_year", float("nan"))
+        ocr = terms.loc[t.id] if t.id in terms.index and pd.notna(terms.loc[t.id, "incentive_begins"]) else None
+        ocr_year = int(ocr.incentive_begins[:4]) if ocr is not None else None
+        due_note = ""
+        if pd.isna(fy) and ocr_year:
+            fy = ocr_year
+            due_note = f"; due date read by OCR from Exhibit A of the {ocr.file.lower()}, page {int(float(ocr.page))}"
+        elif ocr_year and int(fy) != ocr_year:
+            due_note = f"; the report gives first incentive year {int(fy)}, the {ocr.file.lower()} {ocr_year}; R56 uses the report"
         due = f"{int(fy)}-12-31" if not pd.isna(fy) else ""
         agmt_url = ASSETS + "open-data/jeti/" + agmt["file_nm"] if agmt else PAGE
-        base_note = str(t.project_type) + ("" if due else "; due date is set by the first incentive year in the "
-                                           "agreement, not yet in a posted report")
+        base_note = str(t.project_type) + due_note + ("" if due else "; due date is set by the first incentive "
+                                                      "year in the agreement, which could not be read")
 
         promises = []
         jobs = pd.to_numeric(str(t.jobs).strip(), errors="coerce")
