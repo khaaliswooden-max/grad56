@@ -87,7 +87,7 @@
     h += cl.length ? '<p class="note">Promises from public agreements, scored when due.</p>' +
       table([["Vendor"], ["Promise"], ["Due"], ["Delivered", 1], ["Status"], ["Source"]],
         cl.map(function (k) {
-          return "<tr><th scope=\"row\">" + esc(k.vendor) + "</th>" + td(esc(k.promise)) + td(esc(k.due_on)) +
+          return "<tr><th scope=\"row\">" + esc(k.vendor) + "</th>" + td(esc(k.promise)) + "<td style=\"white-space:nowrap\">" + esc(k.due_on) + "</td>" +
             td(dash(k.delivered), 1) + td(esc(k.status)) + td('<a href="' + esc(k.source_url) + '" rel="noopener">' + esc(k.source_tier) + "</a>") + "</tr>";
         })) : '<p class="r56-empty">No vendor commitments recorded for this county yet.</p>';
 
