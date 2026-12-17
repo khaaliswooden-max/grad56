@@ -19,7 +19,7 @@ BROADBAND = {  # metric -> higher is better?
     "mean_latency_ms": False,
     "share_tests_100_20": True,
 }
-OUT = DATA / "scores_broadband_county_quarter.csv"
+OUT = DATA / "scores_broadband_county_quarter.csv.gz"
 
 
 def score_broadband(context: pd.DataFrame | None) -> pd.DataFrame:
@@ -27,15 +27,19 @@ def score_broadband(context: pd.DataFrame | None) -> pd.DataFrame:
     long = bb.melt(id_vars=["fips", "period", "suppressed", "tests"], value_vars=list(BROADBAND),
                    var_name="metric", value_name="value")
     if context is not None:
-        long = long.merge(context[["fips", "cohort", "rural"]], on="fips", how="left")
+        long = long.merge(context[["fips", "cohort", "rural", "rucc_2023"]], on="fips", how="left")
     else:
-        long["cohort"], long["rural"] = None, None
+        long["cohort"], long["rural"], long["rucc_2023"] = None, None, None
     long["higher_is_better"] = long.metric.map(BROADBAND)
     ok = long.value.notna() & long.cohort.notna()
     long["pctile"] = float("nan")
     for metric, higher in BROADBAND.items():
         m = ok & (long.metric == metric)
         long.loc[m, "pctile"] = long[m].groupby(["period", "cohort"]).value.rank(pct=True, ascending=higher)
+        # a "-US" fallback cohort is ranked against every county nationwide with the same RUCC code
+        nat = long[m].groupby(["period", "rucc_2023"]).value.rank(pct=True, ascending=higher)
+        us = m & long.cohort.str.endswith("-US", na=False)
+        long.loc[us, "pctile"] = nat[us[m].to_numpy()]
     long["pctile"] = (long.pctile * 100).round(0)
     long["year"] = long.period.str[:4].astype(int)
     long["q"] = long.period.str[-1]

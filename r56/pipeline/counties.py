@@ -1,6 +1,7 @@
 """County geometries keyed by 5-digit FIPS.
 
-Interim source: us-atlas 3.0.1 (npm), a TopoJSON redistribution of the Census
+Primary source: Census TIGER/Line 2023 counties. Fallback (used for the first
+broadband run in phase 1, before the Census host was reachable): us-atlas 3.0.1 (npm), a TopoJSON redistribution of the Census
 Bureau's 2017 cartographic boundary file, simplified to 1:10m. It is good enough
 to assign ~600 m speed-test tiles to counties, but tiles on a county line can
 land on the wrong side. Replace with the TIGER/Line 2023 county file once
@@ -16,7 +17,7 @@ import geopandas as gpd
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 
-from common import WORK, log_archive, sha256, today
+from common import WORK, fetch, log_archive, sha256, today
 
 US_ATLAS = "us-atlas@3.0.1"
 
@@ -68,7 +69,20 @@ def _geom(g: dict):
     return unary_union(parts)
 
 
+TIGER = "https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip"
+
+
 def load() -> gpd.GeoDataFrame:
+    """TIGER/Line 2023 counties (matches RUCC 2023, incl. Connecticut planning regions)."""
+    try:
+        path = fetch(TIGER, WORK / "census" / "tl_2023_us_county.zip", source_id="census-tiger-2023")
+    except Exception:  # noqa: BLE001
+        return load_us_atlas()
+    g = gpd.read_file(path)[["GEOID", "NAME", "geometry"]].rename(columns={"GEOID": "fips", "NAME": "name"})
+    return g.to_crs("EPSG:4326")
+
+
+def load_us_atlas() -> gpd.GeoDataFrame:
     d = WORK / "us-atlas"
     path = d / "package" / "counties-10m.json"
     if not path.exists():

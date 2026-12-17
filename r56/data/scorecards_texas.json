@@ -1,0 +1,6558 @@
+{
+ "generated": "2026-12-17",
+ "period": "2026Q3",
+ "counties": [
+  {
+   "fips": "48001",
+   "name": "Anderson",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 59805,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 395.8,
+     "pctile": 84,
+     "chg_1y": 143.7,
+     "chg_base": 361.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 295.3,
+     "pctile": 92,
+     "chg_1y": 143.9,
+     "chg_base": 290.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.2,
+     "pctile": 53,
+     "chg_1y": -26.2,
+     "chg_base": -58.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.812,
+     "pctile": 58,
+     "chg_1y": 0.16,
+     "chg_base": 0.81
+    }
+   ]
+  },
+  {
+   "fips": "48003",
+   "name": "Andrews",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 18914,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 378.0,
+     "pctile": 71,
+     "chg_1y": 85.1,
+     "chg_base": 263.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 164.8,
+     "pctile": 35,
+     "chg_1y": 48.4,
+     "chg_base": 143.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 18.9,
+     "pctile": 50,
+     "chg_1y": -11.5,
+     "chg_base": -5.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.706,
+     "pctile": 24,
+     "chg_1y": 0.04,
+     "chg_base": 0.26
+    }
+   ]
+  },
+  {
+   "fips": "48005",
+   "name": "Angelina",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 88154,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 350.0,
+     "pctile": 43,
+     "chg_1y": 89.4,
+     "chg_base": 238.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 195.1,
+     "pctile": 52,
+     "chg_1y": 62.3,
+     "chg_base": 175.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 14.9,
+     "pctile": 62,
+     "chg_1y": -6.9,
+     "chg_base": -11.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.76,
+     "pctile": 29,
+     "chg_1y": 0.07,
+     "chg_base": 0.33
+    }
+   ]
+  },
+  {
+   "fips": "48017",
+   "name": "Bailey",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 6963,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 210.0,
+     "pctile": 6,
+     "chg_1y": 48.4,
+     "chg_base": 192.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 156.1,
+     "pctile": 32,
+     "chg_1y": 16.2,
+     "chg_base": 151.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.7,
+     "pctile": 65,
+     "chg_1y": -5.6,
+     "chg_base": -16.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.835,
+     "pctile": 66,
+     "chg_1y": 0.2,
+     "chg_base": 0.84
+    }
+   ]
+  },
+  {
+   "fips": "48023",
+   "name": "Baylor",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3472,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 191.3,
+     "pctile": 21,
+     "chg_1y": 6.7,
+     "chg_base": 180.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 120.7,
+     "pctile": 33,
+     "chg_1y": -14.0,
+     "chg_base": 117.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 45.9,
+     "pctile": 8,
+     "chg_1y": 27.6,
+     "chg_base": -4.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.46,
+     "pctile": 15,
+     "chg_1y": -0.13,
+     "chg_base": 0.46
+    }
+   ]
+  },
+  {
+   "fips": "48025",
+   "name": "Bee",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 32515,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 307.9,
+     "pctile": 41,
+     "chg_1y": -49.3,
+     "chg_base": 193.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 81.2,
+     "pctile": 6,
+     "chg_1y": 41.2,
+     "chg_base": 69.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.3,
+     "pctile": 16,
+     "chg_1y": -8.2,
+     "chg_base": -50.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.828,
+     "pctile": 62,
+     "chg_1y": 0.14,
+     "chg_base": 0.78
+    }
+   ]
+  },
+  {
+   "fips": "48031",
+   "name": "Blanco",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 13581,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 246.6,
+     "pctile": 29,
+     "chg_1y": 130.9,
+     "chg_base": 187.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 146.0,
+     "pctile": 31,
+     "chg_1y": 119.5,
+     "chg_base": 127.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 26.0,
+     "pctile": 29,
+     "chg_1y": -10.0,
+     "chg_base": -113.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.639,
+     "pctile": 29,
+     "chg_1y": 0.42,
+     "chg_base": 0.59
+    }
+   ]
+  },
+  {
+   "fips": "48033",
+   "name": "Borden",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 567,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48043",
+   "name": "Brewster",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 9458,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 180.2,
+     "pctile": 3,
+     "chg_1y": 22.8,
+     "chg_base": 148.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 90.2,
+     "pctile": 17,
+     "chg_1y": -4.0,
+     "chg_base": 84.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 38.3,
+     "pctile": 5,
+     "chg_1y": 1.2,
+     "chg_base": -7.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.493,
+     "pctile": 3,
+     "chg_1y": 0.0,
+     "chg_base": 0.49
+    }
+   ]
+  },
+  {
+   "fips": "48045",
+   "name": "Briscoe",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 1474,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48047",
+   "name": "Brooks",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 6579,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 310.9,
+     "pctile": 69,
+     "chg_1y": 78.4,
+     "chg_base": 253.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 143.6,
+     "pctile": 39,
+     "chg_1y": 19.7,
+     "chg_base": 127.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.1,
+     "pctile": 54,
+     "chg_1y": -11.5,
+     "chg_base": -64.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.752,
+     "pctile": 59,
+     "chg_1y": 0.19,
+     "chg_base": 0.63
+    }
+   ]
+  },
+  {
+   "fips": "48049",
+   "name": "Brown",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 38711,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 258.0,
+     "pctile": 14,
+     "chg_1y": 43.2,
+     "chg_base": 239.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 170.8,
+     "pctile": 38,
+     "chg_1y": 26.3,
+     "chg_base": 156.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.7,
+     "pctile": 24,
+     "chg_1y": -3.6,
+     "chg_base": -48.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.676,
+     "pctile": 14,
+     "chg_1y": 0.01,
+     "chg_base": 0.68
+    }
+   ]
+  },
+  {
+   "fips": "48053",
+   "name": "Burnet",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 57015,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 274.4,
+     "pctile": 19,
+     "chg_1y": 66.6,
+     "chg_base": 222.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 81.9,
+     "pctile": 6,
+     "chg_1y": 42.1,
+     "chg_base": 74.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.0,
+     "pctile": 18,
+     "chg_1y": -8.1,
+     "chg_base": -63.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.673,
+     "pctile": 18,
+     "chg_1y": 0.17,
+     "chg_base": 0.66
+    }
+   ]
+  },
+  {
+   "fips": "48057",
+   "name": "Calhoun",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 19599,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 287.7,
+     "pctile": 26,
+     "chg_1y": 59.2,
+     "chg_base": 222.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 123.6,
+     "pctile": 18,
+     "chg_1y": 3.2,
+     "chg_base": 115.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.5,
+     "pctile": 66,
+     "chg_1y": -1.5,
+     "chg_base": -23.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.737,
+     "pctile": 31,
+     "chg_1y": 0.06,
+     "chg_base": 0.71
+    }
+   ]
+  },
+  {
+   "fips": "48063",
+   "name": "Camp",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 13380,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 436.0,
+     "pctile": 92,
+     "chg_1y": 127.1,
+     "chg_base": 363.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 332.0,
+     "pctile": 92,
+     "chg_1y": 150.2,
+     "chg_base": 317.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.3,
+     "pctile": 82,
+     "chg_1y": 1.6,
+     "chg_base": -74.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.928,
+     "pctile": 97,
+     "chg_1y": 0.18,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48067",
+   "name": "Cass",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 28651,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 362.9,
+     "pctile": 62,
+     "chg_1y": 66.8,
+     "chg_base": 329.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 279.3,
+     "pctile": 83,
+     "chg_1y": 62.4,
+     "chg_base": 271.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.3,
+     "pctile": 43,
+     "chg_1y": -3.9,
+     "chg_base": -241.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.749,
+     "pctile": 35,
+     "chg_1y": -0.01,
+     "chg_base": 0.75
+    }
+   ]
+  },
+  {
+   "fips": "48069",
+   "name": "Castro",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 7295,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 269.0,
+     "pctile": 49,
+     "chg_1y": -4.0,
+     "chg_base": 242.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 213.5,
+     "pctile": 63,
+     "chg_1y": 11.9,
+     "chg_base": 199.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.2,
+     "pctile": 75,
+     "chg_1y": -20.1,
+     "chg_base": -31.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.681,
+     "pctile": 46,
+     "chg_1y": 0.09,
+     "chg_base": 0.68
+    }
+   ]
+  },
+  {
+   "fips": "48073",
+   "name": "Cherokee",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 53337,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 446.1,
+     "pctile": 90,
+     "chg_1y": 27.1,
+     "chg_base": 396.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 306.8,
+     "pctile": 91,
+     "chg_1y": -11.2,
+     "chg_base": 295.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.2,
+     "pctile": 82,
+     "chg_1y": 0.4,
+     "chg_base": -68.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.917,
+     "pctile": 94,
+     "chg_1y": 0.01,
+     "chg_base": 0.78
+    }
+   ]
+  },
+  {
+   "fips": "48075",
+   "name": "Childress",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 6643,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 147.4,
+     "pctile": 8,
+     "chg_1y": -78.7,
+     "chg_base": 99.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 59.2,
+     "pctile": 16,
+     "chg_1y": -65.1,
+     "chg_base": 25.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.7,
+     "pctile": 52,
+     "chg_1y": -2.1,
+     "chg_base": 9.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.415,
+     "pctile": 11,
+     "chg_1y": -0.26,
+     "chg_base": 0.34
+    }
+   ]
+  },
+  {
+   "fips": "48081",
+   "name": "Coke",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3412,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 285.3,
+     "pctile": 48,
+     "chg_1y": 52.4,
+     "chg_base": 267.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 144.8,
+     "pctile": 30,
+     "chg_1y": 13.6,
+     "chg_base": 141.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.5,
+     "pctile": 47,
+     "chg_1y": -9.9,
+     "chg_base": -94.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.562,
+     "pctile": 17,
+     "chg_1y": 0.08,
+     "chg_base": 0.56
+    }
+   ]
+  },
+  {
+   "fips": "48083",
+   "name": "Coleman",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 7915,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 277.6,
+     "pctile": 43,
+     "chg_1y": 31.9,
+     "chg_base": 256.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 195.9,
+     "pctile": 49,
+     "chg_1y": -3.6,
+     "chg_base": 183.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.1,
+     "pctile": 63,
+     "chg_1y": -3.3,
+     "chg_base": -19.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.721,
+     "pctile": 41,
+     "chg_1y": 0.18,
+     "chg_base": 0.71
+    }
+   ]
+  },
+  {
+   "fips": "48087",
+   "name": "Collingsworth",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2487,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 286.6,
+     "pctile": 56,
+     "chg_1y": -16.5,
+     "chg_base": 267.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 218.0,
+     "pctile": 65,
+     "chg_1y": 43.9,
+     "chg_base": 209.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 43.1,
+     "pctile": 9,
+     "chg_1y": 13.9,
+     "chg_base": -60.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.605,
+     "pctile": 36,
+     "chg_1y": -0.11,
+     "chg_base": 0.6
+    }
+   ]
+  },
+  {
+   "fips": "48089",
+   "name": "Colorado",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 21439,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 163.1,
+     "pctile": 6,
+     "chg_1y": 22.6,
+     "chg_base": 113.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 71.3,
+     "pctile": 14,
+     "chg_1y": 23.4,
+     "chg_base": 62.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 30.1,
+     "pctile": 18,
+     "chg_1y": -8.5,
+     "chg_base": -88.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.432,
+     "pctile": 7,
+     "chg_1y": 0.16,
+     "chg_base": 0.38
+    }
+   ]
+  },
+  {
+   "fips": "48093",
+   "name": "Comanche",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 14432,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 198.7,
+     "pctile": 23,
+     "chg_1y": 23.1,
+     "chg_base": 181.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 123.1,
+     "pctile": 35,
+     "chg_1y": 8.7,
+     "chg_base": 115.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.9,
+     "pctile": 44,
+     "chg_1y": 1.9,
+     "chg_base": -53.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.509,
+     "pctile": 22,
+     "chg_1y": 0.01,
+     "chg_base": 0.51
+    }
+   ]
+  },
+  {
+   "fips": "48095",
+   "name": "Concho",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3607,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 192.6,
+     "pctile": 13,
+     "chg_1y": 28.3,
+     "chg_base": 171.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 125.2,
+     "pctile": 25,
+     "chg_1y": 10.3,
+     "chg_base": 120.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.2,
+     "pctile": 24,
+     "chg_1y": 2.4,
+     "chg_base": -29.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.681,
+     "pctile": 37,
+     "chg_1y": 0.28,
+     "chg_base": 0.68
+    }
+   ]
+  },
+  {
+   "fips": "48097",
+   "name": "Cooke",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 44461,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 277.3,
+     "pctile": 21,
+     "chg_1y": 63.3,
+     "chg_base": 209.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 182.4,
+     "pctile": 45,
+     "chg_1y": 36.3,
+     "chg_base": 165.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.2,
+     "pctile": 68,
+     "chg_1y": -6.6,
+     "chg_base": -95.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.68,
+     "pctile": 20,
+     "chg_1y": 0.07,
+     "chg_base": 0.39
+    }
+   ]
+  },
+  {
+   "fips": "48101",
+   "name": "Cottle",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1224,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48103",
+   "name": "Crane",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 4554,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 317.4,
+     "pctile": 60,
+     "chg_1y": 119.6,
+     "chg_base": 309.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 257.0,
+     "pctile": 73,
+     "chg_1y": 230.1,
+     "chg_base": 255.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 25.0,
+     "pctile": 31,
+     "chg_1y": -21.6,
+     "chg_base": -23.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.766,
+     "pctile": 51,
+     "chg_1y": 0.51,
+     "chg_base": 0.77
+    }
+   ]
+  },
+  {
+   "fips": "48105",
+   "name": "Crockett",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 2769,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 270.3,
+     "pctile": 38,
+     "chg_1y": -113.5,
+     "chg_base": 247.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 131.8,
+     "pctile": 29,
+     "chg_1y": -109.2,
+     "chg_base": 122.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 38.3,
+     "pctile": 7,
+     "chg_1y": 9.0,
+     "chg_base": -16.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.781,
+     "pctile": 54,
+     "chg_1y": 0.28,
+     "chg_base": 0.78
+    }
+   ]
+  },
+  {
+   "fips": "48109",
+   "name": "Culberson",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2267,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 260.7,
+     "pctile": 46,
+     "chg_1y": 43.4,
+     "chg_base": 247.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 153.3,
+     "pctile": 43,
+     "chg_1y": 35.6,
+     "chg_base": 149.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 36.8,
+     "pctile": 17,
+     "chg_1y": -1.0,
+     "chg_base": -131.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.755,
+     "pctile": 60,
+     "chg_1y": 0.19,
+     "chg_base": 0.76
+    }
+   ]
+  },
+  {
+   "fips": "48111",
+   "name": "Dallam",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 7508,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 207.4,
+     "pctile": 7,
+     "chg_1y": -32.8,
+     "chg_base": 173.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 167.9,
+     "pctile": 43,
+     "chg_1y": -7.9,
+     "chg_base": 160.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.0,
+     "pctile": 38,
+     "chg_1y": 2.1,
+     "chg_base": -20.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.765,
+     "pctile": 44,
+     "chg_1y": -0.12,
+     "chg_base": 0.76
+    }
+   ]
+  },
+  {
+   "fips": "48115",
+   "name": "Dawson",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 11776,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 296.2,
+     "pctile": 32,
+     "chg_1y": 25.3,
+     "chg_base": 248.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 242.0,
+     "pctile": 72,
+     "chg_1y": -5.9,
+     "chg_base": 218.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 12.5,
+     "pctile": 88,
+     "chg_1y": -2.0,
+     "chg_base": -17.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.864,
+     "pctile": 76,
+     "chg_1y": 0.04,
+     "chg_base": 0.86
+    }
+   ]
+  },
+  {
+   "fips": "48123",
+   "name": "DeWitt",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 20309,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 250.4,
+     "pctile": 15,
+     "chg_1y": -6.1,
+     "chg_base": 184.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 116.4,
+     "pctile": 15,
+     "chg_1y": 10.3,
+     "chg_base": 108.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 29.8,
+     "pctile": 11,
+     "chg_1y": -24.9,
+     "chg_base": -23.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.568,
+     "pctile": 8,
+     "chg_1y": -0.01,
+     "chg_base": 0.55
+    }
+   ]
+  },
+  {
+   "fips": "48117",
+   "name": "Deaf Smith",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 18626,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 299.5,
+     "pctile": 35,
+     "chg_1y": 4.4,
+     "chg_base": 279.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 198.5,
+     "pctile": 53,
+     "chg_1y": -7.4,
+     "chg_base": 189.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 11.8,
+     "pctile": 90,
+     "chg_1y": -6.6,
+     "chg_base": -18.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.832,
+     "pctile": 64,
+     "chg_1y": -0.06,
+     "chg_base": 0.83
+    }
+   ]
+  },
+  {
+   "fips": "48119",
+   "name": "Delta",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 5549,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 309.6,
+     "pctile": 56,
+     "chg_1y": 148.8,
+     "chg_base": 292.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 181.3,
+     "pctile": 43,
+     "chg_1y": 122.0,
+     "chg_base": 178.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 14.3,
+     "pctile": 76,
+     "chg_1y": -29.6,
+     "chg_base": -334.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.743,
+     "pctile": 46,
+     "chg_1y": 0.21,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48125",
+   "name": "Dickens",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 1692,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 245.2,
+     "pctile": 29,
+     "chg_1y": 32.9,
+     "chg_base": 32.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 122.6,
+     "pctile": 25,
+     "chg_1y": 45.0,
+     "chg_base": 45.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.6,
+     "pctile": 39,
+     "chg_1y": 4.9,
+     "chg_base": 4.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.843,
+     "pctile": 75,
+     "chg_1y": -0.05,
+     "chg_base": -0.05
+    }
+   ]
+  },
+  {
+   "fips": "48127",
+   "name": "Dimmit",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 8024,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 283.6,
+     "pctile": 28,
+     "chg_1y": -44.2,
+     "chg_base": 148.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 30.4,
+     "pctile": 1,
+     "chg_1y": 8.6,
+     "chg_base": 19.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 30.2,
+     "pctile": 14,
+     "chg_1y": -21.2,
+     "chg_base": -16.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.668,
+     "pctile": 24,
+     "chg_1y": 0.09,
+     "chg_base": 0.64
+    }
+   ]
+  },
+  {
+   "fips": "48129",
+   "name": "Donley",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3213,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 349.1,
+     "pctile": 73,
+     "chg_1y": 41.2,
+     "chg_base": 334.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 253.3,
+     "pctile": 72,
+     "chg_1y": 42.2,
+     "chg_base": 247.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.2,
+     "pctile": 61,
+     "chg_1y": -27.9,
+     "chg_base": -31.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.81,
+     "pctile": 64,
+     "chg_1y": 0.02,
+     "chg_base": 0.81
+    }
+   ]
+  },
+  {
+   "fips": "48131",
+   "name": "Duval",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 9402,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 161.2,
+     "pctile": 14,
+     "chg_1y": -26.6,
+     "chg_base": 78.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 42.7,
+     "pctile": 11,
+     "chg_1y": 9.7,
+     "chg_base": 32.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 26.2,
+     "pctile": 38,
+     "chg_1y": -3.6,
+     "chg_base": -82.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.588,
+     "pctile": 35,
+     "chg_1y": -0.0,
+     "chg_base": 0.47
+    }
+   ]
+  },
+  {
+   "fips": "48133",
+   "name": "Eastland",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 18143,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 233.6,
+     "pctile": 25,
+     "chg_1y": 59.3,
+     "chg_base": 219.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 108.6,
+     "pctile": 21,
+     "chg_1y": 52.9,
+     "chg_base": 104.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.2,
+     "pctile": 40,
+     "chg_1y": 1.1,
+     "chg_base": -34.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.498,
+     "pctile": 11,
+     "chg_1y": -0.03,
+     "chg_base": 0.5
+    }
+   ]
+  },
+  {
+   "fips": "48137",
+   "name": "Edwards",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1370,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 124.9,
+     "pctile": 5,
+     "chg_1y": -9.7,
+     "chg_base": 103.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 78.8,
+     "pctile": 19,
+     "chg_1y": 25.6,
+     "chg_base": 72.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 75.8,
+     "pctile": 1,
+     "chg_1y": 37.6,
+     "chg_base": 30.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.455,
+     "pctile": 15,
+     "chg_1y": 0.02,
+     "chg_base": 0.46
+    }
+   ]
+  },
+  {
+   "fips": "48143",
+   "name": "Erath",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 43911,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 352.6,
+     "pctile": 48,
+     "chg_1y": 48.8,
+     "chg_base": 323.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 206.1,
+     "pctile": 67,
+     "chg_1y": 36.7,
+     "chg_base": 196.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.7,
+     "pctile": 81,
+     "chg_1y": -7.2,
+     "chg_base": -45.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.92,
+     "pctile": 86,
+     "chg_1y": 0.06,
+     "chg_base": 0.92
+    }
+   ]
+  },
+  {
+   "fips": "48147",
+   "name": "Fannin",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 39265,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 203.2,
+     "pctile": 5,
+     "chg_1y": 69.5,
+     "chg_base": 177.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 110.7,
+     "pctile": 13,
+     "chg_1y": 31.6,
+     "chg_base": 105.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.8,
+     "pctile": 28,
+     "chg_1y": -7.1,
+     "chg_base": -24.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.387,
+     "pctile": 2,
+     "chg_1y": 0.01,
+     "chg_base": 0.36
+    }
+   ]
+  },
+  {
+   "fips": "48149",
+   "name": "Fayette",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 25459,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 262.7,
+     "pctile": 17,
+     "chg_1y": 91.3,
+     "chg_base": 229.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 203.7,
+     "pctile": 55,
+     "chg_1y": 84.8,
+     "chg_base": 197.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.9,
+     "pctile": 39,
+     "chg_1y": -5.6,
+     "chg_base": -41.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.578,
+     "pctile": 10,
+     "chg_1y": 0.14,
+     "chg_base": 0.56
+    }
+   ]
+  },
+  {
+   "fips": "48151",
+   "name": "Fisher",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3692,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 184.8,
+     "pctile": 10,
+     "chg_1y": -5.0,
+     "chg_base": 170.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 71.3,
+     "pctile": 14,
+     "chg_1y": 19.1,
+     "chg_base": 68.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.7,
+     "pctile": 26,
+     "chg_1y": 2.7,
+     "chg_base": -29.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.639,
+     "pctile": 29,
+     "chg_1y": 0.21,
+     "chg_base": 0.64
+    }
+   ]
+  },
+  {
+   "fips": "48153",
+   "name": "Floyd",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 4881,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 177.9,
+     "pctile": 7,
+     "chg_1y": -79.9,
+     "chg_base": 139.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 58.7,
+     "pctile": 12,
+     "chg_1y": -33.8,
+     "chg_base": 48.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 30.9,
+     "pctile": 16,
+     "chg_1y": 4.1,
+     "chg_base": -3.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.541,
+     "pctile": 14,
+     "chg_1y": -0.06,
+     "chg_base": 0.42
+    }
+   ]
+  },
+  {
+   "fips": "48155",
+   "name": "Foard",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1044,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48159",
+   "name": "Franklin",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 10994,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 236.1,
+     "pctile": 37,
+     "chg_1y": 46.7,
+     "chg_base": 187.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 127.0,
+     "pctile": 35,
+     "chg_1y": 5.7,
+     "chg_base": 117.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 25.7,
+     "pctile": 40,
+     "chg_1y": 2.9,
+     "chg_base": -52.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.736,
+     "pctile": 56,
+     "chg_1y": 0.05,
+     "chg_base": 0.56
+    }
+   ]
+  },
+  {
+   "fips": "48161",
+   "name": "Freestone",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 20811,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 207.6,
+     "pctile": 27,
+     "chg_1y": 3.5,
+     "chg_base": 182.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 114.7,
+     "pctile": 30,
+     "chg_1y": -7.3,
+     "chg_base": 108.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 19.8,
+     "pctile": 58,
+     "chg_1y": -11.2,
+     "chg_base": -78.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.529,
+     "pctile": 24,
+     "chg_1y": 0.03,
+     "chg_base": 0.53
+    }
+   ]
+  },
+  {
+   "fips": "48163",
+   "name": "Frio",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 18823,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 316.4,
+     "pctile": 44,
+     "chg_1y": 83.4,
+     "chg_base": 254.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 178.0,
+     "pctile": 43,
+     "chg_1y": 148.4,
+     "chg_base": 168.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.2,
+     "pctile": 30,
+     "chg_1y": -19.1,
+     "chg_base": -66.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.76,
+     "pctile": 37,
+     "chg_1y": 0.32,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48165",
+   "name": "Gaines",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 23956,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 270.1,
+     "pctile": 19,
+     "chg_1y": 56.8,
+     "chg_base": 241.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 200.9,
+     "pctile": 54,
+     "chg_1y": 99.0,
+     "chg_base": 193.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.8,
+     "pctile": 77,
+     "chg_1y": -0.1,
+     "chg_base": -46.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.736,
+     "pctile": 31,
+     "chg_1y": -0.01,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48171",
+   "name": "Gillespie",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 28527,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 260.4,
+     "pctile": 20,
+     "chg_1y": 65.9,
+     "chg_base": 173.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 127.6,
+     "pctile": 32,
+     "chg_1y": 39.6,
+     "chg_base": 111.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.4,
+     "pctile": 36,
+     "chg_1y": -0.2,
+     "chg_base": -62.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.739,
+     "pctile": 41,
+     "chg_1y": 0.16,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48173",
+   "name": "Glasscock",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 1128,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 128.1,
+     "pctile": 2,
+     "chg_1y": -6.2,
+     "chg_base": 92.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 32.7,
+     "pctile": 4,
+     "chg_1y": -0.2,
+     "chg_base": 22.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 31.5,
+     "pctile": 15,
+     "chg_1y": 6.0,
+     "chg_base": -57.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.294,
+     "pctile": 3,
+     "chg_1y": -0.06,
+     "chg_base": 0.29
+    }
+   ]
+  },
+  {
+   "fips": "48177",
+   "name": "Gonzales",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 20159,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 235.7,
+     "pctile": 11,
+     "chg_1y": -18.5,
+     "chg_base": 176.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 152.4,
+     "pctile": 31,
+     "chg_1y": 0.4,
+     "chg_base": 130.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.8,
+     "pctile": 28,
+     "chg_1y": -4.5,
+     "chg_base": -46.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.484,
+     "pctile": 4,
+     "chg_1y": -0.12,
+     "chg_base": 0.3
+    }
+   ]
+  },
+  {
+   "fips": "48179",
+   "name": "Gray",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 20919,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 377.2,
+     "pctile": 69,
+     "chg_1y": 101.1,
+     "chg_base": 312.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 222.9,
+     "pctile": 65,
+     "chg_1y": 61.8,
+     "chg_base": 212.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.2,
+     "pctile": 30,
+     "chg_1y": -0.6,
+     "chg_base": -21.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.906,
+     "pctile": 91,
+     "chg_1y": 0.09,
+     "chg_base": 0.86
+    }
+   ]
+  },
+  {
+   "fips": "48185",
+   "name": "Grimes",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 34252,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 392.3,
+     "pctile": 77,
+     "chg_1y": -29.3,
+     "chg_base": 346.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 368.2,
+     "pctile": 98,
+     "chg_1y": 10.4,
+     "chg_base": 354.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 19.8,
+     "pctile": 45,
+     "chg_1y": 4.1,
+     "chg_base": -108.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.89,
+     "pctile": 84,
+     "chg_1y": 0.04,
+     "chg_base": 0.85
+    }
+   ]
+  },
+  {
+   "fips": "48189",
+   "name": "Hale",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 31819,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 370.6,
+     "pctile": 46,
+     "chg_1y": 58.9,
+     "chg_base": 261.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 247.8,
+     "pctile": 74,
+     "chg_1y": 33.2,
+     "chg_base": 215.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 9.7,
+     "pctile": 95,
+     "chg_1y": -1.2,
+     "chg_base": -14.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.879,
+     "pctile": 65,
+     "chg_1y": 0.02,
+     "chg_base": 0.37
+    }
+   ]
+  },
+  {
+   "fips": "48191",
+   "name": "Hall",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2737,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 347.8,
+     "pctile": 78,
+     "chg_1y": -3.5,
+     "chg_base": 313.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 255.2,
+     "pctile": 74,
+     "chg_1y": -1.6,
+     "chg_base": 240.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.8,
+     "pctile": 55,
+     "chg_1y": -15.7,
+     "chg_base": -25.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.67,
+     "pctile": 41,
+     "chg_1y": -0.19,
+     "chg_base": 0.67
+    }
+   ]
+  },
+  {
+   "fips": "48193",
+   "name": "Hamilton",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 8680,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 224.3,
+     "pctile": 21,
+     "chg_1y": -5.6,
+     "chg_base": 200.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 162.3,
+     "pctile": 35,
+     "chg_1y": -8.3,
+     "chg_base": 148.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.7,
+     "pctile": 64,
+     "chg_1y": -1.4,
+     "chg_base": -72.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.596,
+     "pctile": 23,
+     "chg_1y": -0.12,
+     "chg_base": 0.59
+    }
+   ]
+  },
+  {
+   "fips": "48195",
+   "name": "Hansford",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 4944,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48197",
+   "name": "Hardeman",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3292,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 148.5,
+     "pctile": 8,
+     "chg_1y": null,
+     "chg_base": 129.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 46.6,
+     "pctile": 12,
+     "chg_1y": null,
+     "chg_base": 40.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 29.0,
+     "pctile": 29,
+     "chg_1y": null,
+     "chg_base": -14.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.38,
+     "pctile": 9,
+     "chg_1y": null,
+     "chg_base": 0.38
+    }
+   ]
+  },
+  {
+   "fips": "48205",
+   "name": "Hartley",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 4904,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 205.4,
+     "pctile": 26,
+     "chg_1y": -29.6,
+     "chg_base": 170.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 188.4,
+     "pctile": 54,
+     "chg_1y": 17.6,
+     "chg_base": 184.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.8,
+     "pctile": 46,
+     "chg_1y": -4.2,
+     "chg_base": -12.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.729,
+     "pctile": 53,
+     "chg_1y": 0.02,
+     "chg_base": 0.73
+    }
+   ]
+  },
+  {
+   "fips": "48207",
+   "name": "Haskell",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 5499,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 221.5,
+     "pctile": 21,
+     "chg_1y": -22.8,
+     "chg_base": 194.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 176.1,
+     "pctile": 41,
+     "chg_1y": -44.2,
+     "chg_base": 158.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 19.7,
+     "pctile": 51,
+     "chg_1y": 2.8,
+     "chg_base": -30.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.521,
+     "pctile": 12,
+     "chg_1y": -0.28,
+     "chg_base": 0.49
+    }
+   ]
+  },
+  {
+   "fips": "48211",
+   "name": "Hemphill",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3083,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48213",
+   "name": "Henderson",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 88595,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 365.3,
+     "pctile": 42,
+     "chg_1y": 78.0,
+     "chg_base": 314.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 182.6,
+     "pctile": 42,
+     "chg_1y": 93.4,
+     "chg_base": 173.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.2,
+     "pctile": 26,
+     "chg_1y": -3.0,
+     "chg_base": -45.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.819,
+     "pctile": 34,
+     "chg_1y": 0.17,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48217",
+   "name": "Hill",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 39503,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 305.9,
+     "pctile": 41,
+     "chg_1y": 114.3,
+     "chg_base": 288.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 190.7,
+     "pctile": 48,
+     "chg_1y": 92.4,
+     "chg_base": 186.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.0,
+     "pctile": 62,
+     "chg_1y": -16.4,
+     "chg_base": -36.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.649,
+     "pctile": 16,
+     "chg_1y": 0.14,
+     "chg_base": 0.65
+    }
+   ]
+  },
+  {
+   "fips": "48221",
+   "name": "Hood",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 70501,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 430.6,
+     "pctile": 76,
+     "chg_1y": 87.5,
+     "chg_base": 325.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 292.8,
+     "pctile": 91,
+     "chg_1y": 70.7,
+     "chg_base": 267.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 11.7,
+     "pctile": 84,
+     "chg_1y": -0.3,
+     "chg_base": -13.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.95,
+     "pctile": 94,
+     "chg_1y": 0.02,
+     "chg_base": 0.79
+    }
+   ]
+  },
+  {
+   "fips": "48223",
+   "name": "Hopkins",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 39063,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 436.4,
+     "pctile": 88,
+     "chg_1y": 131.5,
+     "chg_base": 347.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 277.7,
+     "pctile": 82,
+     "chg_1y": 82.8,
+     "chg_base": 258.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.9,
+     "pctile": 27,
+     "chg_1y": -0.2,
+     "chg_base": -26.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.791,
+     "pctile": 46,
+     "chg_1y": 0.02,
+     "chg_base": 0.46
+    }
+   ]
+  },
+  {
+   "fips": "48225",
+   "name": "Houston",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 22316,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 359.3,
+     "pctile": 67,
+     "chg_1y": 104.4,
+     "chg_base": 344.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 280.0,
+     "pctile": 84,
+     "chg_1y": 109.1,
+     "chg_base": 275.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 31.4,
+     "pctile": 11,
+     "chg_1y": -3.7,
+     "chg_base": -131.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.684,
+     "pctile": 30,
+     "chg_1y": 0.14,
+     "chg_base": 0.68
+    }
+   ]
+  },
+  {
+   "fips": "48227",
+   "name": "Howard",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 30504,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 295.9,
+     "pctile": 8,
+     "chg_1y": -7.0,
+     "chg_base": 178.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 165.7,
+     "pctile": 33,
+     "chg_1y": -0.6,
+     "chg_base": 143.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.1,
+     "pctile": 19,
+     "chg_1y": 3.5,
+     "chg_base": -19.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.806,
+     "pctile": 26,
+     "chg_1y": -0.06,
+     "chg_base": 0.34
+    }
+   ]
+  },
+  {
+   "fips": "48233",
+   "name": "Hutchinson",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 19633,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 378.9,
+     "pctile": 73,
+     "chg_1y": 32.5,
+     "chg_base": 306.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 247.8,
+     "pctile": 74,
+     "chg_1y": 68.7,
+     "chg_base": 235.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.4,
+     "pctile": 60,
+     "chg_1y": -10.3,
+     "chg_base": -19.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.9,
+     "pctile": 87,
+     "chg_1y": 0.01,
+     "chg_base": 0.84
+    }
+   ]
+  },
+  {
+   "fips": "48237",
+   "name": "Jack",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 9563,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 213.6,
+     "pctile": 18,
+     "chg_1y": 7.3,
+     "chg_base": 193.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 85.8,
+     "pctile": 18,
+     "chg_1y": -19.1,
+     "chg_base": 78.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.8,
+     "pctile": 23,
+     "chg_1y": -0.3,
+     "chg_base": -66.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.646,
+     "pctile": 30,
+     "chg_1y": -0.0,
+     "chg_base": 0.64
+    }
+   ]
+  },
+  {
+   "fips": "48239",
+   "name": "Jackson",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 15393,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 241.1,
+     "pctile": 12,
+     "chg_1y": 61.2,
+     "chg_base": 213.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 109.3,
+     "pctile": 13,
+     "chg_1y": 21.4,
+     "chg_base": 102.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.3,
+     "pctile": 43,
+     "chg_1y": -8.5,
+     "chg_base": -54.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.609,
+     "pctile": 12,
+     "chg_1y": 0.03,
+     "chg_base": 0.6
+    }
+   ]
+  },
+  {
+   "fips": "48241",
+   "name": "Jasper",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 33075,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 449.9,
+     "pctile": 92,
+     "chg_1y": 97.8,
+     "chg_base": 395.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 324.8,
+     "pctile": 94,
+     "chg_1y": 102.0,
+     "chg_base": 318.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.3,
+     "pctile": 37,
+     "chg_1y": -4.2,
+     "chg_base": -82.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.821,
+     "pctile": 59,
+     "chg_1y": 0.12,
+     "chg_base": 0.78
+    }
+   ]
+  },
+  {
+   "fips": "48243",
+   "name": "Jeff Davis",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1711,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 106.0,
+     "pctile": 4,
+     "chg_1y": 6.5,
+     "chg_base": 77.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 57.0,
+     "pctile": 14,
+     "chg_1y": 28.7,
+     "chg_base": 29.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 72.0,
+     "pctile": 2,
+     "chg_1y": -1.3,
+     "chg_base": 22.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.203,
+     "pctile": 2,
+     "chg_1y": 0.06,
+     "chg_base": 0.19
+    }
+   ]
+  },
+  {
+   "fips": "48247",
+   "name": "Jim Hogg",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 4555,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 231.7,
+     "pctile": 24,
+     "chg_1y": -43.3,
+     "chg_base": 220.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 119.5,
+     "pctile": 23,
+     "chg_1y": -96.0,
+     "chg_base": 117.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 26.3,
+     "pctile": 28,
+     "chg_1y": 9.6,
+     "chg_base": -18.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.826,
+     "pctile": 71,
+     "chg_1y": 0.0,
+     "chg_base": 0.83
+    }
+   ]
+  },
+  {
+   "fips": "48249",
+   "name": "Jim Wells",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 38804,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 296.4,
+     "pctile": 32,
+     "chg_1y": 0.7,
+     "chg_base": 229.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 138.4,
+     "pctile": 24,
+     "chg_1y": 56.5,
+     "chg_base": 122.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.5,
+     "pctile": 59,
+     "chg_1y": -15.3,
+     "chg_base": -54.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.609,
+     "pctile": 12,
+     "chg_1y": 0.02,
+     "chg_base": 0.55
+    }
+   ]
+  },
+  {
+   "fips": "48255",
+   "name": "Karnes",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 15018,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 272.6,
+     "pctile": 40,
+     "chg_1y": 29.7,
+     "chg_base": 261.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 176.2,
+     "pctile": 42,
+     "chg_1y": 25.1,
+     "chg_base": 173.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.8,
+     "pctile": 23,
+     "chg_1y": -10.5,
+     "chg_base": -47.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.609,
+     "pctile": 25,
+     "chg_1y": -0.06,
+     "chg_base": 0.61
+    }
+   ]
+  },
+  {
+   "fips": "48261",
+   "name": "Kenedy",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 319,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48263",
+   "name": "Kent",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 674,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48265",
+   "name": "Kerr",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 54037,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 341.2,
+     "pctile": 28,
+     "chg_1y": 81.3,
+     "chg_base": 259.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 174.4,
+     "pctile": 35,
+     "chg_1y": 30.9,
+     "chg_base": 148.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.8,
+     "pctile": 67,
+     "chg_1y": -1.9,
+     "chg_base": -26.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.844,
+     "pctile": 46,
+     "chg_1y": 0.09,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48267",
+   "name": "Kimble",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 4438,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 206.5,
+     "pctile": 27,
+     "chg_1y": 72.4,
+     "chg_base": 176.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 96.9,
+     "pctile": 24,
+     "chg_1y": 19.0,
+     "chg_base": 73.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.3,
+     "pctile": 31,
+     "chg_1y": 1.1,
+     "chg_base": -49.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.508,
+     "pctile": 21,
+     "chg_1y": -0.22,
+     "chg_base": 0.5
+    }
+   ]
+  },
+  {
+   "fips": "48269",
+   "name": "King",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 192,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48271",
+   "name": "Kinney",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3128,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 361.7,
+     "pctile": 82,
+     "chg_1y": -45.4,
+     "chg_base": 305.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 242.9,
+     "pctile": 71,
+     "chg_1y": -44.7,
+     "chg_base": 235.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.2,
+     "pctile": 53,
+     "chg_1y": -15.0,
+     "chg_base": -55.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.919,
+     "pctile": 96,
+     "chg_1y": 0.14,
+     "chg_base": 0.92
+    }
+   ]
+  },
+  {
+   "fips": "48273",
+   "name": "Kleberg",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 30315,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 349.0,
+     "pctile": 33,
+     "chg_1y": 31.3,
+     "chg_base": 259.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 142.4,
+     "pctile": 27,
+     "chg_1y": 23.5,
+     "chg_base": 131.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.6,
+     "pctile": 25,
+     "chg_1y": -6.3,
+     "chg_base": -24.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.882,
+     "pctile": 68,
+     "chg_1y": 0.1,
+     "chg_base": 0.88
+    }
+   ]
+  },
+  {
+   "fips": "48275",
+   "name": "Knox",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3192,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 202.9,
+     "pctile": 25,
+     "chg_1y": 11.2,
+     "chg_base": 187.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 170.4,
+     "pctile": 47,
+     "chg_1y": 4.6,
+     "chg_base": 165.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.3,
+     "pctile": 53,
+     "chg_1y": 4.0,
+     "chg_base": -23.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.563,
+     "pctile": 32,
+     "chg_1y": 0.08,
+     "chg_base": 0.56
+    }
+   ]
+  },
+  {
+   "fips": "48283",
+   "name": "La Salle",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 6517,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 200.6,
+     "pctile": 16,
+     "chg_1y": -39.2,
+     "chg_base": 132.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 28.3,
+     "pctile": 3,
+     "chg_1y": 0.7,
+     "chg_base": 20.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.8,
+     "pctile": 32,
+     "chg_1y": -18.5,
+     "chg_base": -50.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.479,
+     "pctile": 10,
+     "chg_1y": -0.01,
+     "chg_base": 0.38
+    }
+   ]
+  },
+  {
+   "fips": "48277",
+   "name": "Lamar",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 51503,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 230.8,
+     "pctile": 10,
+     "chg_1y": 47.8,
+     "chg_base": 185.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 91.9,
+     "pctile": 10,
+     "chg_1y": 25.6,
+     "chg_base": 76.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 25.8,
+     "pctile": 19,
+     "chg_1y": -1.0,
+     "chg_base": -27.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.572,
+     "pctile": 5,
+     "chg_1y": 0.12,
+     "chg_base": 0.49
+    }
+   ]
+  },
+  {
+   "fips": "48279",
+   "name": "Lamb",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 12579,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 234.8,
+     "pctile": 10,
+     "chg_1y": 15.0,
+     "chg_base": 189.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 189.4,
+     "pctile": 48,
+     "chg_1y": 84.3,
+     "chg_base": 159.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.9,
+     "pctile": 63,
+     "chg_1y": -12.7,
+     "chg_base": -12.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.626,
+     "pctile": 13,
+     "chg_1y": 0.13,
+     "chg_base": 0.46
+    }
+   ]
+  },
+  {
+   "fips": "48285",
+   "name": "Lavaca",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 20651,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 243.1,
+     "pctile": 28,
+     "chg_1y": 58.4,
+     "chg_base": 192.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 157.1,
+     "pctile": 33,
+     "chg_1y": 57.9,
+     "chg_base": 142.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.2,
+     "pctile": 24,
+     "chg_1y": -5.6,
+     "chg_base": -41.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.654,
+     "pctile": 31,
+     "chg_1y": -0.0,
+     "chg_base": 0.62
+    }
+   ]
+  },
+  {
+   "fips": "48287",
+   "name": "Lee",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 18729,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 188.9,
+     "pctile": 12,
+     "chg_1y": 44.4,
+     "chg_base": 164.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 86.9,
+     "pctile": 18,
+     "chg_1y": 19.5,
+     "chg_base": 78.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 38.3,
+     "pctile": 7,
+     "chg_1y": 5.5,
+     "chg_base": -48.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.353,
+     "pctile": 5,
+     "chg_1y": 0.05,
+     "chg_base": 0.35
+    }
+   ]
+  },
+  {
+   "fips": "48289",
+   "name": "Leon",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 16894,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 313.9,
+     "pctile": 57,
+     "chg_1y": 170.6,
+     "chg_base": 301.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 241.7,
+     "pctile": 69,
+     "chg_1y": 162.9,
+     "chg_base": 239.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.5,
+     "pctile": 44,
+     "chg_1y": -8.6,
+     "chg_base": -91.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.673,
+     "pctile": 34,
+     "chg_1y": 0.35,
+     "chg_base": 0.67
+    }
+   ]
+  },
+  {
+   "fips": "48293",
+   "name": "Limestone",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 22849,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 235.8,
+     "pctile": 11,
+     "chg_1y": 79.0,
+     "chg_base": 201.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 126.5,
+     "pctile": 20,
+     "chg_1y": 94.1,
+     "chg_base": 120.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 35.0,
+     "pctile": 5,
+     "chg_1y": -2.7,
+     "chg_base": -66.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.57,
+     "pctile": 9,
+     "chg_1y": 0.16,
+     "chg_base": 0.56
+    }
+   ]
+  },
+  {
+   "fips": "48295",
+   "name": "Lipscomb",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2955,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48297",
+   "name": "Live Oak",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 11929,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 197.1,
+     "pctile": 14,
+     "chg_1y": 13.1,
+     "chg_base": 157.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 72.6,
+     "pctile": 15,
+     "chg_1y": -1.4,
+     "chg_base": 51.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.4,
+     "pctile": 44,
+     "chg_1y": -35.2,
+     "chg_base": -30.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.591,
+     "pctile": 22,
+     "chg_1y": 0.0,
+     "chg_base": 0.59
+    }
+   ]
+  },
+  {
+   "fips": "48299",
+   "name": "Llano",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 23353,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 262.6,
+     "pctile": 22,
+     "chg_1y": 83.5,
+     "chg_base": 237.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 88.1,
+     "pctile": 15,
+     "chg_1y": 39.5,
+     "chg_base": 80.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.7,
+     "pctile": 18,
+     "chg_1y": -15.9,
+     "chg_base": -86.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.81,
+     "pctile": 57,
+     "chg_1y": 0.15,
+     "chg_base": 0.8
+    }
+   ]
+  },
+  {
+   "fips": "48301",
+   "name": "Loving",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 52,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 103.3,
+     "pctile": 2,
+     "chg_1y": 11.0,
+     "chg_base": 96.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 25.2,
+     "pctile": 4,
+     "chg_1y": 10.9,
+     "chg_base": 21.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 47.8,
+     "pctile": 7,
+     "chg_1y": -4.9,
+     "chg_base": -103.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.207,
+     "pctile": 3,
+     "chg_1y": 0.16,
+     "chg_base": 0.21
+    }
+   ]
+  },
+  {
+   "fips": "48313",
+   "name": "Madison",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 14226,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 278.9,
+     "pctile": 43,
+     "chg_1y": 78.2,
+     "chg_base": 266.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 165.8,
+     "pctile": 36,
+     "chg_1y": 40.1,
+     "chg_base": 162.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.3,
+     "pctile": 45,
+     "chg_1y": -32.1,
+     "chg_base": -51.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.661,
+     "pctile": 32,
+     "chg_1y": 0.05,
+     "chg_base": 0.66
+    }
+   ]
+  },
+  {
+   "fips": "48315",
+   "name": "Marion",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 9896,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 411.0,
+     "pctile": 88,
+     "chg_1y": 112.9,
+     "chg_base": 378.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 338.8,
+     "pctile": 93,
+     "chg_1y": 135.0,
+     "chg_base": 333.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.8,
+     "pctile": 64,
+     "chg_1y": -4.8,
+     "chg_base": -73.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.889,
+     "pctile": 89,
+     "chg_1y": 0.16,
+     "chg_base": 0.89
+    }
+   ]
+  },
+  {
+   "fips": "48319",
+   "name": "Mason",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3990,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 155.5,
+     "pctile": 11,
+     "chg_1y": 31.2,
+     "chg_base": 129.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 87.2,
+     "pctile": 20,
+     "chg_1y": 12.8,
+     "chg_base": 69.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 32.5,
+     "pctile": 25,
+     "chg_1y": 9.3,
+     "chg_base": -50.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.512,
+     "pctile": 22,
+     "chg_1y": 0.14,
+     "chg_base": 0.48
+    }
+   ]
+  },
+  {
+   "fips": "48321",
+   "name": "Matagorda",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 36463,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 314.9,
+     "pctile": 43,
+     "chg_1y": 104.4,
+     "chg_base": 231.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 167.1,
+     "pctile": 36,
+     "chg_1y": 82.3,
+     "chg_base": 125.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 18.2,
+     "pctile": 54,
+     "chg_1y": -10.3,
+     "chg_base": -16.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.743,
+     "pctile": 33,
+     "chg_1y": 0.03,
+     "chg_base": 0.43
+    }
+   ]
+  },
+  {
+   "fips": "48307",
+   "name": "McCulloch",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 7472,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 289.8,
+     "pctile": 58,
+     "chg_1y": 50.1,
+     "chg_base": 279.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 173.6,
+     "pctile": 49,
+     "chg_1y": -38.3,
+     "chg_base": 169.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.1,
+     "pctile": 51,
+     "chg_1y": 1.3,
+     "chg_base": -20.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.722,
+     "pctile": 51,
+     "chg_1y": -0.02,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48311",
+   "name": "McMullen",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 544,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 155.5,
+     "pctile": 5,
+     "chg_1y": 20.8,
+     "chg_base": 123.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 56.5,
+     "pctile": 11,
+     "chg_1y": 12.0,
+     "chg_base": 30.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 26.3,
+     "pctile": 28,
+     "chg_1y": -11.7,
+     "chg_base": -39.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.576,
+     "pctile": 19,
+     "chg_1y": -0.02,
+     "chg_base": 0.58
+    }
+   ]
+  },
+  {
+   "fips": "48327",
+   "name": "Menard",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1956,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 280.3,
+     "pctile": 53,
+     "chg_1y": null,
+     "chg_base": 218.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 132.1,
+     "pctile": 36,
+     "chg_1y": null,
+     "chg_base": 120.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.4,
+     "pctile": 49,
+     "chg_1y": null,
+     "chg_base": -25.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.576,
+     "pctile": 33,
+     "chg_1y": null,
+     "chg_base": 0.49
+    }
+   ]
+  },
+  {
+   "fips": "48331",
+   "name": "Milam",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 26258,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 283.4,
+     "pctile": 25,
+     "chg_1y": 48.4,
+     "chg_base": 256.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 213.0,
+     "pctile": 59,
+     "chg_1y": 70.5,
+     "chg_base": 207.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.9,
+     "pctile": 14,
+     "chg_1y": -34.4,
+     "chg_base": -66.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.549,
+     "pctile": 7,
+     "chg_1y": 0.13,
+     "chg_base": 0.53
+    }
+   ]
+  },
+  {
+   "fips": "48333",
+   "name": "Mills",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 4580,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 272.0,
+     "pctile": 51,
+     "chg_1y": 1.7,
+     "chg_base": 253.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 264.1,
+     "pctile": 78,
+     "chg_1y": 10.7,
+     "chg_base": 254.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.1,
+     "pctile": 35,
+     "chg_1y": 12.7,
+     "chg_base": -20.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.837,
+     "pctile": 77,
+     "chg_1y": 0.04,
+     "chg_base": 0.84
+    }
+   ]
+  },
+  {
+   "fips": "48335",
+   "name": "Mitchell",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 8947,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 222.7,
+     "pctile": 14,
+     "chg_1y": 38.2,
+     "chg_base": 207.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 99.6,
+     "pctile": 19,
+     "chg_1y": 3.6,
+     "chg_base": 95.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 25.7,
+     "pctile": 27,
+     "chg_1y": 2.2,
+     "chg_base": -22.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.59,
+     "pctile": 10,
+     "chg_1y": 0.06,
+     "chg_base": 0.59
+    }
+   ]
+  },
+  {
+   "fips": "48337",
+   "name": "Montague",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 21966,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 175.3,
+     "pctile": 2,
+     "chg_1y": -2.3,
+     "chg_base": 152.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 117.6,
+     "pctile": 15,
+     "chg_1y": 10.1,
+     "chg_base": 111.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.5,
+     "pctile": 29,
+     "chg_1y": -5.9,
+     "chg_base": -63.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.444,
+     "pctile": 3,
+     "chg_1y": -0.1,
+     "chg_base": 0.44
+    }
+   ]
+  },
+  {
+   "fips": "48341",
+   "name": "Moore",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 21891,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 326.8,
+     "pctile": 43,
+     "chg_1y": 39.2,
+     "chg_base": 263.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 217.1,
+     "pctile": 61,
+     "chg_1y": 46.1,
+     "chg_base": 207.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.8,
+     "pctile": 51,
+     "chg_1y": -3.6,
+     "chg_base": -16.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.774,
+     "pctile": 48,
+     "chg_1y": 0.01,
+     "chg_base": 0.69
+    }
+   ]
+  },
+  {
+   "fips": "48343",
+   "name": "Morris",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 12133,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 667.5,
+     "pctile": 100,
+     "chg_1y": 258.7,
+     "chg_base": 614.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 612.3,
+     "pctile": 100,
+     "chg_1y": 321.4,
+     "chg_base": 605.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.7,
+     "pctile": 80,
+     "chg_1y": -9.5,
+     "chg_base": -26.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.875,
+     "pctile": 84,
+     "chg_1y": 0.12,
+     "chg_base": 0.88
+    }
+   ]
+  },
+  {
+   "fips": "48345",
+   "name": "Motley",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 1043,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48347",
+   "name": "Nacogdoches",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 66035,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 446.0,
+     "pctile": 90,
+     "chg_1y": 190.4,
+     "chg_base": 326.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 303.6,
+     "pctile": 90,
+     "chg_1y": 201.8,
+     "chg_base": 279.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 14.3,
+     "pctile": 74,
+     "chg_1y": -19.4,
+     "chg_base": -44.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.881,
+     "pctile": 67,
+     "chg_1y": 0.36,
+     "chg_base": 0.35
+    }
+   ]
+  },
+  {
+   "fips": "48349",
+   "name": "Navarro",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 57181,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 311.4,
+     "pctile": 15,
+     "chg_1y": 139.2,
+     "chg_base": 284.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 179.8,
+     "pctile": 40,
+     "chg_1y": 120.5,
+     "chg_base": 173.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.8,
+     "pctile": 33,
+     "chg_1y": -14.4,
+     "chg_base": -80.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.741,
+     "pctile": 8,
+     "chg_1y": 0.2,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48351",
+   "name": "Newton",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 11954,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 485.8,
+     "pctile": 96,
+     "chg_1y": 168.4,
+     "chg_base": 464.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 400.6,
+     "pctile": 97,
+     "chg_1y": 143.7,
+     "chg_base": 394.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.0,
+     "pctile": 71,
+     "chg_1y": -6.5,
+     "chg_base": -107.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.825,
+     "pctile": 71,
+     "chg_1y": 0.01,
+     "chg_base": 0.82
+    }
+   ]
+  },
+  {
+   "fips": "48353",
+   "name": "Nolan",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 14117,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 295.1,
+     "pctile": 30,
+     "chg_1y": 37.6,
+     "chg_base": 169.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 206.2,
+     "pctile": 55,
+     "chg_1y": 50.2,
+     "chg_base": 184.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 19.2,
+     "pctile": 49,
+     "chg_1y": 5.6,
+     "chg_base": -47.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.769,
+     "pctile": 40,
+     "chg_1y": -0.0,
+     "chg_base": 0.21
+    }
+   ]
+  },
+  {
+   "fips": "48357",
+   "name": "Ochiltree",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 9284,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 309.0,
+     "pctile": 35,
+     "chg_1y": 53.7,
+     "chg_base": 279.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 221.9,
+     "pctile": 64,
+     "chg_1y": 38.6,
+     "chg_base": 215.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.6,
+     "pctile": 48,
+     "chg_1y": 3.0,
+     "chg_base": -3.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.76,
+     "pctile": 43,
+     "chg_1y": -0.04,
+     "chg_base": 0.76
+    }
+   ]
+  },
+  {
+   "fips": "48363",
+   "name": "Palo Pinto",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 30791,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 297.1,
+     "pctile": 34,
+     "chg_1y": 85.6,
+     "chg_base": 236.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 142.3,
+     "pctile": 27,
+     "chg_1y": 45.3,
+     "chg_base": 129.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.0,
+     "pctile": 18,
+     "chg_1y": 0.0,
+     "chg_base": -31.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.676,
+     "pctile": 19,
+     "chg_1y": 0.1,
+     "chg_base": 0.48
+    }
+   ]
+  },
+  {
+   "fips": "48365",
+   "name": "Panola",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 23018,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 440.7,
+     "pctile": 89,
+     "chg_1y": 307.4,
+     "chg_base": 389.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 321.1,
+     "pctile": 92,
+     "chg_1y": 292.7,
+     "chg_base": 314.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.9,
+     "pctile": 35,
+     "chg_1y": -20.1,
+     "chg_base": -43.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.745,
+     "pctile": 33,
+     "chg_1y": 0.41,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48369",
+   "name": "Parmer",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 9678,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 336.9,
+     "pctile": 75,
+     "chg_1y": 59.6,
+     "chg_base": 260.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 214.2,
+     "pctile": 64,
+     "chg_1y": 60.7,
+     "chg_base": 190.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.0,
+     "pctile": 43,
+     "chg_1y": 5.9,
+     "chg_base": -9.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.8,
+     "pctile": 68,
+     "chg_1y": -0.05,
+     "chg_base": 0.4
+    }
+   ]
+  },
+  {
+   "fips": "48371",
+   "name": "Pecos",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 14560,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 201.9,
+     "pctile": 6,
+     "chg_1y": -31.9,
+     "chg_base": 119.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 47.0,
+     "pctile": 6,
+     "chg_1y": 9.7,
+     "chg_base": 38.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 42.0,
+     "pctile": 1,
+     "chg_1y": 0.8,
+     "chg_base": -32.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.494,
+     "pctile": 5,
+     "chg_1y": 0.13,
+     "chg_base": 0.49
+    }
+   ]
+  },
+  {
+   "fips": "48373",
+   "name": "Polk",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 53434,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 226.8,
+     "pctile": 9,
+     "chg_1y": 13.0,
+     "chg_base": 207.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 145.5,
+     "pctile": 28,
+     "chg_1y": -12.1,
+     "chg_base": 137.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.5,
+     "pctile": 41,
+     "chg_1y": 5.2,
+     "chg_base": -49.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.632,
+     "pctile": 15,
+     "chg_1y": 0.04,
+     "chg_base": 0.63
+    }
+   ]
+  },
+  {
+   "fips": "48377",
+   "name": "Presidio",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 5433,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 224.5,
+     "pctile": 33,
+     "chg_1y": 63.7,
+     "chg_base": 206.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 149.7,
+     "pctile": 42,
+     "chg_1y": 57.2,
+     "chg_base": 143.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 36.1,
+     "pctile": 18,
+     "chg_1y": -8.3,
+     "chg_base": -10.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.732,
+     "pctile": 55,
+     "chg_1y": 0.28,
+     "chg_base": 0.73
+    }
+   ]
+  },
+  {
+   "fips": "48379",
+   "name": "Rains",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 13542,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 282.4,
+     "pctile": 45,
+     "chg_1y": 97.1,
+     "chg_base": 268.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 168.7,
+     "pctile": 38,
+     "chg_1y": 63.7,
+     "chg_base": 164.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 18.8,
+     "pctile": 54,
+     "chg_1y": -7.9,
+     "chg_base": -178.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.674,
+     "pctile": 35,
+     "chg_1y": 0.11,
+     "chg_base": 0.67
+    }
+   ]
+  },
+  {
+   "fips": "48383",
+   "name": "Reagan",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3166,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 199.8,
+     "pctile": 15,
+     "chg_1y": 33.8,
+     "chg_base": 189.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 102.4,
+     "pctile": 20,
+     "chg_1y": 60.1,
+     "chg_base": 98.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 33.8,
+     "pctile": 13,
+     "chg_1y": 2.3,
+     "chg_base": -45.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.444,
+     "pctile": 8,
+     "chg_1y": 0.07,
+     "chg_base": 0.44
+    }
+   ]
+  },
+  {
+   "fips": "48385",
+   "name": "Real",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2745,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 147.2,
+     "pctile": 7,
+     "chg_1y": -5.9,
+     "chg_base": 129.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 96.3,
+     "pctile": 23,
+     "chg_1y": -21.0,
+     "chg_base": 87.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 21.0,
+     "pctile": 54,
+     "chg_1y": 0.7,
+     "chg_base": -32.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.32,
+     "pctile": 5,
+     "chg_1y": -0.22,
+     "chg_base": 0.32
+    }
+   ]
+  },
+  {
+   "fips": "48387",
+   "name": "Red River",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 11816,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 344.7,
+     "pctile": 72,
+     "chg_1y": 84.9,
+     "chg_base": 304.6
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 266.8,
+     "pctile": 79,
+     "chg_1y": 122.7,
+     "chg_base": 253.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.0,
+     "pctile": 49,
+     "chg_1y": -28.7,
+     "chg_base": -140.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.712,
+     "pctile": 40,
+     "chg_1y": 0.11,
+     "chg_base": 0.71
+    }
+   ]
+  },
+  {
+   "fips": "48389",
+   "name": "Reeves",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 12138,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 196.4,
+     "pctile": 5,
+     "chg_1y": -27.6,
+     "chg_base": 175.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 86.9,
+     "pctile": 14,
+     "chg_1y": -2.7,
+     "chg_base": 72.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 40.7,
+     "pctile": 2,
+     "chg_1y": 4.4,
+     "chg_base": -25.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.554,
+     "pctile": 7,
+     "chg_1y": -0.02,
+     "chg_base": 0.55
+    }
+   ]
+  },
+  {
+   "fips": "48391",
+   "name": "Refugio",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 6657,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 256.0,
+     "pctile": 32,
+     "chg_1y": -190.6,
+     "chg_base": 173.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 32.9,
+     "pctile": 5,
+     "chg_1y": 9.7,
+     "chg_base": 22.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 29.5,
+     "pctile": 21,
+     "chg_1y": -6.3,
+     "chg_base": -20.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.479,
+     "pctile": 10,
+     "chg_1y": -0.14,
+     "chg_base": 0.42
+    }
+   ]
+  },
+  {
+   "fips": "48393",
+   "name": "Roberts",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 867,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48399",
+   "name": "Runnels",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 9693,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 380.9,
+     "pctile": 81,
+     "chg_1y": 86.0,
+     "chg_base": 338.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 241.4,
+     "pctile": 69,
+     "chg_1y": 28.8,
+     "chg_base": 233.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.1,
+     "pctile": 63,
+     "chg_1y": -9.3,
+     "chg_base": -37.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.88,
+     "pctile": 85,
+     "chg_1y": 0.2,
+     "chg_base": 0.88
+    }
+   ]
+  },
+  {
+   "fips": "48403",
+   "name": "Sabine",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 10012,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 388.8,
+     "pctile": 85,
+     "chg_1y": 120.1,
+     "chg_base": 371.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 380.7,
+     "pctile": 97,
+     "chg_1y": 145.1,
+     "chg_base": 376.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.6,
+     "pctile": 57,
+     "chg_1y": 1.3,
+     "chg_base": -58.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.898,
+     "pctile": 91,
+     "chg_1y": 0.1,
+     "chg_base": 0.9
+    }
+   ]
+  },
+  {
+   "fips": "48405",
+   "name": "San Augustine",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 7722,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 185.7,
+     "pctile": 20,
+     "chg_1y": 76.2,
+     "chg_base": 170.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 122.6,
+     "pctile": 34,
+     "chg_1y": 106.7,
+     "chg_base": 119.9
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 30.9,
+     "pctile": 26,
+     "chg_1y": -37.0,
+     "chg_base": -145.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.356,
+     "pctile": 7,
+     "chg_1y": 0.32,
+     "chg_base": 0.36
+    }
+   ]
+  },
+  {
+   "fips": "48411",
+   "name": "San Saba",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 5787,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 272.4,
+     "pctile": 51,
+     "chg_1y": 13.5,
+     "chg_base": 241.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 243.4,
+     "pctile": 71,
+     "chg_1y": 4.1,
+     "chg_base": 227.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 24.3,
+     "pctile": 42,
+     "chg_1y": 0.4,
+     "chg_base": -23.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.783,
+     "pctile": 65,
+     "chg_1y": 0.01,
+     "chg_base": 0.75
+    }
+   ]
+  },
+  {
+   "fips": "48413",
+   "name": "Schleicher",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 2245,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 199.0,
+     "pctile": 15,
+     "chg_1y": 5.3,
+     "chg_base": 183.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 85.6,
+     "pctile": 17,
+     "chg_1y": 3.5,
+     "chg_base": 84.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 32.0,
+     "pctile": 14,
+     "chg_1y": 5.4,
+     "chg_base": -45.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.571,
+     "pctile": 18,
+     "chg_1y": 0.06,
+     "chg_base": 0.57
+    }
+   ]
+  },
+  {
+   "fips": "48415",
+   "name": "Scurry",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 16162,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 374.2,
+     "pctile": 73,
+     "chg_1y": 93.0,
+     "chg_base": 219.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 189.8,
+     "pctile": 52,
+     "chg_1y": 127.6,
+     "chg_base": 166.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 14.3,
+     "pctile": 78,
+     "chg_1y": -3.8,
+     "chg_base": -40.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.848,
+     "pctile": 68,
+     "chg_1y": 0.03,
+     "chg_base": 0.24
+    }
+   ]
+  },
+  {
+   "fips": "48417",
+   "name": "Shackelford",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3197,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 240.2,
+     "pctile": 27,
+     "chg_1y": 76.6,
+     "chg_base": 228.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 131.3,
+     "pctile": 28,
+     "chg_1y": 79.2,
+     "chg_base": 123.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 17.9,
+     "pctile": 59,
+     "chg_1y": -14.1,
+     "chg_base": -64.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.833,
+     "pctile": 74,
+     "chg_1y": 0.28,
+     "chg_base": 0.83
+    }
+   ]
+  },
+  {
+   "fips": "48419",
+   "name": "Shelby",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 24286,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 350.3,
+     "pctile": 58,
+     "chg_1y": 221.0,
+     "chg_base": 335.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 271.2,
+     "pctile": 78,
+     "chg_1y": 226.5,
+     "chg_base": 268.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.6,
+     "pctile": 42,
+     "chg_1y": -36.2,
+     "chg_base": -159.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.643,
+     "pctile": 18,
+     "chg_1y": 0.36,
+     "chg_base": 0.64
+    }
+   ]
+  },
+  {
+   "fips": "48421",
+   "name": "Sherman",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 2781,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48425",
+   "name": "Somervell",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 10261,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 271.1,
+     "pctile": 39,
+     "chg_1y": 38.5,
+     "chg_base": 227.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 162.7,
+     "pctile": 35,
+     "chg_1y": 19.4,
+     "chg_base": 155.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 18.0,
+     "pctile": 58,
+     "chg_1y": -4.2,
+     "chg_base": -14.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.674,
+     "pctile": 35,
+     "chg_1y": 0.02,
+     "chg_base": 0.67
+    }
+   ]
+  },
+  {
+   "fips": "48427",
+   "name": "Starr",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 66319,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 450.3,
+     "pctile": 88,
+     "chg_1y": 105.6,
+     "chg_base": 379.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 156.0,
+     "pctile": 29,
+     "chg_1y": 10.2,
+     "chg_base": 145.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 19.6,
+     "pctile": 49,
+     "chg_1y": -9.3,
+     "chg_base": -30.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.845,
+     "pctile": 48,
+     "chg_1y": 0.17,
+     "chg_base": 0.8
+    }
+   ]
+  },
+  {
+   "fips": "48429",
+   "name": "Stephens",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 9380,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 267.3,
+     "pctile": 23,
+     "chg_1y": -24.8,
+     "chg_base": 225.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 113.1,
+     "pctile": 22,
+     "chg_1y": 11.9,
+     "chg_base": 108.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 22.5,
+     "pctile": 44,
+     "chg_1y": 6.1,
+     "chg_base": -23.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.663,
+     "pctile": 22,
+     "chg_1y": 0.14,
+     "chg_base": 0.66
+    }
+   ]
+  },
+  {
+   "fips": "48431",
+   "name": "Sterling",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 1349,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 180.7,
+     "pctile": 9,
+     "chg_1y": 97.9,
+     "chg_base": 159.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 129.1,
+     "pctile": 27,
+     "chg_1y": 98.3,
+     "chg_base": 126.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 23.5,
+     "pctile": 37,
+     "chg_1y": 5.0,
+     "chg_base": -51.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.527,
+     "pctile": 13,
+     "chg_1y": 0.35,
+     "chg_base": 0.53
+    }
+   ]
+  },
+  {
+   "fips": "48433",
+   "name": "Stonewall",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1186,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48435",
+   "name": "Sutton",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 3203,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 253.9,
+     "pctile": 42,
+     "chg_1y": -65.0,
+     "chg_base": 218.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 114.1,
+     "pctile": 30,
+     "chg_1y": -70.4,
+     "chg_base": 89.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 27.5,
+     "pctile": 33,
+     "chg_1y": -8.3,
+     "chg_base": 5.3
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.367,
+     "pctile": 8,
+     "chg_1y": -0.36,
+     "chg_base": 0.35
+    }
+   ]
+  },
+  {
+   "fips": "48437",
+   "name": "Swisher",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 6703,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 229.7,
+     "pctile": 23,
+     "chg_1y": null,
+     "chg_base": 129.1
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 153.3,
+     "pctile": 32,
+     "chg_1y": null,
+     "chg_base": 136.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.8,
+     "pctile": 79,
+     "chg_1y": null,
+     "chg_base": -4.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.712,
+     "pctile": 40,
+     "chg_1y": null,
+     "chg_base": 0.65
+    }
+   ]
+  },
+  {
+   "fips": "48443",
+   "name": "Terrell",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 702,
+   "period": "2026Q3",
+   "suppressed": true,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": null,
+     "pctile": null,
+     "chg_1y": null,
+     "chg_base": null
+    }
+   ]
+  },
+  {
+   "fips": "48445",
+   "name": "Terry",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 11720,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 379.9,
+     "pctile": 73,
+     "chg_1y": 96.8,
+     "chg_base": 317.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 324.6,
+     "pctile": 93,
+     "chg_1y": 63.3,
+     "chg_base": 287.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 6.7,
+     "pctile": 100,
+     "chg_1y": -8.6,
+     "chg_base": -21.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.947,
+     "pctile": 99,
+     "chg_1y": 0.09,
+     "chg_base": 0.75
+    }
+   ]
+  },
+  {
+   "fips": "48447",
+   "name": "Throckmorton",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 1554,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 399.8,
+     "pctile": 87,
+     "chg_1y": 212.5,
+     "chg_base": 353.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 264.9,
+     "pctile": 79,
+     "chg_1y": 114.9,
+     "chg_base": 251.0
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 14.3,
+     "pctile": 78,
+     "chg_1y": -7.5,
+     "chg_base": -121.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.703,
+     "pctile": 49,
+     "chg_1y": -0.03,
+     "chg_base": 0.7
+    }
+   ]
+  },
+  {
+   "fips": "48449",
+   "name": "Titus",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 31563,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 335.7,
+     "pctile": 52,
+     "chg_1y": 6.1,
+     "chg_base": 197.2
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 156.3,
+     "pctile": 40,
+     "chg_1y": 34.8,
+     "chg_base": 130.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.3,
+     "pctile": 72,
+     "chg_1y": -4.6,
+     "chg_base": -64.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.8,
+     "pctile": 52,
+     "chg_1y": -0.0,
+     "chg_base": 0.23
+    }
+   ]
+  },
+  {
+   "fips": "48455",
+   "name": "Trinity",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 14384,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 368.3,
+     "pctile": 79,
+     "chg_1y": 235.5,
+     "chg_base": 353.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 305.3,
+     "pctile": 89,
+     "chg_1y": 262.7,
+     "chg_base": 301.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.2,
+     "pctile": 69,
+     "chg_1y": -16.7,
+     "chg_base": -122.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.857,
+     "pctile": 79,
+     "chg_1y": 0.55,
+     "chg_base": 0.86
+    }
+   ]
+  },
+  {
+   "fips": "48457",
+   "name": "Tyler",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 20443,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 382.8,
+     "pctile": 82,
+     "chg_1y": -3.6,
+     "chg_base": 327.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 299.3,
+     "pctile": 88,
+     "chg_1y": 56.5,
+     "chg_base": 286.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.1,
+     "pctile": 69,
+     "chg_1y": -6.4,
+     "chg_base": -190.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.814,
+     "pctile": 66,
+     "chg_1y": 0.15,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48461",
+   "name": "Upton",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 3131,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 115.5,
+     "pctile": 1,
+     "chg_1y": -29.9,
+     "chg_base": 102.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 24.1,
+     "pctile": 2,
+     "chg_1y": -1.8,
+     "chg_base": 18.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 35.1,
+     "pctile": 10,
+     "chg_1y": -3.6,
+     "chg_base": -25.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.309,
+     "pctile": 4,
+     "chg_1y": 0.02,
+     "chg_base": 0.31
+    }
+   ]
+  },
+  {
+   "fips": "48463",
+   "name": "Uvalde",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 24963,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 329.5,
+     "pctile": 49,
+     "chg_1y": 78.0,
+     "chg_base": 241.9
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 162.1,
+     "pctile": 34,
+     "chg_1y": 63.2,
+     "chg_base": 147.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.7,
+     "pctile": 40,
+     "chg_1y": -4.4,
+     "chg_base": -19.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.764,
+     "pctile": 39,
+     "chg_1y": 0.15,
+     "chg_base": 0.72
+    }
+   ]
+  },
+  {
+   "fips": "48465",
+   "name": "Val Verde",
+   "rucc_2023": 5,
+   "cohort": "RUCC5-South",
+   "population": 47835,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 430.9,
+     "pctile": 86,
+     "chg_1y": 40.3,
+     "chg_base": 304.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 135.7,
+     "pctile": 24,
+     "chg_1y": -27.5,
+     "chg_base": 124.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 26.7,
+     "pctile": 14,
+     "chg_1y": 0.4,
+     "chg_base": -8.1
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.896,
+     "pctile": 71,
+     "chg_1y": 0.06,
+     "chg_base": 0.88
+    }
+   ]
+  },
+  {
+   "fips": "48467",
+   "name": "Van Zandt",
+   "rucc_2023": 8,
+   "cohort": "RUCC8-South",
+   "population": 66130,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 392.4,
+     "pctile": 85,
+     "chg_1y": 155.9,
+     "chg_base": 369.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 294.5,
+     "pctile": 87,
+     "chg_1y": 149.6,
+     "chg_base": 287.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.5,
+     "pctile": 65,
+     "chg_1y": -5.5,
+     "chg_base": -96.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.801,
+     "pctile": 60,
+     "chg_1y": 0.22,
+     "chg_base": 0.78
+    }
+   ]
+  },
+  {
+   "fips": "48471",
+   "name": "Walker",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 83842,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 370.8,
+     "pctile": 47,
+     "chg_1y": 46.0,
+     "chg_base": 262.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 239.6,
+     "pctile": 72,
+     "chg_1y": 33.6,
+     "chg_base": 205.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 16.6,
+     "pctile": 61,
+     "chg_1y": -3.6,
+     "chg_base": -30.4
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.819,
+     "pctile": 34,
+     "chg_1y": 0.0,
+     "chg_base": 0.38
+    }
+   ]
+  },
+  {
+   "fips": "48475",
+   "name": "Ward",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 11125,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 220.5,
+     "pctile": 7,
+     "chg_1y": -5.6,
+     "chg_base": 207.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 75.1,
+     "pctile": 5,
+     "chg_1y": -11.9,
+     "chg_base": 62.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 41.4,
+     "pctile": 2,
+     "chg_1y": 7.7,
+     "chg_base": -41.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.63,
+     "pctile": 14,
+     "chg_1y": -0.04,
+     "chg_base": 0.63
+    }
+   ]
+  },
+  {
+   "fips": "48477",
+   "name": "Washington",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 38288,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 244.4,
+     "pctile": 13,
+     "chg_1y": 25.1,
+     "chg_base": 206.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 97.0,
+     "pctile": 9,
+     "chg_1y": 6.4,
+     "chg_base": 83.5
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 29.0,
+     "pctile": 12,
+     "chg_1y": 3.1,
+     "chg_base": -43.8
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.513,
+     "pctile": 5,
+     "chg_1y": 0.02,
+     "chg_base": 0.48
+    }
+   ]
+  },
+  {
+   "fips": "48481",
+   "name": "Wharton",
+   "rucc_2023": 4,
+   "cohort": "RUCC4-South",
+   "population": 42060,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 323.5,
+     "pctile": 19,
+     "chg_1y": 71.1,
+     "chg_base": 263.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 195.0,
+     "pctile": 51,
+     "chg_1y": 57.9,
+     "chg_base": 185.4
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 20.2,
+     "pctile": 44,
+     "chg_1y": -16.0,
+     "chg_base": -17.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.831,
+     "pctile": 39,
+     "chg_1y": 0.13,
+     "chg_base": 0.75
+    }
+   ]
+  },
+  {
+   "fips": "48483",
+   "name": "Wheeler",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 4773,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 151.1,
+     "pctile": 9,
+     "chg_1y": 5.1,
+     "chg_base": 122.4
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 28.8,
+     "pctile": 7,
+     "chg_1y": -5.4,
+     "chg_base": 16.8
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 48.7,
+     "pctile": 6,
+     "chg_1y": 18.2,
+     "chg_base": -0.6
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.544,
+     "pctile": 28,
+     "chg_1y": -0.17,
+     "chg_base": 0.54
+    }
+   ]
+  },
+  {
+   "fips": "48487",
+   "name": "Wilbarger",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 12481,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 222.2,
+     "pctile": 8,
+     "chg_1y": -35.3,
+     "chg_base": 160.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 153.4,
+     "pctile": 31,
+     "chg_1y": -46.6,
+     "chg_base": 105.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.6,
+     "pctile": 79,
+     "chg_1y": -3.6,
+     "chg_base": -15.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.797,
+     "pctile": 48,
+     "chg_1y": -0.03,
+     "chg_base": 0.64
+    }
+   ]
+  },
+  {
+   "fips": "48489",
+   "name": "Willacy",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 19971,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 320.1,
+     "pctile": 46,
+     "chg_1y": 22.6,
+     "chg_base": 262.3
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 175.9,
+     "pctile": 42,
+     "chg_1y": -22.5,
+     "chg_base": 153.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 12.6,
+     "pctile": 86,
+     "chg_1y": -3.8,
+     "chg_base": -22.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.887,
+     "pctile": 82,
+     "chg_1y": 0.04,
+     "chg_base": 0.73
+    }
+   ]
+  },
+  {
+   "fips": "48495",
+   "name": "Winkler",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 7540,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 193.3,
+     "pctile": 4,
+     "chg_1y": -43.7,
+     "chg_base": 184.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 28.1,
+     "pctile": 2,
+     "chg_1y": 6.8,
+     "chg_base": 26.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 38.7,
+     "pctile": 3,
+     "chg_1y": 7.8,
+     "chg_base": -111.0
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.455,
+     "pctile": 3,
+     "chg_1y": 0.18,
+     "chg_base": 0.46
+    }
+   ]
+  },
+  {
+   "fips": "48499",
+   "name": "Wood",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 49688,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 334.6,
+     "pctile": 53,
+     "chg_1y": 42.5,
+     "chg_base": 296.8
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 214.9,
+     "pctile": 61,
+     "chg_1y": 42.8,
+     "chg_base": 203.2
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 13.9,
+     "pctile": 76,
+     "chg_1y": -0.2,
+     "chg_base": -56.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.819,
+     "pctile": 57,
+     "chg_1y": 0.03,
+     "chg_base": 0.73
+    }
+   ]
+  },
+  {
+   "fips": "48501",
+   "name": "Yoakum",
+   "rucc_2023": 9,
+   "cohort": "RUCC9-South",
+   "population": 7438,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 254.9,
+     "pctile": 44,
+     "chg_1y": -50.3,
+     "chg_base": 211.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 170.1,
+     "pctile": 46,
+     "chg_1y": -88.7,
+     "chg_base": 162.7
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 28.8,
+     "pctile": 29,
+     "chg_1y": 13.9,
+     "chg_base": -43.5
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.633,
+     "pctile": 38,
+     "chg_1y": -0.28,
+     "chg_base": 0.63
+    }
+   ]
+  },
+  {
+   "fips": "48503",
+   "name": "Young",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 18154,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 213.9,
+     "pctile": 10,
+     "chg_1y": 93.2,
+     "chg_base": 178.7
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 149.9,
+     "pctile": 38,
+     "chg_1y": 50.9,
+     "chg_base": 130.3
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 15.3,
+     "pctile": 76,
+     "chg_1y": -6.1,
+     "chg_base": -18.2
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.738,
+     "pctile": 39,
+     "chg_1y": 0.21,
+     "chg_base": 0.74
+    }
+   ]
+  },
+  {
+   "fips": "48505",
+   "name": "Zapata",
+   "rucc_2023": 6,
+   "cohort": "RUCC6-South",
+   "population": 13753,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 364.4,
+     "pctile": 64,
+     "chg_1y": 38.2,
+     "chg_base": 280.5
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 25.5,
+     "pctile": 1,
+     "chg_1y": -1.6,
+     "chg_base": 15.6
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 30.3,
+     "pctile": 9,
+     "chg_1y": -2.5,
+     "chg_base": -4.9
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.711,
+     "pctile": 26,
+     "chg_1y": 0.22,
+     "chg_base": 0.7
+    }
+   ]
+  },
+  {
+   "fips": "48507",
+   "name": "Zavala",
+   "rucc_2023": 7,
+   "cohort": "RUCC7-South",
+   "population": 9037,
+   "period": "2026Q3",
+   "suppressed": false,
+   "broadband": [
+    {
+     "metric": "mean_down_mbps",
+     "value": 474.3,
+     "pctile": 99,
+     "chg_1y": 109.8,
+     "chg_base": 356.0
+    },
+    {
+     "metric": "mean_up_mbps",
+     "value": 86.3,
+     "pctile": 12,
+     "chg_1y": 5.5,
+     "chg_base": 77.1
+    },
+    {
+     "metric": "mean_latency_ms",
+     "value": 29.1,
+     "pctile": 15,
+     "chg_1y": -7.4,
+     "chg_base": -32.7
+    },
+    {
+     "metric": "share_tests_100_20",
+     "value": 0.885,
+     "pctile": 82,
+     "chg_1y": 0.44,
+     "chg_base": 0.88
+    }
+   ]
+  }
+ ]
+}

@@ -1,90 +1,132 @@
 """Electric performance layer, v0: reliability by utility, the first per-vendor metric.
 
-Source: EIA Form EIA-861 annual files (Reliability and Service Territory sheets).
+Source: EIA Form EIA-861 annual files (Reliability and Service Territory workbooks).
 Utilities report SAIDI (average outage minutes per customer per year) and SAIFI
 (average interruptions per customer per year), with and without major event
-days, under the IEEE 1366 standard. Lower is better for both.
+days (MED). Most report under the IEEE 1366 standard; some report under another
+standard. R56 uses IEEE when present, else the other standard, and records which.
+Lower is better for both.
 
 Vendor score: a utility's percentile among peer utilities (same ownership type
-and customer-count band) for the same year.
+and customer-count band) in the same year, on SAIDI and SAIFI without MED
+(the day-to-day reliability a utility controls most directly).
 County view: every utility EIA lists as serving the county, with its scores.
-EIA does not report customers by county, so R56 does not average utilities
-into one county number; it lists them.
+EIA does not report customers by county, so R56 lists utilities rather than
+averaging them into one county number.
 
-Status: written, not yet run. www.eia.gov is blocked from the build
-environment; first run will confirm the sheet layout.
+Usage: python electric_eia861.py 2021 2022 2023 2024 2025
 """
 from __future__ import annotations
 
+import re
 import sys
+import unicodedata
 import zipfile
 
 import pandas as pd
 
 from common import DATA, WORK, fetch
 
-ZIP = "https://www.eia.gov/electricity/data/eia861/zip/f861{year}.zip"
+URLS = ["https://www.eia.gov/electricity/data/eia861/zip/f861{y}.zip",
+        "https://www.eia.gov/electricity/data/eia861/archive/zip/f861{y}.zip"]
 OUT_UTIL = DATA / "electric_utility_year.csv"
 OUT_COUNTY = DATA / "electric_county_utilities.csv"
 SIZE_BANDS = [0, 5_000, 20_000, 100_000, 1_000_000, float("inf")]
+SIZE_LABELS = ["<5k", "5k-20k", "20k-100k", "100k-1M", "1M+"]
+# positional columns in the Reliability sheets: three header rows, layout checked on 2021-2025.
+# 2019-2020 files use a different layout; parse them in v1 before adding them.
+IEEE = {"saidi_with_med": 5, "saifi_with_med": 6, "saidi_without_med": 8, "saifi_without_med": 9, "customers": 14}
+OTHER = {"saidi_with_med": 17, "saifi_with_med": 18, "saidi_without_med": 20, "saifi_without_med": 21, "customers": 23}
 
 
-def _sheet(z: zipfile.ZipFile, stem: str) -> pd.DataFrame:
-    name = next(n for n in z.namelist() if stem.lower() in n.lower() and n.lower().endswith((".xlsx", ".xls")))
-    raw = pd.read_excel(z.open(name), header=None, dtype=str)
-    hdr = raw.index[raw.apply(lambda r: r.astype(str).str.contains("Utility Number", case=False).any(), axis=1)][0]
-    top = raw.iloc[hdr - 1].ffill() if hdr > 0 else pd.Series([""] * raw.shape[1])
-    cols = [(f"{t} | {b}" if isinstance(t, str) and t.strip() and t != b else str(b)).strip()
-            for t, b in zip(top, raw.iloc[hdr])]
-    df = raw.iloc[hdr + 1:].copy()
-    df.columns = cols
-    return df
+def _fetch(year: int):
+    last = None
+    dest = WORK / "eia861" / f"f861{year}.zip"
+    for u in URLS:
+        try:
+            path = fetch(u.format(y=year), dest, source_id=f"eia-861-{year}")
+            if zipfile.is_zipfile(path):
+                return path
+            path.unlink()  # EIA answers a moved file with an HTML page, not a 404
+            last = "not a zip"
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise RuntimeError(f"EIA-861 {year} not reachable: {last}")
 
 
-def _col(df: pd.DataFrame, *needles: str) -> str:
-    for c in df.columns:
-        if all(n.lower() in c.lower() for n in needles):
-            return c
-    raise KeyError(needles)
+def _member(z: zipfile.ZipFile, stem: str) -> str:
+    return next(n for n in z.namelist() if n.lower().startswith(stem.lower()) and n.lower().endswith(".xlsx"))
 
 
-def process(year: int) -> tuple[pd.DataFrame, pd.DataFrame]:
-    path = fetch(ZIP.format(year=year), WORK / "eia861" / f"f861{year}.zip", source_id=f"eia-861-{year}")
-    with zipfile.ZipFile(path) as z:
-        rel = _sheet(z, "Reliability")
-        ter = _sheet(z, "Service_Territory")
-    num = lambda s: pd.to_numeric(s, errors="coerce")  # noqa: E731
-    u = pd.DataFrame({
-        "utility_id": rel[_col(rel, "Utility Number")].str.strip(),
-        "utility_name": rel[_col(rel, "Utility Name")],
-        "state": rel[_col(rel, "State")],
-        "ownership": rel[_col(rel, "Ownership")],
-        "saidi_with_med": num(rel[_col(rel, "IEEE", "SAIDI With MED")]),
-        "saifi_with_med": num(rel[_col(rel, "IEEE", "SAIFI With MED")]),
-        "saidi_without_med": num(rel[_col(rel, "IEEE", "SAIDI Without MED")]),
-        "saifi_without_med": num(rel[_col(rel, "IEEE", "SAIFI Without MED")]),
-        "customers": num(rel[_col(rel, "IEEE", "Number of Customers")]),
-    })
-    u = u.dropna(subset=["saidi_with_med"])
+def reliability(z: zipfile.ZipFile, year: int) -> pd.DataFrame:
+    name = _member(z, f"Reliability_{year}")
+    frames = []
+    for sheet in ("Reliability_States", "Reliability_Territories"):
+        raw = pd.read_excel(z.open(name), sheet_name=sheet, header=None, skiprows=3)
+        num = lambda c: pd.to_numeric(raw[c], errors="coerce")  # noqa: E731
+        base = pd.DataFrame({"utility_id": pd.to_numeric(raw[1], errors="coerce").astype("Int64").astype(str), "utility_name": raw[2],
+                             "state": raw[3], "ownership": raw[4]})
+        ieee = pd.DataFrame({k: num(c) for k, c in IEEE.items()})
+        oth = pd.DataFrame({k: num(c) for k, c in OTHER.items()})
+        use_ieee = ieee.saidi_without_med.notna()
+        vals = ieee.where(use_ieee, oth, axis=0)
+        f = pd.concat([base, vals], axis=1)
+        f["standard"] = use_ieee.map({True: "IEEE 1366", False: "other"})
+        frames.append(f)
+    u = pd.concat(frames, ignore_index=True)
+    u = u[u.utility_id.str.fullmatch(r"\d+") & u.saidi_without_med.notna()].copy()
     u["year"] = year
-    u["size_band"] = pd.cut(u.customers, SIZE_BANDS, labels=["<5k", "5-20k", "20-100k", "100k-1M", "1M+"])
-    u["peer_group"] = u.ownership.str.strip() + " / " + u.size_band.astype(str)
-    for m in ["saidi_with_med", "saifi_with_med", "saidi_without_med", "saifi_without_med"]:
-        # lower is better: percentile = share of peers doing worse
+    u["size_band"] = pd.cut(u.customers, SIZE_BANDS, labels=SIZE_LABELS, right=False).astype(str)
+    u["peer_group"] = u.ownership.str.strip() + " / " + u.size_band
+    for m in ["saidi_without_med", "saifi_without_med", "saidi_with_med", "saifi_with_med"]:
+        # lower is better: highest percentile = fewest outage minutes in the peer group
         u[f"{m}_pctile"] = (u.groupby("peer_group")[m].rank(pct=True, ascending=False) * 100).round(0)
+    u["peer_group_size"] = u.groupby("peer_group").utility_id.transform("size")
     u["source_id"] = f"eia-861-{year}"
     u["tier"] = "verified"
-    t = pd.DataFrame({
-        "utility_id": ter[_col(ter, "Utility Number")].str.strip(),
-        "state": ter[_col(ter, "State")].str.strip(),
-        "county_name": ter[_col(ter, "County")].str.strip(),
-    }).drop_duplicates()
+    return u
+
+
+def _norm(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace("saint ", "st ").replace("st. ", "st ").replace("ste. ", "ste ")
+    s = re.sub(r"\b(county|parish|borough|census area|municipality|city and borough|municipio|planning region)\b", "", s)
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def territory(z: zipfile.ZipFile, year: int, names: pd.DataFrame) -> pd.DataFrame:
+    name = _member(z, f"Service_Territory_{year}")
+    t = pd.concat([pd.read_excel(z.open(name), sheet_name=s, dtype=str) for s in ("Counties_States", "Counties_Territories")])
+    t["Utility Number"] = t["Utility Number"].str.replace(r"\.0$", "", regex=True)
+    t = t.rename(columns={"Utility Number": "utility_id", "State": "state", "County": "county_name"})
+    t["key"] = t.state.str.strip() + "|" + t.county_name.fillna("").map(_norm)
+    t = t.merge(names[["key", "fips"]], on="key", how="left")
     t["year"] = year
-    return u, t
+    return t[["year", "utility_id", "state", "county_name", "fips"]].drop_duplicates()
+
+
+def county_names() -> pd.DataFrame:
+    """state abbreviation + normalized county name -> FIPS, from the RUCC 2023 file."""
+    r = pd.read_csv(WORK / "ers" / "rucc2023.csv", dtype=str, encoding="latin-1")
+    r = r.drop_duplicates("FIPS")
+    return pd.DataFrame({"fips": r.FIPS.str.zfill(5), "key": r.State + "|" + r.County_Name.map(_norm)})
+
+
+def main(years: list[int]) -> None:
+    bad = [y for y in years if y < 2021]
+    if bad:
+        raise SystemExit(f"layout not verified for {bad}; v0 supports 2021 onward")
+    names = county_names()
+    us, ts = [], []
+    for y in years:
+        with zipfile.ZipFile(_fetch(y)) as z:
+            us.append(reliability(z, y))
+            ts.append(territory(z, y, names))
+    u, t = pd.concat(us), pd.concat(ts)
+    u.to_csv(OUT_UTIL, index=False)
+    t.to_csv(OUT_COUNTY, index=False)
+    print(len(u), "utility-years with reliability;", t.fips.isna().sum(), "of", len(t), "territory rows unmatched to FIPS")
+    print(t[t.fips.isna()].head(15).to_string())
 
 
 if __name__ == "__main__":
-    years = [int(a) for a in sys.argv[1:]] or [2024]
-    us, ts = zip(*(process(y) for y in years))
-    pd.concat(us).to_csv(OUT_UTIL, index=False)
-    pd.concat(ts).to_csv(OUT_COUNTY, index=False)  # county names; joined to FIPS in score.py
+    main([int(a) for a in sys.argv[1:]] or list(range(2021, 2026)))

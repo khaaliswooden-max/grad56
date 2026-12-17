@@ -41,7 +41,7 @@ Every value carries its source id, retrieval date and a tier, following the Rura
 
 ## Scores
 
-- **Percentile in cohort** (0-100, 100 = best): rank among non-suppressed counties in the same cohort and period, direction set per metric (lower latency and fewer outage minutes are better).
+- **Percentile in cohort** (0-100, 100 = best): rank among non-suppressed counties in the same cohort and period, direction set per metric (lower latency and fewer outage minutes are better). A county in a region cohort of fewer than 15 counties (Puerto Rico, the Island Areas, some Northeast codes) is ranked against every county nationwide with the same RUCC code; its cohort label ends in `-US`.
 - **1-year change**: against the same quarter or year one year earlier.
 - **Change since base**: against the same quarter or year of the first year on record.
 - **No composite score** in v0. A composite hides trade-offs and invites method disputes before the benchmark has a track record. A grade may come after two full cycles.
@@ -55,7 +55,7 @@ A county-period below the minimum sample (100 speed tests for broadband) is publ
 | Sector | Metric | Source | Tier | Status |
 | --- | --- | --- | --- | --- |
 | Broadband | Measured mean download, upload, latency; share of tests at 100/20 Mbps or better (all providers combined) | Ookla open data, fixed tiles, quarterly since 2019 Q1 | verified | Built |
-| Electric | SAIDI and SAIFI with and without major event days, by utility | EIA-861 | verified (utility), listed by county | Written, awaiting data host |
+| Electric | SAIDI and SAIFI with and without major event days, by utility, ranked against peer utilities | EIA-861, 2021-2025 | verified (utility), listed by county | Built |
 | Broadband | Locations served at 100/20 by provider | FCC Broadband Data Collection | verified | Phase 2 (needs FCC API access) |
 | Health | Service lines kept vs closed; operating margin trend | CMS Provider of Services; CMS cost reports | verified | Phase 2 |
 | Large projects | Jobs and taxable value promised vs delivered | Texas Comptroller JETI and Chapter 313 reports | verified | Phase 2, into the Commitment Ledger |
@@ -71,6 +71,9 @@ A county-period below the minimum sample (100 speed tests for broadband) is publ
 
 ## Known limits of v0
 
-- County boundaries are the Census 2017 cartographic file at 1:10m (via us-atlas) until TIGER/Line 2023 is reachable from the build environment. Speed-test tiles near a county line can be assigned to the neighbor.
+- County boundaries are Census TIGER/Line 2023, matching RUCC 2023 (Connecticut is counted by its nine planning regions).
+- EIA-861 lists utilities by county name. 218 of 59,279 utility-county rows (0.4%) do not match a 2023 county, mostly Connecticut's old counties and Alaska's old census areas; those rows are left unmatched rather than guessed.
+- EIA-861 2019-2020 files use a different layout and are not yet parsed.
+- Rural Texas under RUCC 2023 is 168 counties. The GRAD monopoly plan's working number, 174, comes from the Texas Comptroller's count of micropolitan and non-core counties (Fiscal Notes, Aug 2023), which used the earlier metro delineation.
 - Ookla data comes from people who choose to run a speed test. It measures delivered speed well and coverage poorly; coverage comes from the FCC data in phase 2.
 - Ookla tile values are means, not medians, and are weighted by test count.

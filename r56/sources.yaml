@@ -9,23 +9,26 @@ ookla-fixed-tiles:
 us-atlas-counties-2017:
   name: us-atlas 3.0.1, Census cartographic county boundaries 2017, 1:10m
   url: https://www.npmjs.com/package/us-atlas
-  status: in_use (interim; replace with census-tiger-2023)
+  status: retired (used before the Census host was reachable; kept as a fallback)
 census-tiger-2023:
   name: Census TIGER/Line county boundaries 2023
-  url: https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/
-  status: blocked (host not allowed in build environment)
+  url: https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip
+  status: in_use
 ers-rucc-2023:
   name: USDA ERS Rural-Urban Continuum Codes 2023
-  url: https://ers.usda.gov/data-products/rural-urban-continuum-codes
-  status: written, blocked (host not allowed in build environment)
-census-acs5-B01003:
-  name: Census ACS 5-year total population by county
-  url: https://api.census.gov/data/{year}/acs/acs5
-  status: written, blocked (host not allowed in build environment)
+  url: https://www.ers.usda.gov/media/5768/2023-rural-urban-continuum-codes.csv
+  page: https://www.ers.usda.gov/data-products/rural-urban-continuum-codes
+  status: in_use
+census-pep:
+  name: Census Population Estimates Program, county totals (vintage 2025)
+  url: https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv
+  status: in_use
+  note: the Census Data API (api.census.gov) now requires a key; PEP files need none
 eia-861:
   name: EIA Form EIA-861 annual electric utility data (Reliability, Service Territory)
   url: https://www.eia.gov/electricity/data/eia861/
-  status: written, blocked (host not allowed in build environment)
+  vintage: 2021-2025 parsed; 2019-2020 layout differs
+  status: in_use
 fcc-bdc:
   name: FCC Broadband Data Collection, fixed availability by provider
   url: https://broadbandmap.fcc.gov/data-download

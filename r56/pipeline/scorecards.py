@@ -29,7 +29,13 @@ def slug(s: str) -> str:
 def fmt(v, unit):
     if pd.isna(v):
         return "—"
-    return f"{v:.0%}" if unit == "share" else f"{v:,.1f}"
+    if unit == "share":
+        return f"{v:.0%}"
+    return f"{v:.2f}" if unit == "x" else f"{v:,.1f}"
+
+
+def pint(v):
+    return "—" if pd.isna(v) else str(int(v))
 
 
 def fmt_chg(v, unit):
@@ -40,9 +46,18 @@ def fmt_chg(v, unit):
 
 def main() -> None:
     ctx = pd.read_csv(DATA / "context_county.csv", dtype={"fips": str})
-    sc = pd.read_csv(DATA / "scores_broadband_county_quarter.csv", dtype={"fips": str})
+    sc = pd.read_csv(DATA / "scores_broadband_county_quarter.csv.gz", dtype={"fips": str})
+    ctx["rucc_2023"] = ctx.rucc_2023.astype("Int64")
     tx = ctx[(ctx.state_fips.astype(str).str.zfill(2) == "48") & ctx.rural].sort_values("name")
     latest = sc.period.max()
+    eu_all = pd.read_csv(DATA / "electric_utility_year.csv", dtype={"utility_id": str})
+    eu_all = eu_all[eu_all.state == "TX"]
+    ey = int(eu_all.year.max())
+    prior = eu_all[eu_all.year == ey - 1].set_index("utility_id").saidi_without_med
+    eu = eu_all[eu_all.year == ey].copy()
+    eu["saidi_chg_1y"] = eu.utility_id.map(prior).rsub(eu.saidi_without_med)
+    ter = pd.read_csv(DATA / "electric_county_utilities.csv", dtype={"utility_id": str, "fips": str})
+    ter = ter[ter.year == ey][["utility_id", "fips"]]
     first = sc.period[sc.period.str.endswith(latest[-1])].min()
     OUTDIR.mkdir(parents=True, exist_ok=True)
     cards, index_rows = [], []
@@ -51,7 +66,8 @@ def main() -> None:
         metrics = []
         lines = [f"# {c['name']} County, Texas: R56 scorecard", "",
                  f"FIPS {c.fips} · RUCC 2023 code {c.rucc_2023} · peer cohort `{c.cohort}` · "
-                 f"population {int(c.population):,} ({c.population_source}) · generated {today()}", "",
+                 f"population {int(c.population):,} ({c.population_source}; {c.pop_change_since_2020:+.1%} since 2020) · "
+                 f"generated {today()}", "",
                  f"## Broadband, measured ({latest})", "",
                  "All providers combined, from Ookla open speed-test data. Percentile is against the county's "
                  f"peer cohort (100 = best). Long-run change is against {first}.", "",
@@ -71,8 +87,23 @@ def main() -> None:
         supp = bool(rows.suppressed.iloc[0]) if len(rows) else True
         if supp:
             lines += ["", f"Fewer than 100 speed tests this quarter: values suppressed."]
-        lines += ["", "## Electric reliability", "",
-                  "Pending: utility reliability by vendor (EIA-861) lands once the data host is reachable.", "",
+        lines += ["", f"## Electric reliability, by utility ({ey})", "",
+                  "Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, "
+                  "excluding major event days. Percentile is against peer utilities (same ownership type and "
+                  "size), 100 = most reliable. A utility's number covers its whole system in the state, not just "
+                  "this county.", ""]
+        serv = ter[(ter.fips == c.fips)].merge(eu, on="utility_id", how="inner").drop_duplicates("utility_id")
+        if serv.empty:
+            lines += ["No reliability report on file for the utilities EIA lists here.", ""]
+        else:
+            lines += ["| Utility | Ownership | Outage minutes | Percentile | 1-year change | Interruptions | Percentile | Standard |",
+                      "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+            for _, u in serv.sort_values("customers", ascending=False).iterrows():
+                lines.append(f"| {u.utility_name} | {u.ownership} | {fmt(u.saidi_without_med, "min")} | "
+                             f"{pint(u.saidi_without_med_pctile)} | {fmt_chg(u.saidi_chg_1y, 'min')} | "
+                             f"{fmt(u.saifi_without_med, "x")} | {pint(u.saifi_without_med_pctile)} | {u.standard} |")
+            lines.append("")
+        lines += [
                   "## Commitments", "",
                   "No vendor commitments recorded for this county yet. The ledger format is in "
                   "`r56/commitments/`.", "",
@@ -91,8 +122,20 @@ def main() -> None:
         f"{len(tx)} Texas counties are nonmetro under RUCC 2023 (codes 4-9). The GRAD monopoly plan's working "
         "denominator is 174 (Texas Comptroller, Fiscal Notes Aug 2023); the two definitions differ slightly.", "",
         f"Latest period: {latest}. Generated {today()}.", "",
+        "Vendor view: [Texas electric utilities](utilities.md).", "",
         "| County | RUCC 2023 | Population | Download, Mbps | Download percentile in cohort |",
         "| --- | --- | --- | --- | --- |", *index_rows, ""]))
+    # vendor view: every Texas utility with a reliability report
+    ut = ["# R56 vendor scorecard: Texas electric utilities", "",
+          f"EIA-861 {ey}, outage minutes and interruptions per customer excluding major event days. Percentile is "
+          "against peer utilities nationwide with the same ownership type and size band (100 = most reliable).", "",
+          "| Utility | Ownership | Customers | Outage minutes | Percentile | 1-year change | Interruptions | Percentile | Peer group (n) |",
+          "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for _, u in eu.sort_values("saidi_without_med_pctile", ascending=False).iterrows():
+        ut.append(f"| {u.utility_name} | {u.ownership} | {u.customers:,.0f} | {fmt(u.saidi_without_med, "min")} | "
+                  f"{pint(u.saidi_without_med_pctile)} | {fmt_chg(u.saidi_chg_1y, 'min')} | {fmt(u.saifi_without_med, "x")} | "
+                  f"{pint(u.saifi_without_med_pctile)} | {u.peer_group} ({int(u.peer_group_size)}) |")
+    (OUTDIR / "utilities.md").write_text("\n".join(ut + [""]))
     (DATA / "scorecards_texas.json").write_text(json.dumps(
         {"generated": today(), "period": latest, "counties": cards}, indent=1))
     print(len(tx), "Texas rural scorecards written for", latest)

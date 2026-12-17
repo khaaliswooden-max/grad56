@@ -9,11 +9,12 @@ The public layer is computed for every U.S. county. Adoption and sales work is f
 | Part | State |
 | --- | --- |
 | Method v0, sources registry, ontology v0.2 additions | Written |
+| Context layer: RUCC 2023 cohorts and Census population for 3,235 counties and county equivalents, incl. Puerto Rico and the Island Areas (`data/context_county.csv`) | Built |
 | Broadband performance, every county, 2019 Q1 to 2026 Q3 (`data/broadband_ookla_county_quarter.csv`) | Built |
-| Context layer and peer cohorts (`pipeline/context.py`) | Written; waits on USDA ERS and Census hosts |
-| Electric reliability by utility (`pipeline/electric_eia861.py`) | Written; waits on EIA host |
+| Electric reliability by utility, 2021 to 2025 (`data/electric_utility_year.csv`, `data/electric_county_utilities.csv`) | Built |
+| Scores: percentile in cohort, 1-year change, change since base (`data/scores_broadband_county_quarter.csv`) | Built |
+| Rural Texas scorecards, one per county, plus a Texas utility vendor view (`scorecards/texas/`) | Built |
 | Commitment Ledger format (`commitments/`) | Written; no rows yet |
-| Rural Texas scorecards (`scorecards/texas/`) | Generated once cohorts exist |
 
 ## Run
 
@@ -22,8 +23,8 @@ pip install -r r56/requirements.txt
 cd r56/pipeline
 export R56_WORK=~/r56data            # raw downloads go here, not into the repo
 python broadband_ookla.py all        # about 30 quarterly files, ~350 MB each, deleted after use
-python context.py                    # RUCC 2023 + ACS population -> peer cohorts
-python electric_eia861.py 2024
+python context.py                    # RUCC 2023 + Census population estimates -> peer cohorts
+python electric_eia861.py            # EIA-861, 2021-2025
 python score.py
 python scorecards.py
 ```
