@@ -15,6 +15,26 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 
 Fewer than 100 speed tests this quarter: values suppressed.
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 97% | 77 | +4 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 3% | 72 | -4 pts |
+| Fiber to the home | 97% | 89 | +4 pts |
+| Gigabit available (1,000/100) | 97% | 89 | +97 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Mid-Plains Rural Telephone Cooperative, Inc. | 61% |
+| T-Mobile USA, Inc. | 48% |
+| Cap Rock Telephone Cooperative, Inc. | 36% |
+| Verizon Communications Inc. | 26% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

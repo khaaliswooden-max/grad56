@@ -15,6 +15,28 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 
 Fewer than 100 speed tests this quarter: values suppressed.
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 88% | 52 | +8 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 10% | 49 | -7 pts |
+| Fiber to the home | 84% | 69 | +5 pts |
+| Gigabit available (1,000/100) | 84% | 69 | +25 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Santa Rosa Telephone Cooperative, Inc. | 64% |
+| Dialog Telecom, LLC | 63% |
+| Uniti Group Inc. | 56% |
+| T-Mobile USA, Inc. | 48% |
+| Verizon Communications Inc. | 43% |
+| Cap Rock Telephone Cooperative, Inc. | 22% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

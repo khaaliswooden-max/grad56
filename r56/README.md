@@ -18,7 +18,7 @@ The public layer is computed for every U.S. county. Adoption and sales work is f
 | Commitment Ledger: Chapter 313 jobs and investment promises vs reported results, 1,629 rows (`commitments/commitments.csv`) | Built (phase 2) |
 | Vendor views: Texas utilities, rural Texas hospitals, promises made in rural Texas (`scorecards/texas/`) | Built |
 | Public page with county lookup: getruralamericadone.com/r56 (`index.html`, `r56.js`) | Built (phase 2) |
-| FCC provider coverage | Waiting on an FCC account token |
+| Broadband coverage reported by providers, every county, 8 FCC releases from Dec 2022, plus fixed providers per rural county (`data/broadband_fcc_county.csv.gz`, `data/broadband_fcc_county_providers.csv`) | Built (phase 2) |
 
 ## Run
 
@@ -29,6 +29,7 @@ export R56_WORK=~/r56data            # raw downloads go here, not into the repo
 python broadband_ookla.py all        # about 30 quarterly files, ~350 MB each, deleted after use
 python context.py                    # RUCC 2023 + Census population estimates -> peer cohorts
 python electric_eia861.py            # EIA-861, 2021-2025
+FCC_BDC_USERNAME=... FCC_BDC_TOKEN=... python broadband_fcc.py   # FCC National Broadband Map, every release
 python health_cms.py                 # CMS hospital general information, current release
 python commitments_tx313.py          # Comptroller Chapter 313 reports -> Commitment Ledger
 python score.py
@@ -38,5 +39,7 @@ python scorecards.py
 Every downloaded file is logged in `data/source-archive.jsonl` with its URL, retrieval date, size and SHA-256, so each score can be traced to the exact file it came from.
 
 ## License note
+
+FCC and other federal data are public domain.
 
 Ookla open data is CC BY-NC-SA 4.0: attribution required, non-commercial use, share-alike. Public R56 scorecards derived from it carry the same terms. Paid vendor products cannot be built on the Ookla-derived metrics without a commercial license from Ookla.

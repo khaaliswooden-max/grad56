@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 24.4 | 36 | -0.2 | -62.1 |
 | Tests at 100/20 Mbps or better | 74% | 41 | +16 pts | +72 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 96% | 69 | +45 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 3% | 65 | -40 pts |
+| Fiber to the home | 46% | 32 | +20 pts |
+| Gigabit available (1,000/100) | 48% | 24 | +21 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Valley Telephone Cooperative, Inc. (TX) | 96% |
+| T-Mobile USA, Inc. | 51% |
+| Hill Country Telephone Cooperative, Inc. | 47% |
+| Charter Communications | 47% |
+| Frontier Communications Corporation | 36% |
+| AT&T Inc. | 29% |
+| Verizon Communications Inc. | 26% |
+| 4ip Technology and Media LLC | 8% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

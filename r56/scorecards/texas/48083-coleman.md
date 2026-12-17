@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 17.1 | 63 | -3.3 | -19.7 |
 | Tests at 100/20 Mbps or better | 72% | 41 | +18 pts | +71 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 93% | 62 | +45 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 4% | 67 | -7 pts |
+| Fiber to the home | 76% | 60 | +28 pts |
+| Gigabit available (1,000/100) | 82% | 72 | +35 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Coleman County Telephone Cooperative, Inc. | 96% |
+| AMG Technology Investment Group LLC | 68% |
+| T-Mobile USA, Inc. | 52% |
+| Frontier Communications Corporation | 29% |
+| Verizon Communications Inc. | 25% |
+| AT&T Inc. | 9% |
+| Craion, Inc. | 5% |
+| Taylor Telephone Cooperative, Inc. | 3% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

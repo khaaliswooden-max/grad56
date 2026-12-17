@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 16.6 | 61 | -3.6 | -30.4 |
 | Tests at 100/20 Mbps or better | 82% | 34 | +0 pts | +38 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 83% | 7 | +19 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 13% | 6 | -11 pts |
+| Fiber to the home | 50% | 38 | +21 pts |
+| Gigabit available (1,000/100) | 50% | 32 | +21 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| T-Mobile USA, Inc. | 54% |
+| AT&T Inc. | 53% |
+| Optimum Communications | 52% |
+| Verizon Communications Inc. | 27% |
+| MSEC Communications, LLC | 21% |
+| AMG Technology Investment Group LLC | 20% |
+| Comcast Corporation | 13% |
+| Uniti Group Inc. | 4% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

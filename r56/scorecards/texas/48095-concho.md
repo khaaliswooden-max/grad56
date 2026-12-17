@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 28.2 | 24 | +2.4 | -29.7 |
 | Tests at 100/20 Mbps or better | 68% | 37 | +28 pts | +68 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 60% | 11 | +21 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 29% | 9 | -24 pts |
+| Fiber to the home | 49% | 32 | +21 pts |
+| Gigabit available (1,000/100) | 49% | 32 | +21 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| AMG Technology Investment Group LLC | 72% |
+| AT&T Inc. | 25% |
+| Central Texas Telephone Cooperative, Inc. | 24% |
+| Frontier Communications Corporation | 23% |
+| Verizon Communications Inc. | 20% |
+| VGI Technology, Inc. | 13% |
+| Coleman County Telephone Cooperative, Inc. | 5% |
+| JAB Wireless, Inc. | 5% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

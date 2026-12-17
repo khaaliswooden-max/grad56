@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 20.9 | 39 | -5.6 | -41.8 |
 | Tests at 100/20 Mbps or better | 58% | 10 | +14 pts | +56 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 83% | 12 | +33 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 10% | 16 | -26 pts |
+| Fiber to the home | 68% | 54 | +31 pts |
+| Gigabit available (1,000/100) | 69% | 49 | +33 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| Colorado Valley Telephone Cooperative, Inc. | 88% |
+| T-Mobile USA, Inc. | 54% |
+| Cable One, Inc. | 33% |
+| Frontier Communications Corporation | 21% |
+| Verizon Communications Inc. | 10% |
+| JAB Wireless, Inc. | 9% |
+| AMG Technology Investment Group LLC | 9% |
+| AT&T Inc. | 9% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

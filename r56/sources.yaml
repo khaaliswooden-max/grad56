@@ -31,8 +31,10 @@ eia-861:
   status: in_use
 fcc-bdc:
   name: FCC Broadband Data Collection, fixed availability by provider
-  url: https://broadbandmap.fcc.gov/data-download
-  status: planned (phase 2; the public data API needs an FCC account username and token, saved as environment variables)
+  url: https://broadbandmap.fcc.gov/api/public/map (files "Summary by Geography Type - Other Geographies", fixed; "Provider Summary by Geography Type"; "Provider List")
+  vintage: every availability release from 2022-12-31 (2022-06-30 has no county summary file)
+  license: public domain (U.S. government work)
+  status: in_use (headers username + hash_value; FCC account token)
 cms-hospital-general-information:
   name: CMS Care Compare, Hospital General Information (dataset xubh-q36u)
   url: https://data.cms.gov/provider-data/dataset/xubh-q36u

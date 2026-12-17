@@ -13,6 +13,30 @@ All providers combined, from Ookla open speed-test data. Percentile is against t
 | Latency, measured | 23.8 | 28 | -7.1 | -24.1 |
 | Tests at 100/20 Mbps or better | 39% | 2 | +1 pts | +36 pts |
 
+## Broadband, reported by providers (FCC, as of 2026-06-30)
+
+What providers report they can deliver to the county's residential locations, from the FCC National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = fewest unserved). Change is against 2022-12-31.
+
+| Metric | Share of homes | Percentile in cohort | Change since 2022-12-31 |
+| --- | --- | --- | --- |
+| Served at 100/20 Mbps (wired or licensed fixed wireless) | 74% | 6 | +31 pts |
+| Unserved (nothing wired or licensed fixed wireless at 25/3) | 20% | 4 | -27 pts |
+| Fiber to the home | 29% | 12 | +11 pts |
+| Gigabit available (1,000/100) | 29% | 9 | +11 pts |
+
+Fixed providers by share of the county's homes they report serving (satellite left out):
+
+| Provider | Share of homes |
+| --- | --- |
+| T-Mobile USA, Inc. | 54% |
+| AMG Technology Investment Group LLC | 43% |
+| 360 Communications, Inc. (OK, AR & TX) | 38% |
+| JAB Wireless, Inc. | 37% |
+| Cable One, Inc. | 30% |
+| Verizon Communications Inc. | 27% |
+| Frontier Communications Corporation | 27% |
+| Zulu Internet Inc. | 16% |
+
 ## Electric reliability, by utility (2025)
 
 Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, excluding major event days. Percentile is against peer utilities (same ownership type and size), 100 = most reliable. A utility's number covers its whole system in the state, not just this county.

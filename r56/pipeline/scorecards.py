@@ -13,6 +13,12 @@ import pandas as pd
 from common import DATA, ROOT, today
 
 OUTDIR = ROOT / "scorecards" / "texas"
+FCC_LABEL = {
+    "share_served_100_20": "Served at 100/20 Mbps (wired or licensed fixed wireless)",
+    "share_unserved": "Unserved (nothing wired or licensed fixed wireless at 25/3)",
+    "share_fiber": "Fiber to the home",
+    "share_gigabit": "Gigabit available (1,000/100)",
+}
 LABEL = {
     "mean_down_mbps": ("Download speed, measured", "Mbps"),
     "mean_up_mbps": ("Upload speed, measured", "Mbps"),
@@ -62,6 +68,11 @@ def main() -> None:
     ter = pd.read_csv(DATA / "electric_county_utilities.csv", dtype={"utility_id": str, "fips": str})
     ter = ter[ter.year == ey][["utility_id", "fips"]]
     first = sc.period[sc.period.str.endswith(latest[-1])].min()
+    fcc = pd.read_csv(DATA / "broadband_fcc_county.csv.gz", dtype={"fips": str})
+    fcc_asof = fcc.as_of.max()
+    fcc_base = fcc.as_of.min()
+    fcc = fcc[fcc.as_of == fcc_asof].set_index(["fips", "metric"])
+    prov = pd.read_csv(DATA / "broadband_fcc_county_providers.csv", dtype={"fips": str, "provider_id": str})
     hosp = pd.read_csv(DATA / "health_hospitals.csv", dtype={"fips": str, "ccn": str})
     hosp["star_rating"] = hosp.star_rating.astype("Int64")
     hrel = hosp.cms_release.iloc[0]
@@ -94,6 +105,26 @@ def main() -> None:
         supp = bool(rows.suppressed.iloc[0]) if len(rows) else True
         if supp:
             lines += ["", f"Fewer than 100 speed tests this quarter: values suppressed."]
+        lines += ["", f"## Broadband, reported by providers (FCC, as of {fcc_asof})", "",
+                  "What providers report they can deliver to the county's residential locations, from the FCC "
+                  "National Broadband Map. Percentile is against the peer cohort (100 = best; for unserved, 100 = "
+                  f"fewest unserved). Change is against {fcc_base}.", "",
+                  "| Metric | Share of homes | Percentile in cohort | Change since " + fcc_base + " |",
+                  "| --- | --- | --- | --- |"]
+        fm = []
+        for m, name in FCC_LABEL.items():
+            r = fcc.loc[(c.fips, m)] if (c.fips, m) in fcc.index else None
+            lines.append(f"| {name} | {'—' if r is None else fmt(r.value, 'share')} | "
+                         f"{'—' if r is None or pd.isna(r.pctile) else int(r.pctile)} | "
+                         f"{'—' if r is None else fmt_chg(r.chg_base, 'share')} |")
+            fm.append({"metric": m, "value": None if r is None else round(float(r.value), 4),
+                       "pctile": None if r is None or pd.isna(r.pctile) else int(r.pctile),
+                       "chg_base": None if r is None or pd.isna(r.chg_base) else round(float(r.chg_base), 4)})
+        pv = prov[prov.fips == c.fips].head(8)
+        if len(pv):
+            lines += ["", "Fixed providers by share of the county's homes they report serving (satellite left out):", "",
+                      "| Provider | Share of homes |", "| --- | --- |"]
+            lines += [f"| {r.provider} | {fmt(r.share_residential, 'share')} |" for _, r in pv.iterrows()]
         lines += ["", f"## Electric reliability, by utility ({ey})", "",
                   "Every utility EIA lists as serving this county. Outage minutes and interruptions per customer, "
                   "excluding major event days. Percentile is against peer utilities (same ownership type and "
@@ -150,6 +181,8 @@ def main() -> None:
         cards.append({"fips": c.fips, "name": c["name"], "rucc_2023": int(c.rucc_2023), "cohort": c.cohort,
                       "population": int(c.population), "period": latest, "suppressed": supp, "broadband": metrics,
                       "utilities": serv.utility_id.tolist(),
+                      "fcc": fm,
+                      "providers": [{"name": r.provider, "share": round(float(r.share_residential), 4)} for _, r in pv.iterrows()],
                       "hospitals": [{"ccn": h.ccn, "name": h["name"], "city": h.city, "type": h.hospital_type,
                                      "emergency": h.emergency_services,
                                      "stars": None if pd.isna(h.star_rating) else int(h.star_rating),
@@ -216,7 +249,7 @@ def main() -> None:
         lt.append(f"| {v} | {int(r.scored)} | {int(r.kept)} | {int(r.partial)} | {int(r.missed)} | {r.share_kept:.0%} | {int(r.open)} |")
     (OUTDIR / "commitments.md").write_text("\n".join(lt + [""]))
     (DATA / "scorecards_texas.json").write_text(json.dumps(
-        {"generated": today(), "period": latest, "electric_year": ey, "cms_release": hrel,
+        {"generated": today(), "period": latest, "electric_year": ey, "fcc_as_of": fcc_asof, "fcc_base": fcc_base, "cms_release": hrel,
          "utilities": [{"id": u.utility_id, "name": u.utility_name, "ownership": u.ownership,
                         "customers": None if pd.isna(u.customers) else int(u.customers),
                         "saidi": None if pd.isna(u.saidi_without_med) else round(float(u.saidi_without_med), 1),

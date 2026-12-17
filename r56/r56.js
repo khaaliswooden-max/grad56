@@ -8,6 +8,12 @@
     mean_latency_ms: ["Latency, measured", "ms"],
     share_tests_100_20: ["Tests at 100/20 Mbps or better", "share"]
   };
+  var FCC = {
+    share_served_100_20: "Served at 100/20 Mbps (wired or licensed fixed wireless)",
+    share_unserved: "Unserved (no wired or licensed fixed wireless at 25/3)",
+    share_fiber: "Fiber to the home",
+    share_gigabit: "Gigabit available (1,000/100)"
+  };
   var form = document.getElementById("r56-form");
   var input = document.getElementById("r56-q");
   var status = document.getElementById("r56-status");
@@ -62,6 +68,20 @@
           return "<tr><th scope=\"row\">" + l[0] + (l[1] === "share" ? "" : " (" + l[1] + ")") + "</th>" +
             td(val(m.value, l[1]), 1) + td(dash(m.pctile), 1) + td(chg(m.chg_1y, l[1]), 1) + td(chg(m.chg_base, l[1]), 1) + "</tr>";
         }));
+    }
+
+    h += "<h3>Broadband, reported by providers (FCC, as of " + esc(db.fcc_as_of) + ")</h3>";
+    h += '<p class="note">What providers report they can deliver to the county&rsquo;s homes, from the FCC National Broadband Map. For unserved, a higher percentile means fewer unserved homes.</p>';
+    h += table([["Metric"], ["Share of homes", 1], ["Percentile in cohort", 1], ["Change since " + db.fcc_base, 1]],
+      (c.fcc || []).map(function (m) {
+        return "<tr><th scope=\"row\">" + FCC[m.metric] + "</th>" + td(val(m.value, "share"), 1) + td(dash(m.pctile), 1) +
+          td(chg(m.chg_base, "share"), 1) + "</tr>";
+      }));
+    if ((c.providers || []).length) {
+      h += '<p class="note" style="margin-top:16px">Fixed providers by share of the county&rsquo;s homes they report serving. Satellite providers are left out.</p>';
+      h += table([["Provider"], ["Share of homes", 1]], c.providers.map(function (p) {
+        return "<tr><th scope=\"row\">" + esc(p.name) + "</th>" + td(val(p.share, "share"), 1) + "</tr>";
+      }));
     }
 
     h += "<h3>Electric reliability, by utility (" + db.electric_year + ")</h3>";
