@@ -52,9 +52,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Christus Mother Frances Hospital Sulphur Springs (Sulphur Springs) | Acute Care Hospitals | Yes | 4 | 74 | 1 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Christus Mother Frances Hospital Sulphur Springs (Sulphur Springs) | Acute Care Hospitals | Yes | 4 | 74 | 1 | 3 → 3 → 4 → 3 → 4 → 4 → 4 → 4 |
 
 ## Commitments
 
@@ -62,19 +62,19 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Bright Arrow Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1528) |
-| Bright Arrow Solar, LLC | chapter 313 | $275,000,000 qualified investment proposed in the application | 2023-01-01 | $275,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1528) |
-| Stampede Solar Project, LLC | chapter 313 | 7 qualified jobs committed in the application | 2023-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1562) |
-| Stampede Solar Project, LLC | chapter 313 | $192,800,000 qualified investment proposed in the application | 2023-01-01 | $192,800,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1562) |
-| Hopkins Energy, LLC | chapter 313 | 2 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1383) |
-| Hopkins Energy, LLC | chapter 313 | $144,000,000 qualified investment proposed in the application | 2024-01-01 | $152,771,128 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1383) |
-| Hopkins Energy, LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1384) |
-| Hopkins Energy, LLC | chapter 313 | $96,000,000 qualified investment proposed in the application | 2024-01-01 | $130,414,377 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1384) |
-| Pine Forest Solar I, LLC | chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1686) |
-| Pine Forest Solar I, LLC | chapter 313 | $252,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1686) |
-| Ashoka Steel Mills LLC | chapter 313 | 10 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1768) |
-| Ashoka Steel Mills LLC | chapter 313 | $187,523,682 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1768) |
-| CH Solterra LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1662) |
-| CH Solterra LLC | chapter 313 | $15,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1662) |
+| Bright Arrow Solar, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1528) |
+| Bright Arrow Solar, LLC | Chapter 313 | $275,000,000 qualified investment proposed in the application | 2023-01-01 | $275,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1528) |
+| Stampede Solar Project, LLC | Chapter 313 | 7 qualified jobs committed in the application | 2023-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1562) |
+| Stampede Solar Project, LLC | Chapter 313 | $192,800,000 qualified investment proposed in the application | 2023-01-01 | $192,800,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1562) |
+| Hopkins Energy, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1383) |
+| Hopkins Energy, LLC | Chapter 313 | $144,000,000 qualified investment proposed in the application | 2024-01-01 | $152,771,128 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1383) |
+| Hopkins Energy, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1384) |
+| Hopkins Energy, LLC | Chapter 313 | $96,000,000 qualified investment proposed in the application | 2024-01-01 | $130,414,377 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1384) |
+| Pine Forest Solar I, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1686) |
+| Pine Forest Solar I, LLC | Chapter 313 | $252,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1686) |
+| Ashoka Steel Mills LLC | Chapter 313 | 10 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1768) |
+| Ashoka Steel Mills LLC | Chapter 313 | $187,523,682 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1768) |
+| CH Solterra LLC | Chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1662) |
+| CH Solterra LLC | Chapter 313 | $15,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1662) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

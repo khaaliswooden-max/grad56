@@ -57,11 +57,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2019-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
-| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2019-01-01 | $43,958,637 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
-| Bluebell Solar II, LLC | chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
-| Bluebell Solar II, LLC | chapter 313 | $110,000,000 qualified investment proposed in the application | 2021-01-01 | $132,334,083 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
-| Lacy Creek Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
-| Lacy Creek Wind, LLC | chapter 313 | $94,771,600 qualified investment proposed in the application | 2023-01-01 | $123,543,078 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
+| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2019-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
+| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2019-01-01 | $43,958,637 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
+| Bluebell Solar II, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
+| Bluebell Solar II, LLC | Chapter 313 | $110,000,000 qualified investment proposed in the application | 2021-01-01 | $132,334,083 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
+| Lacy Creek Wind, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
+| Lacy Creek Wind, LLC | Chapter 313 | $94,771,600 qualified investment proposed in the application | 2023-01-01 | $123,543,078 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

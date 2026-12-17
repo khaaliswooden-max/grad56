@@ -50,10 +50,10 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Big Spring State Hospital (Big Spring) | Psychiatric | No | not rated | — | 0 |
-| Shannon Medical Center (Big Spring) | Acute Care Hospitals | Yes | not rated | — | 1 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Big Spring State Hospital (Big Spring) | Psychiatric | No | not rated | — | 0 | not rated |
+| Shannon Medical Center (Big Spring) | Acute Care Hospitals | Yes | not rated | — | 1 | 2 → 2 → 2 → 2 → 1 → — → — → — |
 
 ## Commitments
 
@@ -61,9 +61,9 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Gunsight Mountain Wind Energy | chapter 313 | 6 qualified jobs committed in the application | 2017-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1017) |
-| Gunsight Mountain Wind Energy | chapter 313 | $169,200,000 qualified investment proposed in the application | 2017-01-01 | $151,277,960 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1017) |
-| HYFUELS BIG SPRING LLC | chapter 313 | 5 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1920) |
-| HYFUELS BIG SPRING LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1920) |
+| Gunsight Mountain Wind Energy | Chapter 313 | 6 qualified jobs committed in the application | 2017-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1017) |
+| Gunsight Mountain Wind Energy | Chapter 313 | $169,200,000 qualified investment proposed in the application | 2017-01-01 | $151,277,960 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1017) |
+| HYFUELS BIG SPRING LLC | Chapter 313 | 5 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1920) |
+| HYFUELS BIG SPRING LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1920) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

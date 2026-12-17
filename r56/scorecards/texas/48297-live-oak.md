@@ -59,7 +59,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Charter Oak Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1992) |
-| Charter Oak Solar, LLC | chapter 313 | $312,500,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1992) |
+| Charter Oak Solar, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1992) |
+| Charter Oak Solar, LLC | Chapter 313 | $312,500,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1992) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

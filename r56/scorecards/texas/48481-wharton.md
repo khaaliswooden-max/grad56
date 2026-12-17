@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| El Campo Memorial Hospital (El Campo) | Acute Care Hospitals | Yes | 3 | 44 | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| El Campo Memorial Hospital (El Campo) | Acute Care Hospitals | Yes | 3 | 44 | 0 | 3 → 3 → 2 → 2 → — → — → — → 3 |
 
 ## Commitments
 
@@ -60,19 +60,19 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hecate Energy Ramsey, LLC | chapter 313 | 5 qualified jobs committed in the application | 2022-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1355) |
-| Hecate Energy Ramsey, LLC | chapter 313 | $455,000,000 qualified investment proposed in the application | 2022-01-01 | $289,576,839 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1355) |
-| BERNARD CREEK SOLAR, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1420) |
-| BERNARD CREEK SOLAR, LLC | chapter 313 | $146,655,000 qualified investment proposed in the application | 2022-01-01 | $202,078,638 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1420) |
-| Bernard Creek Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2022-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1540) |
-| Bernard Creek Solar LLC | chapter 313 | $70,000,000 qualified investment proposed in the application | 2022-01-01 | $102,496,149 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1540) |
-| Red Tailed Hawk Solar LLC | chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1390) |
-| Red Tailed Hawk Solar LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2023-01-01 | $300,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1390) |
-| GulfStar Power LLC | chapter 313 | 2 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1588) |
-| GulfStar Power LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2024-01-01 | $175,714,734 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1588) |
-| Erin Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1665) |
-| Erin Solar LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2024-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1665) |
-| OCI SunRoper LLC | chapter 313 | 1 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1663) |
-| OCI SunRoper LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1663) |
+| Hecate Energy Ramsey, LLC | Chapter 313 | 5 qualified jobs committed in the application | 2022-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1355) |
+| Hecate Energy Ramsey, LLC | Chapter 313 | $455,000,000 qualified investment proposed in the application | 2022-01-01 | $289,576,839 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1355) |
+| BERNARD CREEK SOLAR, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1420) |
+| BERNARD CREEK SOLAR, LLC | Chapter 313 | $146,655,000 qualified investment proposed in the application | 2022-01-01 | $202,078,638 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1420) |
+| Bernard Creek Solar LLC | Chapter 313 | 1 qualified jobs committed in the application | 2022-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1540) |
+| Bernard Creek Solar LLC | Chapter 313 | $70,000,000 qualified investment proposed in the application | 2022-01-01 | $102,496,149 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1540) |
+| Red Tailed Hawk Solar LLC | Chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1390) |
+| Red Tailed Hawk Solar LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2023-01-01 | $300,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1390) |
+| GulfStar Power LLC | Chapter 313 | 2 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1588) |
+| GulfStar Power LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2024-01-01 | $175,714,734 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1588) |
+| Erin Solar LLC | Chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1665) |
+| Erin Solar LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2024-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1665) |
+| OCI SunRoper LLC | Chapter 313 | 1 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1663) |
+| OCI SunRoper LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1663) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

@@ -52,9 +52,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Otto Kaiser Memorial Hospital (Kenedy) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Otto Kaiser Memorial Hospital (Kenedy) | Critical Access Hospitals | Yes | not rated | — | 0 | 3 → 4 → — → — → — → — → — → — |
 
 ## Commitments
 
@@ -62,9 +62,9 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Edwards Lime Gathering, LLC | chapter 313 | 10 qualified jobs committed in the application | 2015-01-01 | 12 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=231) |
-| Edwards Lime Gathering, LLC | chapter 313 | $73,600,000 qualified investment proposed in the application | 2015-01-01 | $103,472,145 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=231) |
-| ETC Texas Pipeline LTD | chapter 313 | 15 qualified jobs committed in the application | 2015-01-01 | 15 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=234) |
-| ETC Texas Pipeline LTD | chapter 313 | $176,400,000 qualified investment proposed in the application | 2015-01-01 | $180,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=234) |
+| Edwards Lime Gathering, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2015-01-01 | 12 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=231) |
+| Edwards Lime Gathering, LLC | Chapter 313 | $73,600,000 qualified investment proposed in the application | 2015-01-01 | $103,472,145 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=231) |
+| ETC Texas Pipeline LTD | Chapter 313 | 15 qualified jobs committed in the application | 2015-01-01 | 15 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=234) |
+| ETC Texas Pipeline LTD | Chapter 313 | $176,400,000 qualified investment proposed in the application | 2015-01-01 | $180,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=234) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

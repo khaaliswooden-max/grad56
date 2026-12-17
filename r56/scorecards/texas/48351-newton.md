@@ -57,11 +57,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Texas Renewable Fuels LLC | chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1647) |
-| Texas Renewable Fuels LLC | chapter 313 | $698,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1647) |
-| Texas Renewable Fuels LLC | chapter 313 | 10 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1648) |
-| Texas Renewable Fuels LLC | chapter 313 | $598,500,000 qualified investment proposed in the application | 2030-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1648) |
-| 12 Mile Solar, LLC | chapter 313 | 3 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1966) |
-| 12 Mile Solar, LLC | chapter 313 | $589,664,223 qualified investment proposed in the application | 2030-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1966) |
+| Texas Renewable Fuels LLC | Chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1647) |
+| Texas Renewable Fuels LLC | Chapter 313 | $698,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1647) |
+| Texas Renewable Fuels LLC | Chapter 313 | 10 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1648) |
+| Texas Renewable Fuels LLC | Chapter 313 | $598,500,000 qualified investment proposed in the application | 2030-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1648) |
+| 12 Mile Solar, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1966) |
+| 12 Mile Solar, LLC | Chapter 313 | $589,664,223 qualified investment proposed in the application | 2030-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1966) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

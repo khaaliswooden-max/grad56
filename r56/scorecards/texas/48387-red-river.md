@@ -61,11 +61,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Delilah Solar Energy LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1385) |
-| Delilah Solar Energy LLC | chapter 313 | $57,435,374 qualified investment proposed in the application | 2024-01-01 | $34,736,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1385) |
-| Delilah Solar Energy, LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1453) |
-| Delilah Solar Energy, LLC | chapter 313 | $190,325,064 qualified investment proposed in the application | 2024-01-01 | $199,980,481 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1453) |
-| Delilah Solar Energy II LLC | chapter 313 | 1 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1386) |
-| Delilah Solar Energy II LLC | chapter 313 | $308,468,609 qualified investment proposed in the application | 2026-01-01 | $47,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1386) |
+| Delilah Solar Energy LLC | Chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1385) |
+| Delilah Solar Energy LLC | Chapter 313 | $57,435,374 qualified investment proposed in the application | 2024-01-01 | $34,736,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1385) |
+| Delilah Solar Energy, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1453) |
+| Delilah Solar Energy, LLC | Chapter 313 | $190,325,064 qualified investment proposed in the application | 2024-01-01 | $199,980,481 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1453) |
+| Delilah Solar Energy II LLC | Chapter 313 | 1 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1386) |
+| Delilah Solar Energy II LLC | Chapter 313 | $308,468,609 qualified investment proposed in the application | 2026-01-01 | $47,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1386) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

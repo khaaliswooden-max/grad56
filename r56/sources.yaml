@@ -27,7 +27,7 @@ census-pep:
 eia-861:
   name: EIA Form EIA-861 annual electric utility data (Reliability, Service Territory)
   url: https://www.eia.gov/electricity/data/eia861/
-  vintage: 2021-2025 parsed; 2019-2020 layout differs
+  vintage: 2019-2025 (2019-2020 files have two header rows; 2019 adds a leading column)
   status: in_use
 fcc-bdc:
   name: FCC Broadband Data Collection, fixed availability by provider
@@ -38,7 +38,7 @@ fcc-bdc:
 cms-hospital-general-information:
   name: CMS Care Compare, Hospital General Information (dataset xubh-q36u)
   url: https://data.cms.gov/provider-data/dataset/xubh-q36u
-  vintage: current release only (2026-10-26 at first build); earlier releases are in the CMS archive, not yet back-filled
+  vintage: current release (2026-10-26 at first build)
   status: in_use
 tx-comptroller-ch313:
   name: Texas Comptroller, Chapter 313 biennial progress reports (open data table ch313-biennial-details)
@@ -46,7 +46,15 @@ tx-comptroller-ch313:
   page: https://comptroller.texas.gov/economy/development/prop-tax/ch313/reports/96-1359-2025.php
   vintage: report year 2023
   status: in_use (Commitment Ledger)
+cms-hospital-archive:
+  name: CMS Provider Data archive, hospitals theme (annual zips of every release)
+  url: https://data.cms.gov/provider-data/api/1/archive/aggregate/theme/hospitals/relative
+  vintage: first release on or after July 1 of each year, 2019 to 2025
+  status: in_use (star rating history)
 tx-comptroller-jeti:
-  name: Texas Comptroller, JETI (Chapter 403) agreements
-  url: https://comptroller.texas.gov/economy/development/prop-tax/jeti/
-  status: planned (JETI agreements start in 2024; few promises are due yet)
+  name: Texas Comptroller, JETI (Gov't Code ch. 403, subch. T) agreements
+  url: https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php
+  table: https://api.comptroller.texas.gov/open-data/v1/tables/jeti?limit=1000
+  files: https://assets.comptroller.texas.gov/open-data/jeti/ (agreements, 2026 biennial reports)
+  vintage: current-agreements list and 2026 biennial reports, retrieved 2026-12-17
+  status: in_use (Commitment Ledger; contact and signer names in the reports are not read)

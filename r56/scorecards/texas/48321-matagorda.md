@@ -51,10 +51,10 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Matagorda Regional Medical Center (Bay City) | Acute Care Hospitals | Yes | 5 | 94 | 0 |
-| Palacios Community Medical Center (Palacios) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Matagorda Regional Medical Center (Bay City) | Acute Care Hospitals | Yes | 5 | 94 | 0 | 3 → 3 → 2 → 3 → 3 → 2 → 4 → 5 |
+| Palacios Community Medical Center (Palacios) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -62,27 +62,30 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Hydril Company;Tenaris Bay City, Inc | chapter 313 | 200 qualified jobs committed in the application | 2017-01-01 | 445 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=284) |
-| Hydril Company;Tenaris Bay City, Inc | chapter 313 | $1,153,000,000 qualified investment proposed in the application | 2017-01-01 | $1,938,533,399 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=284) |
-| OQ Chemicals Corporation formerly Oxea Corporation | chapter 313 | 16 qualified jobs committed in the application | 2018-01-01 | 20 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1028) |
-| OQ Chemicals Corporation formerly Oxea Corporation | chapter 313 | $130,000,000 qualified investment proposed in the application | 2018-01-01 | $113,029,495 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1028) |
-| Peyton Creek Wind Farm, LLC | chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1307) |
-| Peyton Creek Wind Farm, LLC | chapter 313 | $145,350,000 qualified investment proposed in the application | 2020-01-01 | $145,350,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1307) |
-| Air Liquide Large Industries U.S. LP | chapter 313 | 4 qualified jobs committed in the application | 2021-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1308) |
-| Air Liquide Large Industries U.S. LP | chapter 313 | $107,000,000 qualified investment proposed in the application | 2021-01-01 | $105,534,100 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1308) |
-| Danish Fields Solar | chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1470) |
-| Danish Fields Solar | chapter 313 | $30,000,000 qualified investment proposed in the application | 2023-01-01 | $281,547,248 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1470) |
-| Lavaca Bay Solar Project LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1590) |
-| Lavaca Bay Solar Project LLC | chapter 313 | $214,560,000 qualified investment proposed in the application | 2024-01-01 | $30,228,167 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1590) |
-| HIF USA LLC | chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1668) |
-| HIF USA LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1668) |
-| HIF USA LLC | chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1685) |
-| HIF USA LLC | chapter 313 | $246,500,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1685) |
-| Evergreen Renewable Energy, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1844) |
-| Evergreen Renewable Energy, LLC | chapter 313 | $210,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1844) |
-| RWE Renewables Development, LLC | chapter 313 | 2 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1846) |
-| RWE Renewables Development, LLC | chapter 313 | $144,900,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1846) |
-| Roehm America LLC | chapter 313 | 10 qualified jobs committed in the application | 2029-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1483) |
-| Roehm America LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2029-01-01 | $381,906,448 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1483) |
+| Hydril Company;Tenaris Bay City, Inc | Chapter 313 | 200 qualified jobs committed in the application | 2017-01-01 | 445 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=284) |
+| Hydril Company;Tenaris Bay City, Inc | Chapter 313 | $1,153,000,000 qualified investment proposed in the application | 2017-01-01 | $1,938,533,399 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=284) |
+| OQ Chemicals Corporation formerly Oxea Corporation | Chapter 313 | 16 qualified jobs committed in the application | 2018-01-01 | 20 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1028) |
+| OQ Chemicals Corporation formerly Oxea Corporation | Chapter 313 | $130,000,000 qualified investment proposed in the application | 2018-01-01 | $113,029,495 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1028) |
+| Peyton Creek Wind Farm, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1307) |
+| Peyton Creek Wind Farm, LLC | Chapter 313 | $145,350,000 qualified investment proposed in the application | 2020-01-01 | $145,350,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1307) |
+| Air Liquide Large Industries U.S. LP | Chapter 313 | 4 qualified jobs committed in the application | 2021-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1308) |
+| Air Liquide Large Industries U.S. LP | Chapter 313 | $107,000,000 qualified investment proposed in the application | 2021-01-01 | $105,534,100 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1308) |
+| Danish Fields Solar | Chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1470) |
+| Danish Fields Solar | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2023-01-01 | $281,547,248 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1470) |
+| Lavaca Bay Solar Project LLC | Chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1590) |
+| Lavaca Bay Solar Project LLC | Chapter 313 | $214,560,000 qualified investment proposed in the application | 2024-01-01 | $30,228,167 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1590) |
+| Formosa Plastics Corporation, Texas | JETI | 10 required jobs (Gov't Code 403.604) | 2027-12-31 | 0 | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0005/J0005-formosa-palacios-agmt.pdf) |
+| Formosa Plastics Corporation, Texas | JETI | $20,000,000 required investment (Gov't Code 403.604) | 2027-12-31 | $10,565,772 | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0005/J0005-formosaplasticscorporationtexas-palacios-2026biennialreport.pdf) |
+| Formosa Plastics Corporation, Texas | JETI | $150,000,000 investment proposed in the application | 2027-12-31 | $10,565,772 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| HIF USA LLC | Chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1668) |
+| HIF USA LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1668) |
+| HIF USA LLC | Chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1685) |
+| HIF USA LLC | Chapter 313 | $246,500,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1685) |
+| Evergreen Renewable Energy, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1844) |
+| Evergreen Renewable Energy, LLC | Chapter 313 | $210,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1844) |
+| RWE Renewables Development, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1846) |
+| RWE Renewables Development, LLC | Chapter 313 | $144,900,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1846) |
+| Roehm America LLC | Chapter 313 | 10 qualified jobs committed in the application | 2029-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1483) |
+| Roehm America LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2029-01-01 | $381,906,448 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1483) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

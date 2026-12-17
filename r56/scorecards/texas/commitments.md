@@ -1,6 +1,6 @@
 # R56 vendor scorecard: promises made in rural Texas
 
-Commitment Ledger, Chapter 313 agreements (Texas Comptroller, report year 2023). 467 agreements in rural Texas counties, 929 promises, 490 already due. A promise is kept when the reported value meets the promised value by the due date, partial at 80% or more, missed below that. Investment promises are the estimate given in the application, not the legal minimum.
+Commitment Ledger: Chapter 313 agreements (Texas Comptroller, report year 2023) and JETI agreements (Comptroller current-agreements list and 2026 biennial reports). 477 agreements in rural Texas counties (10 JETI), 949 promises, 490 already due. A promise is kept when the reported value meets the promised value by the due date, partial at 80% or more, missed below that. "Proposed" investment is the estimate given in the application; "required" is the legal minimum. JETI promises fall due at the end of the first tax year of the incentive period (Gov't Code 403.604); the first JETI promises come due on 2026-12-31, so none is scored yet.
 
 | Company | Promises due | Kept | Partial | Missed | Share kept | Not yet due |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Commitment Ledger, Chapter 313 agreements (Texas Comptroller, report year 2023).
 | FLAT TOP WIND I, LLC | 2 | 1 | 1 | 0 | 50% | 0 |
 | Foard City Wind, LLC | 2 | 1 | 1 | 0 | 50% | 0 |
 | Formosa Olefins, LLC;Formosa Plastics Corporation, Texas | 2 | 1 | 0 | 1 | 50% | 0 |
-| Formosa Plastics Corporation, Texas | 2 | 1 | 1 | 0 | 50% | 0 |
+| Formosa Plastics Corporation, Texas | 2 | 1 | 1 | 0 | 50% | 3 |
 | Goldthwaite Wind Energy LLC | 2 | 1 | 1 | 0 | 50% | 0 |
 | Gunsight Mountain Wind Energy | 2 | 1 | 1 | 0 | 50% | 0 |
 | HEREFORD WIND, LLC | 2 | 1 | 1 | 0 | 50% | 0 |

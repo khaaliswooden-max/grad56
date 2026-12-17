@@ -55,11 +55,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Sendero Wind Energy, LLC | chapter 313 | 3 qualified jobs committed in the application | 2016-01-01 | 6 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=327) |
-| Sendero Wind Energy, LLC | chapter 313 | $113,390,000 qualified investment proposed in the application | 2016-01-01 | $122,719,677 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=327) |
-| Barranca Wind Energy, LLC | chapter 313 | 3 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1452) |
-| Barranca Wind Energy, LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1452) |
-| Bullhead Wind LLC | chapter 313 | 3 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1726) |
-| Bullhead Wind LLC | chapter 313 | $349,769,843 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1726) |
+| Sendero Wind Energy, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2016-01-01 | 6 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=327) |
+| Sendero Wind Energy, LLC | Chapter 313 | $113,390,000 qualified investment proposed in the application | 2016-01-01 | $122,719,677 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=327) |
+| Barranca Wind Energy, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1452) |
+| Barranca Wind Energy, LLC | Chapter 313 | $25,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1452) |
+| Bullhead Wind LLC | Chapter 313 | 3 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1726) |
+| Bullhead Wind LLC | Chapter 313 | $349,769,843 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1726) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

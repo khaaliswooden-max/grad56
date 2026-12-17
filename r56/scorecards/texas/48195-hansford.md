@@ -53,9 +53,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Hansford County Hospital (Spearman) | Critical Access Hospitals | Yes | not rated | — | 1 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hansford County Hospital (Spearman) | Critical Access Hospitals | Yes | not rated | — | 1 | not rated |
 
 ## Commitments
 
@@ -63,13 +63,13 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| PALO DURO WIND ENERGY, LLC | chapter 313 | 2 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=319) |
-| PALO DURO WIND ENERGY, LLC | chapter 313 | $66,300,000 qualified investment proposed in the application | 2016-01-01 | $64,232,768 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=319) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | 8 qualified jobs committed in the application | 2023-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1541) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | $321,060,759 qualified investment proposed in the application | 2023-01-01 | $388,427,924 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1541) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | 4 qualified jobs committed in the application | 2023-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1574) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | $145,557,103 qualified investment proposed in the application | 2023-01-01 | $194,213,962 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1574) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | 8 qualified jobs committed in the application | 2023-01-01 | 9 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1587) |
-| GREAT PRAIRIE WIND, LLC | chapter 313 | $293,034,819 qualified investment proposed in the application | 2023-01-01 | $336,637,535 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1587) |
+| PALO DURO WIND ENERGY, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=319) |
+| PALO DURO WIND ENERGY, LLC | Chapter 313 | $66,300,000 qualified investment proposed in the application | 2016-01-01 | $64,232,768 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=319) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | 8 qualified jobs committed in the application | 2023-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1541) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | $321,060,759 qualified investment proposed in the application | 2023-01-01 | $388,427,924 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1541) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2023-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1574) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | $145,557,103 qualified investment proposed in the application | 2023-01-01 | $194,213,962 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1574) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | 8 qualified jobs committed in the application | 2023-01-01 | 9 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1587) |
+| GREAT PRAIRIE WIND, LLC | Chapter 313 | $293,034,819 qualified investment proposed in the application | 2023-01-01 | $336,637,535 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1587) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

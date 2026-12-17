@@ -57,7 +57,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stella Wind Farm, LLC | chapter 313 | 5 qualified jobs committed in the application | 2019-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1176) |
-| Stella Wind Farm, LLC | chapter 313 | $265,000,000 qualified investment proposed in the application | 2019-01-01 | $244,048,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1176) |
+| Stella Wind Farm, LLC | Chapter 313 | 5 qualified jobs committed in the application | 2019-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1176) |
+| Stella Wind Farm, LLC | Chapter 313 | $265,000,000 qualified investment proposed in the application | 2019-01-01 | $244,048,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1176) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

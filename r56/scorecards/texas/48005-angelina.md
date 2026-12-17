@@ -51,11 +51,11 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Chi St Lukes Health Memorial Lufkin (Lufkin) | Acute Care Hospitals | Yes | 2 | 17 | 2 |
-| Oceans Behavioral Hospital Of Lufkin Llc (Lufkin) | Psychiatric | No | not rated | — | 0 |
-| Woodland Heights Medical Center (Lufkin) | Acute Care Hospitals | Yes | 3 | 44 | 1 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Chi St Lukes Health Memorial Lufkin (Lufkin) | Acute Care Hospitals | Yes | 2 | 17 | 2 | 1 → 3 → 3 → 2 → 2 → 3 → 3 → 2 |
+| Oceans Behavioral Hospital Of Lufkin Llc (Lufkin) | Psychiatric | No | not rated | — | 0 | not rated |
+| Woodland Heights Medical Center (Lufkin) | Acute Care Hospitals | Yes | 3 | 44 | 1 | 4 → 4 → 3 → 3 → 3 → 4 → 3 → 3 |
 
 ## Commitments
 
@@ -63,7 +63,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Azalea Springs Solar Park LLC | chapter 313 | 3 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
-| Azalea Springs Solar Park LLC | chapter 313 | $199,421,053 qualified investment proposed in the application | 2025-01-01 | $2,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
+| Azalea Springs Solar Park LLC | Chapter 313 | 3 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
+| Azalea Springs Solar Park LLC | Chapter 313 | $199,421,053 qualified investment proposed in the application | 2025-01-01 | $2,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1582) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

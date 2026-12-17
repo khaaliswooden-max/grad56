@@ -96,18 +96,18 @@
 
     h += "<h3>Hospitals (CMS release " + esc(db.cms_release) + ")</h3>";
     h += '<p class="note">Star rating is CMS&rsquo;s overall rating (1 to 5). Percentile is against hospitals of the same type nationwide. Most critical access hospitals report too few measures for a star rating.</p>';
-    h += c.hospitals.length ? table([["Hospital"], ["Type"], ["Emergency"], ["Stars", 1], ["Percentile in type", 1]],
+    h += c.hospitals.length ? table([["Hospital"], ["Type"], ["Emergency"], ["Stars", 1], ["Percentile in type", 1], ["Stars by year, " + db.stars_from + " to now"]],
       c.hospitals.map(function (x) {
         return "<tr><th scope=\"row\">" + esc(x.name) + " (" + esc(x.city) + ")</th>" + td(esc(x.type)) + td(esc(x.emergency)) +
-          td(x.stars == null ? "not rated" : x.stars, 1) + td(dash(x.pctile), 1) + "</tr>";
+          td(x.stars == null ? "not rated" : x.stars, 1) + td(dash(x.pctile), 1) + td(esc(x.history)) + "</tr>";
       })) : '<p class="r56-empty">No Medicare-certified hospital in this county.</p>';
 
     h += "<h3>Commitments</h3>";
     var cl = c.commitments || [];
     h += cl.length ? '<p class="note">Promises from public agreements, scored when due.</p>' +
-      table([["Vendor"], ["Promise"], ["Due"], ["Delivered", 1], ["Status"], ["Source"]],
+      table([["Vendor"], ["Program"], ["Promise"], ["Due"], ["Delivered", 1], ["Status"], ["Source"]],
         cl.map(function (k) {
-          return "<tr><th scope=\"row\">" + esc(k.vendor) + "</th>" + td(esc(k.promise)) + "<td style=\"white-space:nowrap\">" + esc(k.due_on) + "</td>" +
+          return "<tr><th scope=\"row\">" + esc(k.vendor) + "</th>" + td(esc(k.kind || "")) + td(esc(k.promise)) + "<td style=\"white-space:nowrap\">" + esc(k.due_on) + "</td>" +
             td(dash(k.delivered), 1) + td(esc(k.status)) + td('<a href="' + esc(k.source_url) + '" rel="noopener">' + esc(k.source_tier) + "</a>") + "</tr>";
         })) : '<p class="r56-empty">No vendor commitments recorded for this county yet.</p>';
 

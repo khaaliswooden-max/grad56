@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Medical Arts Hospital (Lamesa) | Acute Care Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Medical Arts Hospital (Lamesa) | Acute Care Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -60,12 +60,12 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| MESQUITE CREEK WIND, LLC | chapter 313 | 6 qualified jobs committed in the application | 2016-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=316) |
-| MESQUITE CREEK WIND, LLC | chapter 313 | $299,200,000 qualified investment proposed in the application | 2016-01-01 | $250,841,789 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=316) |
-| BNB Lamesa Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1033) |
-| BNB Lamesa Solar, LLC | chapter 313 | $162,846,000 qualified investment proposed in the application | 2017-01-01 | $144,621,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1033) |
-| TREX US GREEN HOLLY LLC | chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1708) |
-| TREX US GREEN HOLLY LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2025-01-01 | $170,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1708) |
-| TREX US RED HOLLY, LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2025-01-01 | $120,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1709) |
+| MESQUITE CREEK WIND, LLC | Chapter 313 | 6 qualified jobs committed in the application | 2016-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=316) |
+| MESQUITE CREEK WIND, LLC | Chapter 313 | $299,200,000 qualified investment proposed in the application | 2016-01-01 | $250,841,789 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=316) |
+| BNB Lamesa Solar, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1033) |
+| BNB Lamesa Solar, LLC | Chapter 313 | $162,846,000 qualified investment proposed in the application | 2017-01-01 | $144,621,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1033) |
+| TREX US GREEN HOLLY LLC | Chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1708) |
+| TREX US GREEN HOLLY LLC | Chapter 313 | $25,000,000 qualified investment proposed in the application | 2025-01-01 | $170,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1708) |
+| TREX US RED HOLLY, LLC | Chapter 313 | $25,000,000 qualified investment proposed in the application | 2025-01-01 | $120,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1709) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.
