@@ -13,26 +13,45 @@
 
 (() => {
 
-  /* Nav: border on scroll, mobile toggle */
+  /* Nav: border on scroll, mobile toggle, drop-down groups (markup from tools/nav.py) */
   const nav = document.querySelector(".nav");
-  const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
-  const toggle = document.querySelector(".nav__toggle");
-  toggle?.addEventListener("click", () => {
-    const open = nav.classList.toggle("is-open");
-    toggle.setAttribute("aria-expanded", String(open));
-  });
-  document.querySelectorAll(".nav__links a").forEach(a =>
-    a.addEventListener("click", () => { nav.classList.remove("is-open"); toggle?.setAttribute("aria-expanded", "false"); })
-  );
-
-  /* Mark the current page in the nav */
-  const here = location.pathname.replace(/\/$/, "") || "/";
-  document.querySelectorAll(".nav__links a[href^='/']").forEach(a => {
-    const to = a.getAttribute("href").replace(/\/$/, "") || "/";
-    if (to !== "/" && (here === to || here.startsWith(to + "/"))) a.setAttribute("aria-current", "page");
-  });
+  if (nav) {
+    const onScroll = () => nav.classList.toggle("is-scrolled", window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    const toggle = nav.querySelector(".nav__toggle");
+    const groups = [...nav.querySelectorAll(".nav__group:not(.nav__group--link)")];
+    const wide = () => window.matchMedia("(min-width: 1101px)").matches;
+    const setOpen = (g, open) => {
+      g.classList.toggle("is-open", open);
+      g.querySelector(".nav__tab").setAttribute("aria-expanded", String(open));
+    };
+    const closeAll = except => groups.forEach(g => g !== except && setOpen(g, false));
+    groups.forEach(g => {
+      const tab = g.querySelector(".nav__tab");
+      tab.addEventListener("click", () => { const open = !g.classList.contains("is-open"); closeAll(g); setOpen(g, open); });
+      /* Desktop: hover shows the menu; keep aria-expanded true while it shows. */
+      g.addEventListener("mouseenter", () => { if (wide()) { closeAll(g); tab.setAttribute("aria-expanded", "true"); } });
+      g.addEventListener("mouseleave", () => { if (wide()) setOpen(g, false); });
+      g.addEventListener("focusout", e => { if (wide() && !g.contains(e.relatedTarget)) setOpen(g, false); });
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key !== "Escape") return;
+      const open = groups.find(g => g.classList.contains("is-open"));
+      if (open) { setOpen(open, false); open.querySelector(".nav__tab").focus(); }
+    });
+    document.addEventListener("click", e => { if (!nav.contains(e.target)) closeAll(); });
+    toggle?.addEventListener("click", () => {
+      const open = nav.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      /* Small screens: open the menu with Tools (or the current group) already expanded. */
+      if (open) { closeAll(); setOpen(groups.find(g => g.hasAttribute("data-current")) || groups[0], true); }
+    });
+    nav.querySelectorAll(".nav__list a, a.nav__tab").forEach(a =>
+      a.addEventListener("click", () => { nav.classList.remove("is-open"); toggle?.setAttribute("aria-expanded", "false"); closeAll(); })
+    );
+  }
 
   /* "/" jumps to the page's search box, as in most work tools */
   const search = document.querySelector('.lookup input, [data-claim-search] input');

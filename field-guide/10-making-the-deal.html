@@ -31,17 +31,84 @@ document.documentElement.classList.add("gate-pending"); setTimeout(function () {
     <a class="nav__logo" href="/" aria-label="Get Rural America Done, home">
       <img src="/assets/brand/wordmark-horizontal-light.svg" alt="Get Rural America Done" width="300" height="26">
     </a>
+    <nav aria-label="Main">
     <ul class="nav__links" id="nav-links">
-      <li><a href="/r56">R56 Benchmark</a></li>
-      <li><a href="/field-guide" aria-current="page">Field Guide</a></li>
-      <li><a href="/straight-talk">Straight Talk</a></li>
-      <li><a href="/kits">County Kits</a></li>
-      <li><a href="/earl">Ask Earl</a></li>
-      <li><a href="/sign-in" data-account-link>Sign in</a></li>
+      <li class="nav__group">
+        <button class="nav__tab" type="button" aria-expanded="false" aria-controls="nav-tools">Tools</button>
+        <div class="nav__menu" id="nav-tools">
+          <ul class="nav__list">
+            <li><a href="/r56"><span class="nav__item">R56 Benchmark</span><span class="nav__note">County scorecards: broadband, electric, hospitals, promises. 168 rural Texas counties.</span></a></li>
+            <li><a href="/kits"><span class="nav__item">County Kits</span><span class="nav__note">One-page checklists to hold a draft ordinance, tariff, or agreement against.</span></a></li>
+            <li><a href="/earl"><span class="nav__item">Ask Earl</span><span class="nav__note">Plain questions on power, chips, and data centers, answered from the graded library.</span></a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav__group" data-current>
+        <button class="nav__tab" type="button" aria-expanded="false" aria-controls="nav-field-guide">Field Guide</button>
+        <div class="nav__menu nav__menu--wide" id="nav-field-guide">
+          <ul class="nav__list">
+            <li><a href="/field-guide"><span class="nav__item">All twelve modules</span><span class="nav__note">One decision a month, each with a five-question self-check.</span></a></li>
+          </ul>
+          <p class="nav__h">Modules</p>
+          <ul class="nav__list nav__list--cols">
+            <li><a href="/field-guide/01-wire-to-your-porch"><span class="nav__item">01 The Wire to Your Porch</span></a></li>
+            <li><a href="/field-guide/02-who-pays-for-the-substation"><span class="nav__item">02 Who Pays for the Substation?</span></a></li>
+            <li><a href="/field-guide/03-why-ai-eats-power"><span class="nav__item">03 Why AI Eats Power</span></a></li>
+            <li><a href="/field-guide/04-the-water-question"><span class="nav__item">04 The Water Question</span></a></li>
+            <li><a href="/field-guide/05-noise-light-and-land"><span class="nav__item">05 Noise, Light, and Land</span></a></li>
+            <li><a href="/field-guide/06-the-rural-hospital-runs-on-compute"><span class="nav__item">06 The Rural Hospital Runs on Compute</span></a></li>
+            <li><a href="/field-guide/07-sun-storage-and-flexible-load"><span class="nav__item">07 Sun, Storage, and Flexible Load</span></a></li>
+            <li><a href="/field-guide/08-the-jobs-question"><span class="nav__item">08 The Jobs Question</span></a></li>
+            <li><a href="/field-guide/09-ai-on-the-farm"><span class="nav__item">09 AI on the Farm</span></a></li>
+            <li><a href="/field-guide/10-making-the-deal" aria-current="page"><span class="nav__item">10 Making the Deal</span></a></li>
+            <li><a href="/field-guide/11-small-is-possible"><span class="nav__item">11 Small Is Possible</span></a></li>
+            <li><a href="/field-guide/12-the-three-clocks"><span class="nav__item">12 The Three Clocks</span></a></li>
+          </ul>
+          <ul class="nav__list">
+            <li><a href="/account"><span class="nav__item">Scores and certificate</span><span class="nav__note">Your saved self-checks and the Field Certificate.</span></a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav__group">
+        <button class="nav__tab" type="button" aria-expanded="false" aria-controls="nav-straight-talk">Straight Talk</button>
+        <div class="nav__menu nav__menu--wide" id="nav-straight-talk">
+          <ul class="nav__list">
+            <li><a href="/straight-talk"><span class="nav__item">All twelve claims, graded</span><span class="nav__note">What people say about data centers, checked against the evidence.</span></a></li>
+          </ul>
+          <p class="nav__h">Claims</p>
+          <ul class="nav__list nav__list--cols">
+            <li><a href="/straight-talk/power-bills"><span class="nav__item">01 Data centers are why my power bill went up</span></a></li>
+            <li><a href="/straight-talk/water"><span class="nav__item">02 A data center will drain our water</span></a></li>
+            <li><a href="/straight-talk/jobs"><span class="nav__item">03 It&#x27;ll bring hundreds of jobs</span></a></li>
+            <li><a href="/straight-talk/schools-and-taxes"><span class="nav__item">04 It will pay for our schools</span></a></li>
+            <li><a href="/straight-talk/noise"><span class="nav__item">05 They&#x27;re 96 decibels, 24 hours a day</span></a></li>
+            <li><a href="/straight-talk/share-of-electricity"><span class="nav__item">06 AI already uses most of America&#x27;s electricity</span></a></li>
+            <li><a href="/straight-talk/nothing-we-can-do"><span class="nav__item">07 There&#x27;s nothing we can do; they&#x27;ll build anyway</span></a></li>
+            <li><a href="/straight-talk/rural-benefits"><span class="nav__item">08 AI does nothing for rural people</span></a></li>
+            <li><a href="/straight-talk/power-use-forecasts"><span class="nav__item">09 Data center power use will double forever</span></a></li>
+            <li><a href="/straight-talk/secret-deals"><span class="nav__item">10 These deals are done in secret</span></a></li>
+            <li><a href="/straight-talk/cutting-back"><span class="nav__item">11 Data centers can never cut back</span></a></li>
+            <li><a href="/straight-talk/farm-data"><span class="nav__item">12 My farm data is mine automatically</span></a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav__group">
+        <button class="nav__tab" type="button" aria-expanded="false" aria-controls="nav-family">Family</button>
+        <div class="nav__menu" id="nav-family">
+          <ul class="nav__list">
+            <li><a href="/grid-and-grain"><span class="nav__item">Grid &amp; Grain</span><span class="nav__note">Our education program: start where you sit, official, co-op, or resident.</span></a></li>
+            <li><a href="/grid-and-grain#subscribe"><span class="nav__item">The monthly note</span><span class="nav__note">One note a month. No spin.</span></a></li>
+            <li><a href="https://ruralsim.io" target="_blank" rel="noopener"><span class="nav__item">RuralSim&nbsp;<span aria-hidden="true">&nearr;</span></span><span class="nav__note">Simulate a county choice before living with it.</span></a></li>
+            <li><a href="https://truecounty.org" target="_blank" rel="noopener"><span class="nav__item">TrueCounty&nbsp;<span aria-hidden="true">&nearr;</span></span><span class="nav__note">Record what was decided and check whether it held.</span></a></li>
+          </ul>
+        </div>
+      </li>
+      <li class="nav__group nav__group--link"><a class="nav__tab" href="/about">About</a></li>
     </ul>
+    </nav>
     <div class="nav__cta">
-      <a class="btn btn--solid" href="/field-guide/10-making-the-deal/check"><span>Take the self-check</span><span>Take the self-check</span></a>
-      <button class="nav__toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><span></span></button>
+      <a class="nav__account" href="/sign-in" data-account-link>Sign in</a>
+      <button class="nav__toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><span></span></button>
     </div>
   </div>
 </header>
