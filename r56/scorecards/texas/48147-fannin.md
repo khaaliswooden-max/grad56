@@ -26,8 +26,21 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Lamar County Elec Coop Assn | Cooperative | 259.9 | 22 | -3.6 | 2.20 | 20 | other |
 | Fannin County Electric Coop | Cooperative | 1,002.1 | 3 | +708.4 | 4.24 | 4 | other |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Tmc- Bonham Hospital (Bonham) | Critical Access Hospitals | Yes | not rated | — | 2 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| BT Coniglio Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
+| BT Coniglio Solar, LLC | chapter 313 | $103,950 qualified investment proposed in the application | 2021-01-01 | $186,739,861 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

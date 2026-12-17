@@ -22,6 +22,15 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Oncor Electric Delivery Company LLC | Investor Owned | 66.6 | 79 | -0.7 | 0.72 | 71 | other |
 | Pedernales Electric Coop, Inc | Cooperative | 78.2 | 66 | +20.8 | 1.10 | 62 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Ascension Seton Highland Lakes (Burnet) | Critical Access Hospitals | Yes | 5 | 94 | 0 |
+| Baylor Scott & White Medical Center - Marble Falls (Marble Falls) | Acute Care Hospitals | Yes | 4 | 74 | 0 |
+
 ## Commitments
 
 No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.

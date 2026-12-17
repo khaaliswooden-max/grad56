@@ -22,8 +22,35 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | AEP Texas Central Company | Investor Owned | 154.9 | 24 | +5.3 | 1.55 | 21 | IEEE 1366 |
 | Magic Valley Electric Coop Inc | Cooperative | 230.9 | 10 | +114.9 | — | — | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Magic Valley Wind Farm I, LLC | chapter 313 | 3 qualified jobs committed in the application | 2014-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=189) |
+| Magic Valley Wind Farm I, LLC | chapter 313 | $104,751,050 qualified investment proposed in the application | 2014-01-01 | $104,751,050 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=189) |
+| 2  Los Vientos Windpower 1A, LLC;Los Vientos Windpower 1B, LLC | chapter 313 | 10 qualified jobs committed in the application | 2014-01-01 | 12 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=201) |
+| 2  Los Vientos Windpower 1A, LLC;Los Vientos Windpower 1B, LLC | chapter 313 | $342,115,250 qualified investment proposed in the application | 2014-01-01 | $610,071,714 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=201) |
+| MAGIC VALLEY WIND FARM I, LLC | chapter 313 | 1 qualified jobs committed in the application | 2014-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=203) |
+| MAGIC VALLEY WIND FARM I, LLC | chapter 313 | $43,995,440 qualified investment proposed in the application | 2014-01-01 | $43,995,440 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=203) |
+| Magic Valley Wind Farm I, LLC | chapter 313 | 2 qualified jobs committed in the application | 2014-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=206) |
+| Magic Valley Wind Farm I, LLC | chapter 313 | $96,253,510 qualified investment proposed in the application | 2014-01-01 | $96,253,510 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=206) |
+| BRUENNING'S BREEZE WIND FARM, LLC (FKA MAGIC VALLEY WIND FARM II) | chapter 313 | 5 qualified jobs committed in the application | 2018-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1123) |
+| BRUENNING'S BREEZE WIND FARM, LLC (FKA MAGIC VALLEY WIND FARM II) | chapter 313 | $227,166,462 qualified investment proposed in the application | 2018-01-01 | $227,166,462 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1123) |
+| West Raymond Wind Farm, LLC | chapter 313 | 3 qualified jobs committed in the application | 2021-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1475) |
+| West Raymond Wind Farm, LLC | chapter 313 | $230,499,232 qualified investment proposed in the application | 2021-01-01 | $230,499,232 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1475) |
+| El Sauz Ranch Wind, LLC | chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1555) |
+| El Sauz Ranch Wind, LLC | chapter 313 | $61,219,161 qualified investment proposed in the application | 2023-01-01 | $61,219,161 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1555) |
+| EL SAUZ RANCH WIND, LLC | chapter 313 | 7 qualified jobs committed in the application | 2024-01-01 | 3 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1556) |
+| EL SAUZ RANCH WIND, LLC | chapter 313 | $236,642,810 qualified investment proposed in the application | 2024-01-01 | $236,642,810 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1556) |
+| Monte Alto Windpower, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1863) |
+| Monte Alto Windpower, LLC | chapter 313 | $27,231,333 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1863) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

@@ -22,8 +22,27 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Pedernales Electric Coop, Inc | Cooperative | 78.2 | 66 | +20.8 | 1.10 | 62 | IEEE 1366 |
 | AEP Texas North Company | Investor Owned | 105.9 | 51 | +3.3 | 1.23 | 31 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Schleicher County Medical Center (Eldorado) | Critical Access Hospitals | No | not rated | — | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Live Oak Wind Project LLC | chapter 313 | 5 qualified jobs committed in the application | 2019-01-01 | 11 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1167) |
+| Live Oak Wind Project LLC | chapter 313 | $284,650,000 qualified investment proposed in the application | 2019-01-01 | $284,650,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1167) |
+| Mittel Rockefeller Solar LLC | chapter 313 | 2 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1773) |
+| Mittel Rockefeller Solar LLC | chapter 313 | $327,060,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1773) |
+| Union Carbide Corporation | chapter 313 | 10 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1967) |
+| Union Carbide Corporation | chapter 313 | $235,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1967) |
+| Cold Creek Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2029-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1946) |
+| Cold Creek Solar LLC | chapter 313 | $527,000,000 qualified investment proposed in the application | 2029-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1946) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

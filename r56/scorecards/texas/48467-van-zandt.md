@@ -26,6 +26,12 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Trinity Valley Elec Coop Inc | Cooperative | 142.0 | 54 | -125.3 | 1.98 | 35 | IEEE 1366 |
 | Wood County Electric Coop, Inc | Cooperative | 575.9 | 4 | -476.0 | 1.30 | 64 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
 No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.

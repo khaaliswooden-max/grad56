@@ -22,8 +22,45 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | AEP Texas North Company | Investor Owned | 105.9 | 51 | +3.3 | 1.23 | 31 | IEEE 1366 |
 | Tri-County Electric Coop, Inc (TX) | Cooperative | 132.0 | 39 | +21.2 | 1.40 | 41 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Haskell Memorial Hospital (Haskell) | Critical Access Hospitals | Yes | not rated | — | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| CED Alamo 7, LLC | chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1056) |
+| CED Alamo 7, LLC | chapter 313 | $285,000,000 qualified investment proposed in the application | 2017-01-01 | $169,729,000 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1056) |
+| HORSE CREEK WIND, LLC | chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1064) |
+| HORSE CREEK WIND, LLC | chapter 313 | $101,708,250 qualified investment proposed in the application | 2017-01-01 | $95,325,767 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1064) |
+| Horse Creek Wind, LLC | chapter 313 | 5 qualified jobs committed in the application | 2017-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1065) |
+| Horse Creek Wind, LLC | chapter 313 | $188,886,750 qualified investment proposed in the application | 2017-01-01 | $182,959,496 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1065) |
+| Willow Springs Windfarm, LLC | chapter 313 | 6 qualified jobs committed in the application | 2018-01-01 | 4 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1132) |
+| Willow Springs Windfarm, LLC | chapter 313 | $292,000,000 qualified investment proposed in the application | 2018-01-01 | $307,036,742 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1132) |
+| Azure Sky Solar Project, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1481) |
+| Azure Sky Solar Project, LLC | chapter 313 | $290,000,000 qualified investment proposed in the application | 2022-01-01 | $210,000,000 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1481) |
+| Inertia Wind Project, LLC | chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1638) |
+| Inertia Wind Project, LLC | chapter 313 | $218,351,250 qualified investment proposed in the application | 2023-01-01 | $229,872,436 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1638) |
+| Millers Branch Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1612) |
+| Millers Branch Solar, LLC | chapter 313 | $170,500,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1612) |
+| Grasshopper Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1616) |
+| Grasshopper Solar, LLC | chapter 313 | $263,499,999 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1616) |
+| Briggs Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1676) |
+| Briggs Solar, LLC | chapter 313 | $272,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1676) |
+| IP Quantum, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1756) |
+| IP Quantum, LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1756) |
+| IP Quantum II, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1759) |
+| IP Quantum II, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1759) |
+| Stetson Renewables Holdings, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1905) |
+| Stetson Renewables Holdings, LLC | chapter 313 | $85,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1905) |
+| Brazos Fork Solar, LLC;Millers Branch Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1906) |
+| Brazos Fork Solar, LLC;Millers Branch Solar, LLC | chapter 313 | $240,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1906) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

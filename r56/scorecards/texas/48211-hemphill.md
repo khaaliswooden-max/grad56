@@ -24,8 +24,23 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Southwestern Public Service Co | Investor Owned | 151.2 | 26 | +35.0 | 1.31 | 23 | IEEE 1366 |
 | North Plains Electric Coop Inc | Cooperative | 336.0 | 14 | -1,687.0 | — | — | other |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Hemphill County Hospital (Canadian) | Critical Access Hospitals | Yes | not rated | — | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Miami Wind I LLC | chapter 313 | 4 qualified jobs committed in the application | 2016-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=325) |
+| Miami Wind I LLC | chapter 313 | $120,561,136 qualified investment proposed in the application | 2016-01-01 | $101,120,397 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=325) |
+| Miami Wind I LLC | chapter 313 | 2 qualified jobs committed in the application | 2016-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=330) |
+| Miami Wind I LLC | chapter 313 | $51,712,236 qualified investment proposed in the application | 2016-01-01 | $27,270,996 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=330) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

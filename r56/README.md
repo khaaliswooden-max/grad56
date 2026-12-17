@@ -4,7 +4,7 @@ R56 measures how the vendors that serve rural America perform in the places they
 
 The public layer is computed for every U.S. county. Adoption and sales work is focused on rural Texas.
 
-## Status (phase 1, December 2026)
+## Status (phase 2, December 2026)
 
 | Part | State |
 | --- | --- |
@@ -14,7 +14,11 @@ The public layer is computed for every U.S. county. Adoption and sales work is f
 | Electric reliability by utility, 2021 to 2025 (`data/electric_utility_year.csv`, `data/electric_county_utilities.csv`) | Built |
 | Scores: percentile in cohort, 1-year change, change since base (`data/scores_broadband_county_quarter.csv`) | Built |
 | Rural Texas scorecards, one per county, plus a Texas utility vendor view (`scorecards/texas/`) | Built |
-| Commitment Ledger format (`commitments/`) | Written; no rows yet |
+| Hospitals: every Medicare-certified hospital, star rating and percentile within hospital type (`data/health_hospitals.csv`) | Built (phase 2) |
+| Commitment Ledger: Chapter 313 jobs and investment promises vs reported results, 1,629 rows (`commitments/commitments.csv`) | Built (phase 2) |
+| Vendor views: Texas utilities, rural Texas hospitals, promises made in rural Texas (`scorecards/texas/`) | Built |
+| Public page with county lookup: getruralamericadone.com/r56 (`index.html`, `r56.js`) | Built (phase 2) |
+| FCC provider coverage | Waiting on an FCC account token |
 
 ## Run
 
@@ -25,6 +29,8 @@ export R56_WORK=~/r56data            # raw downloads go here, not into the repo
 python broadband_ookla.py all        # about 30 quarterly files, ~350 MB each, deleted after use
 python context.py                    # RUCC 2023 + Census population estimates -> peer cohorts
 python electric_eia861.py            # EIA-861, 2021-2025
+python health_cms.py                 # CMS hospital general information, current release
+python commitments_tx313.py          # Comptroller Chapter 313 reports -> Commitment Ledger
 python score.py
 python scorecards.py
 ```

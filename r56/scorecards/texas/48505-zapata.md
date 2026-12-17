@@ -22,8 +22,31 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | AEP Texas Central Company | Investor Owned | 154.9 | 24 | +5.3 | 1.55 | 21 | IEEE 1366 |
 | Medina Electric Coop, Inc | Cooperative | 259.0 | 23 | +23.7 | 2.49 | 22 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Reloj Del Sol Wind Farm LLC | chapter 313 | 3 qualified jobs committed in the application | 2021-01-01 | 2 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1259) |
+| Reloj Del Sol Wind Farm LLC | chapter 313 | $220,000,000 qualified investment proposed in the application | 2021-01-01 | $217,000,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1259) |
+| Las Lomas Wind Project, LLC | chapter 313 | 3 qualified jobs committed in the application | 2021-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1358) |
+| Las Lomas Wind Project, LLC | chapter 313 | $182,000,000 qualified investment proposed in the application | 2021-01-01 | $242,176,315 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1358) |
+| JERA Renewables;Desert Vine Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2025-01-01 | 1 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1722) |
+| JERA Renewables;Desert Vine Solar, LLC | chapter 313 | $145,100,000 qualified investment proposed in the application | 2025-01-01 | $145,100,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1722) |
+| JERA Renewables;Redonda Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1832) |
+| JERA Renewables;Redonda Solar, LLC | chapter 313 | $302,400,000 qualified investment proposed in the application | 2025-01-01 | $302,400,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1832) |
+| Barranca Wind Energy, LLC | chapter 313 | 3 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1401) |
+| Barranca Wind Energy, LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1401) |
+| Rio Grande River Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1750) |
+| Rio Grande River Solar LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1750) |
+| Sierra Madre Solar LLC | chapter 313 | 2 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1751) |
+| Sierra Madre Solar LLC | chapter 313 | $251,850,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1751) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

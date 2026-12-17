@@ -23,8 +23,29 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | AEP Texas North Company | Investor Owned | 105.9 | 51 | +3.3 | 1.23 | 31 | IEEE 1366 |
 | Rio Grande Electric Coop, Inc | Cooperative | 134.4 | 48 | -98.9 | — | — | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ranchero Wind, LLC | chapter 313 | 8 qualified jobs committed in the application | 2020-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1229) |
+| Ranchero Wind, LLC | chapter 313 | $375,000,000 qualified investment proposed in the application | 2020-01-01 | $306,718,776 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1229) |
+| High Lonesome Wind Power, LLC | chapter 313 | 5 qualified jobs committed in the application | 2020-01-01 | 11 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1239) |
+| High Lonesome Wind Power, LLC | chapter 313 | $231,253,000 qualified investment proposed in the application | 2020-01-01 | $197,778,279 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1239) |
+| White Mesa Wind, LLC | chapter 313 | 9 qualified jobs committed in the application | 2022-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1284) |
+| White Mesa Wind, LLC | chapter 313 | $600,000,000 qualified investment proposed in the application | 2022-01-01 | $592,943,041 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1284) |
+| Shamrock Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1695) |
+| Shamrock Wind, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2024-01-01 | $373,710,198 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1695) |
+| Blue Sky Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2024-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1821) |
+| Blue Sky Solar, LLC | chapter 313 | $85,000,000 qualified investment proposed in the application | 2024-01-01 | $85,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1821) |
+| Big Sampson Wind Project, LLC | chapter 313 | 6 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1822) |
+| Big Sampson Wind Project, LLC | chapter 313 | $370,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1822) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

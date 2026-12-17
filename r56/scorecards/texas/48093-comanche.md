@@ -23,8 +23,29 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Texas-New Mexico Power Co | Investor Owned | 118.9 | 39 | +0.6 | 1.33 | 22 | other |
 | United Electric Coop Service Inc - (TX) | Cooperative | 72.0 | 73 | -39.8 | 0.86 | 79 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Comanche County Medical Center (Comanche) | Critical Access Hospitals | Yes | 3 | 41 | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Logan's Gap Wind I, LLC | chapter 313 | 1 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=334) |
+| Logan's Gap Wind I, LLC | chapter 313 | $39,000,000 qualified investment proposed in the application | 2016-01-01 | $75,284,651 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=334) |
+| Logan's Gap Wind I, LLC | chapter 313 | 4 qualified jobs committed in the application | 2016-01-01 | 6 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=335) |
+| Logan's Gap Wind I, LLC | chapter 313 | $210,600,000 qualified investment proposed in the application | 2016-01-01 | $162,946,531 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=335) |
+| Logan's Gap Wind I, LLC | chapter 313 | 1 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=337) |
+| Logan's Gap Wind I, LLC | chapter 313 | $10,400,000 qualified investment proposed in the application | 2016-01-01 | $17,070,591 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=337) |
+| FLAT TOP WIND I, LLC | chapter 313 | 5 qualified jobs committed in the application | 2019-01-01 | 11 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1140) |
+| FLAT TOP WIND I, LLC | chapter 313 | $204,400,000 qualified investment proposed in the application | 2019-01-01 | $181,550,025 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1140) |
+| Comanche Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1785) |
+| Comanche Solar, LLC | chapter 313 | $100,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1785) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

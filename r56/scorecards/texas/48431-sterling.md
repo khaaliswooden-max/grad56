@@ -23,8 +23,23 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | AEP Texas North Company | Investor Owned | 105.9 | 51 | +3.3 | 1.23 | 31 | IEEE 1366 |
 | Concho Valley Elec Coop Inc | Cooperative | 363.9 | 12 | -25.9 | 3.73 | 6 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2019-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
+| NextEra Energy Marketing, LLC;Bluebell Solar, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2019-01-01 | $43,958,637 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1115) |
+| Bluebell Solar II, LLC | chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
+| Bluebell Solar II, LLC | chapter 313 | $110,000,000 qualified investment proposed in the application | 2021-01-01 | $132,334,083 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1345) |
+| Lacy Creek Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2023-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
+| Lacy Creek Wind, LLC | chapter 313 | $94,771,600 qualified investment proposed in the application | 2023-01-01 | $123,543,078 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1578) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

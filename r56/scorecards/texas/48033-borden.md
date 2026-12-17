@@ -25,8 +25,25 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Southwestern Public Service Co | Investor Owned | 151.2 | 26 | +35.0 | 1.31 | 23 | IEEE 1366 |
 | Lyntegar Electric Coop, Inc | Cooperative | 266.9 | 21 | +82.4 | — | — | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+No Medicare-certified hospital in this county.
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | chapter 313 | 8 qualified jobs committed in the application | 2017-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
+| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | chapter 313 | $275,000,000 qualified investment proposed in the application | 2017-01-01 | $254,738,762 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
+| Fluvanna Wind Energy 2, LLC | chapter 313 | 3 qualified jobs committed in the application | 2020-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
+| Fluvanna Wind Energy 2, LLC | chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $213,968,899 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
+| Engie Long Draw Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
+| Engie Long Draw Solar, LLC | chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $194,415,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
+| SE Juno, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
+| SE Juno, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2022-01-01 | $278,333,734 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

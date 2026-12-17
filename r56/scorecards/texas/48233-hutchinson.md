@@ -23,8 +23,23 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | North Plains Electric Coop Inc | Cooperative | 336.0 | 14 | -1,687.0 | — | — | other |
 | Rita Blanca Electric Coop, Inc | Cooperative | 159.1 | 30 | +77.4 | 0.69 | 70 | other |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Golden Plains Community Hospital (Borger) | Critical Access Hospitals | Yes | not rated | — | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cominco Fertilizer Partnership | chapter 313 | 19 qualified jobs committed in the application | 2016-01-01 | 21 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=317) |
+| Cominco Fertilizer Partnership | chapter 313 | $443,000,000 qualified investment proposed in the application | 2016-01-01 | $871,374,157 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=317) |
+| PSG OPERATING COMPANY, LLC | chapter 313 | 4 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1763) |
+| PSG OPERATING COMPANY, LLC | chapter 313 | $692,640,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1763) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

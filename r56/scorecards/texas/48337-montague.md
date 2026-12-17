@@ -24,6 +24,14 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Wise Electric Coop Inc | Cooperative | 234.1 | 31 | +31.1 | 2.39 | 26 | other |
 | Cooke County Elec Coop Assn | Cooperative | 315.1 | 17 | +135.2 | 2.08 | 24 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Nocona General Hospital (Nocona) | Acute Care Hospitals | Yes | 1 | 3 | 1 |
+
 ## Commitments
 
 No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.

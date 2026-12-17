@@ -21,8 +21,37 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Oncor Electric Delivery Company LLC | Investor Owned | 66.6 | 79 | -0.7 | 0.72 | 71 | other |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Navarro Regional Hospital (Corsicana) | Acute Care Hospitals | Yes | 2 | 17 | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Briar Creek Solar I, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1279) |
+| Briar Creek Solar I, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2022-01-01 | $128,854,946 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1279) |
+| Pisgah Ridge Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2023-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1498) |
+| Pisgah Ridge Solar LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2023-01-01 | $222,316,111 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1498) |
+| Limestone Wind Project, LLC | chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1584) |
+| Limestone Wind Project, LLC | chapter 313 | $158,670,000 qualified investment proposed in the application | 2023-01-01 | $268,693,565 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1584) |
+| Fence Post Solar Project, LLC | chapter 313 | 7 qualified jobs committed in the application | 2024-01-01 | 7 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1566) |
+| Fence Post Solar Project, LLC | chapter 313 | $192,800,000 qualified investment proposed in the application | 2024-01-01 | $192,800,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1566) |
+| Armadillo Solar Center LLC | chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1735) |
+| Armadillo Solar Center LLC | chapter 313 | $204,750,000 qualified investment proposed in the application | 2025-01-01 | $60,000,000 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1735) |
+| Goodalta Power Center LLC | chapter 313 | 1 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1694) |
+| Goodalta Power Center LLC | chapter 313 | $176,517,600 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1694) |
+| Tehuacana Creek Solar LLC | chapter 313 | 2 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1800) |
+| Tehuacana Creek Solar LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1800) |
+| Pisgah Ridge Solar 2 LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1842) |
+| Pisgah Ridge Solar 2 LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1842) |
+| Monte Alto Windpower, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1974) |
+| Monte Alto Windpower, LLC | chapter 313 | $40,954,467 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1974) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

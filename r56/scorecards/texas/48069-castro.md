@@ -23,8 +23,27 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | Lamb County Electric Coop, Inc | Cooperative | 42.7 | 93 | +3.5 | — | — | other |
 | Deaf Smith Electric Coop, Inc | Cooperative | 338.0 | 9 | +114.3 | 2.09 | 25 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Plains Memorial Hospital (Dimmitt) | Critical Access Hospitals | No | not rated | — | 0 |
+
 ## Commitments
 
-No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.
+Dated, sourced promises from public documents, scored when due. Status is computed from the ledger rules in `r56/commitments/schema.yaml`.
+
+| Vendor | Kind | Promise | Due | Delivered | Status | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| TX JUMBO ROAD WIND, LLC | chapter 313 | 3 qualified jobs committed in the application | 2016-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=315) |
+| TX JUMBO ROAD WIND, LLC | chapter 313 | $242,000,000 qualified investment proposed in the application | 2016-01-01 | $400,029,612 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=315) |
+| Bethel Wind Farm, LLC | chapter 313 | 10 qualified jobs committed in the application | 2017-01-01 | 12 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1085) |
+| Bethel Wind Farm, LLC | chapter 313 | $370,000,000 qualified investment proposed in the application | 2017-01-01 | $338,100,000 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1085) |
+| CASTRO SOLAR ONE LLC | chapter 313 | 5 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1784) |
+| CASTRO SOLAR ONE LLC | chapter 313 | $268,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1784) |
+| NEW HART SOLAR, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1833) |
+| NEW HART SOLAR, LLC | chapter 313 | $241,829,112 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1833) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

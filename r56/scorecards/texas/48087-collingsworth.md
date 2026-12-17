@@ -21,6 +21,14 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Southwestern Electric Power Co | Investor Owned | 311.7 | 8 | +76.9 | 2.63 | 2 | IEEE 1366 |
 
+## Hospitals (2026-10-26 CMS release)
+
+Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
+
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
+| --- | --- | --- | --- | --- | --- |
+| Collingsworth General Hospital (Wellington) | Critical Access Hospitals | Yes | not rated | — | 0 |
+
 ## Commitments
 
 No vendor commitments recorded for this county yet. The ledger format is in `r56/commitments/`.

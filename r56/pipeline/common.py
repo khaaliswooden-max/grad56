@@ -35,7 +35,7 @@ def fetch(url: str, dest: Path, *, source_id: str) -> Path:
     dest.parent.mkdir(parents=True, exist_ok=True)
     if not dest.exists():
         tmp = dest.with_suffix(dest.suffix + ".part")
-        req = urllib.request.Request(url, headers={"User-Agent": "r56-benchmark/0.1"})
+        req = urllib.request.Request(url)  # default urllib agent: CMS refuses some custom agents
         with urllib.request.urlopen(req, timeout=600) as r, open(tmp, "wb") as f:
             while chunk := r.read(1 << 20):
                 f.write(chunk)
