@@ -1,8 +1,7 @@
 """Write the public scorecards: one Markdown page per rural Texas county + one JSON file.
 
-Rural Texas = Texas counties with RUCC 2023 code 4-9 (nonmetro). The monopoly
-plan's working denominator is 174 (Texas Comptroller, Fiscal Notes Aug 2023);
-the count printed here is whatever RUCC 2023 yields, and the README states both.
+Rural Texas = Texas counties with RUCC 2023 code 4-9 (nonmetro): 168 counties,
+GRAD's working denominator since 2026-12-17.
 """
 from __future__ import annotations
 
@@ -120,7 +119,7 @@ def main() -> None:
     (OUTDIR / "README.md").write_text("\n".join([
         "# R56 scorecards: rural Texas", "",
         f"{len(tx)} Texas counties are nonmetro under RUCC 2023 (codes 4-9). The GRAD monopoly plan's working "
-        "denominator is 174 (Texas Comptroller, Fiscal Notes Aug 2023); the two definitions differ slightly.", "",
+        "denominator uses the same definition.", "",
         f"Latest period: {latest}. Generated {today()}.", "",
         "Vendor view: [Texas electric utilities](utilities.md).", "",
         "| County | RUCC 2023 | Population | Download, Mbps | Download percentile in cohort |",

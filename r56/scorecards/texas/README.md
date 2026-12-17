@@ -1,6 +1,6 @@
 # R56 scorecards: rural Texas
 
-168 Texas counties are nonmetro under RUCC 2023 (codes 4-9). The GRAD monopoly plan's working denominator is 174 (Texas Comptroller, Fiscal Notes Aug 2023); the two definitions differ slightly.
+168 Texas counties are nonmetro under RUCC 2023 (codes 4-9). The GRAD monopoly plan's working denominator uses the same definition.
 
 Latest period: 2026Q3. Generated 2026-12-17.
 

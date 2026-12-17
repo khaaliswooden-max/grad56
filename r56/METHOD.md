@@ -74,6 +74,6 @@ A county-period below the minimum sample (100 speed tests for broadband) is publ
 - County boundaries are Census TIGER/Line 2023, matching RUCC 2023 (Connecticut is counted by its nine planning regions).
 - EIA-861 lists utilities by county name. 218 of 59,279 utility-county rows (0.4%) do not match a 2023 county, mostly Connecticut's old counties and Alaska's old census areas; those rows are left unmatched rather than guessed.
 - EIA-861 2019-2020 files use a different layout and are not yet parsed.
-- Rural Texas under RUCC 2023 is 168 counties. The GRAD monopoly plan's working number, 174, comes from the Texas Comptroller's count of micropolitan and non-core counties (Fiscal Notes, Aug 2023), which used the earlier metro delineation.
+- Rural Texas under RUCC 2023 is 168 counties. GRAD adopted 168 as its working number on 2026-12-17, replacing the Texas Comptroller's 174 (Fiscal Notes, Aug 2023), which used the earlier metro delineation.
 - Ookla data comes from people who choose to run a speed test. It measures delivered speed well and coverage poorly; coverage comes from the FCC data in phase 2.
 - Ookla tile values are means, not medians, and are weighted by test count.
