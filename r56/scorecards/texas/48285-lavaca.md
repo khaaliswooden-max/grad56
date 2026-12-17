@@ -50,10 +50,10 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Lavaca Medical Center (Hallettsville) | Critical Access Hospitals | Yes | 4 | 72 | 0 |
-| Yoakum Community Hospital (Yoakum) | Critical Access Hospitals | Yes | 3 | 41 | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lavaca Medical Center (Hallettsville) | Critical Access Hospitals | Yes | 4 | 72 | 0 | — → 5 → 5 → — → — → — → — → 4 |
+| Yoakum Community Hospital (Yoakum) | Critical Access Hospitals | Yes | 3 | 41 | 0 | 3 → 3 → 3 → 3 → — → — → — → 3 |
 
 ## Commitments
 
@@ -61,7 +61,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Enterprise Hydrocarbons LP | chapter 313 | 20 qualified jobs committed in the application | 2014-01-01 | 28 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=187) |
-| Enterprise Hydrocarbons LP | chapter 313 | $550,000,000 qualified investment proposed in the application | 2014-01-01 | $550,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=187) |
+| Enterprise Hydrocarbons LP | Chapter 313 | 20 qualified jobs committed in the application | 2014-01-01 | 28 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=187) |
+| Enterprise Hydrocarbons LP | Chapter 313 | $550,000,000 qualified investment proposed in the application | 2014-01-01 | $550,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=187) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

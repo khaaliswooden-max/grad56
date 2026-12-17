@@ -13,7 +13,7 @@ fields:
   unit:            {type: string}
   promised_value:  {type: number, required: true}
   promised_on:     {type: date, required: true}
-  due_on:          {type: date, required: true}
+  due_on:          {type: date, required: true, note: "blank only for a JETI agreement whose first incentive year is not yet in a posted report; status stays open"}
   source_url:      {type: url, required: true}
   source_tier:     {type: enum, values: [verified, reported]}
   delivered_value: {type: number, note: "blank until checked"}

@@ -56,7 +56,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Miami Wind I LLC | chapter 313 | 8 qualified jobs committed in the application | 2016-01-01 | 9 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=331) |
-| Miami Wind I LLC | chapter 313 | $262,053,953 qualified investment proposed in the application | 2016-01-01 | $215,484,100 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=331) |
+| Miami Wind I LLC | Chapter 313 | 8 qualified jobs committed in the application | 2016-01-01 | 9 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=331) |
+| Miami Wind I LLC | Chapter 313 | $262,053,953 qualified investment proposed in the application | 2016-01-01 | $215,484,100 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=331) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

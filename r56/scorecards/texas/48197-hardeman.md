@@ -48,9 +48,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Hardeman County Memorial Hospital (Quanah) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hardeman County Memorial Hospital (Quanah) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -58,15 +58,15 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Blue Summit II Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2019-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1246) |
-| Blue Summit II Wind, LLC | chapter 313 | $117,480,000 qualified investment proposed in the application | 2019-01-01 | $113,546,861 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1246) |
-| Blue Summit III Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1245) |
-| Blue Summit III Wind, LLC | chapter 313 | $60,500,000 qualified investment proposed in the application | 2020-01-01 | $93,868,266 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1245) |
-| Blue Summit III Wind, LLC | chapter 313 | 3 qualified jobs committed in the application | 2020-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1322) |
-| Blue Summit III Wind, LLC | chapter 313 | $126,500,000 qualified investment proposed in the application | 2020-01-01 | $159,829,750 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1322) |
-| Quanah Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1575) |
-| Quanah Solar, LLC | chapter 313 | $20,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1575) |
-| Taabe Solar, LLC | chapter 313 | 3 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1810) |
-| Taabe Solar, LLC | chapter 313 | $25,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1810) |
+| Blue Summit II Wind, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2019-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1246) |
+| Blue Summit II Wind, LLC | Chapter 313 | $117,480,000 qualified investment proposed in the application | 2019-01-01 | $113,546,861 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1246) |
+| Blue Summit III Wind, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1245) |
+| Blue Summit III Wind, LLC | Chapter 313 | $60,500,000 qualified investment proposed in the application | 2020-01-01 | $93,868,266 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1245) |
+| Blue Summit III Wind, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2020-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1322) |
+| Blue Summit III Wind, LLC | Chapter 313 | $126,500,000 qualified investment proposed in the application | 2020-01-01 | $159,829,750 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1322) |
+| Quanah Solar, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1575) |
+| Quanah Solar, LLC | Chapter 313 | $20,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1575) |
+| Taabe Solar, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1810) |
+| Taabe Solar, LLC | Chapter 313 | $25,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1810) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

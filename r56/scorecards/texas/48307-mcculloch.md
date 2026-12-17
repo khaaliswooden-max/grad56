@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Heart Of Texas Memorial Hospital (Brady) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Heart Of Texas Memorial Hospital (Brady) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -60,11 +60,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Rattlesnake Power, LLC | chapter 313 | 1 qualified jobs committed in the application | 2018-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1096) |
-| Rattlesnake Power, LLC | chapter 313 | $37,324,000 qualified investment proposed in the application | 2018-01-01 | $31,839,088 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1096) |
-| Rattlesnake Power, LLC | chapter 313 | 4 qualified jobs committed in the application | 2018-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1101) |
-| Rattlesnake Power, LLC | chapter 313 | $20,000,000 qualified investment proposed in the application | 2018-01-01 | $147,455,246 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1101) |
-| Heart of Texas Wind, LLC | chapter 313 | 4 qualified jobs committed in the application | 2020-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1129) |
-| Heart of Texas Wind, LLC | chapter 313 | $182,250,000 qualified investment proposed in the application | 2020-01-01 | $183,303,489 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1129) |
+| Rattlesnake Power, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2018-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1096) |
+| Rattlesnake Power, LLC | Chapter 313 | $37,324,000 qualified investment proposed in the application | 2018-01-01 | $31,839,088 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1096) |
+| Rattlesnake Power, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2018-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1101) |
+| Rattlesnake Power, LLC | Chapter 313 | $20,000,000 qualified investment proposed in the application | 2018-01-01 | $147,455,246 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1101) |
+| Heart of Texas Wind, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2020-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1129) |
+| Heart of Texas Wind, LLC | Chapter 313 | $182,250,000 qualified investment proposed in the application | 2020-01-01 | $183,303,489 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1129) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

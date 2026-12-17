@@ -56,9 +56,9 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| LONGHORN WIND PROJECT, LLC | chapter 313 | 2 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=292) |
-| LONGHORN WIND PROJECT, LLC | chapter 313 | $112,500,000 qualified investment proposed in the application | 2016-01-01 | $119,048,724 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=292) |
-| Senate Wind, LLC | chapter 313 | 7 qualified jobs committed in the application | 2017-01-01 | 2 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=353) |
-| Senate Wind, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2017-01-01 | $176,084,687 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=353) |
+| LONGHORN WIND PROJECT, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2016-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=292) |
+| LONGHORN WIND PROJECT, LLC | Chapter 313 | $112,500,000 qualified investment proposed in the application | 2016-01-01 | $119,048,724 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=292) |
+| Senate Wind, LLC | Chapter 313 | 7 qualified jobs committed in the application | 2017-01-01 | 2 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=353) |
+| Senate Wind, LLC | Chapter 313 | $10,000,000 qualified investment proposed in the application | 2017-01-01 | $176,084,687 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=353) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

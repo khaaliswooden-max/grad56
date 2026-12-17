@@ -57,13 +57,13 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | chapter 313 | 8 qualified jobs committed in the application | 2017-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
-| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | chapter 313 | $275,000,000 qualified investment proposed in the application | 2017-01-01 | $254,738,762 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
-| Fluvanna Wind Energy 2, LLC | chapter 313 | 3 qualified jobs committed in the application | 2020-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
-| Fluvanna Wind Energy 2, LLC | chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $213,968,899 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
-| Engie Long Draw Solar, LLC | chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
-| Engie Long Draw Solar, LLC | chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $194,415,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
-| SE Juno, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
-| SE Juno, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2022-01-01 | $278,333,734 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
+| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | Chapter 313 | 8 qualified jobs committed in the application | 2017-01-01 | 8 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
+| Stephens Ranch Energy, LLC;Stephens Ranch Energy II, LLC | Chapter 313 | $275,000,000 qualified investment proposed in the application | 2017-01-01 | $254,738,762 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=366) |
+| Fluvanna Wind Energy 2, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2020-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
+| Fluvanna Wind Energy 2, LLC | Chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $213,968,899 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1175) |
+| Engie Long Draw Solar, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2020-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
+| Engie Long Draw Solar, LLC | Chapter 313 | $180,000,000 qualified investment proposed in the application | 2020-01-01 | $194,415,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1215) |
+| SE Juno, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 2 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
+| SE Juno, LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2022-01-01 | $278,333,734 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1338) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

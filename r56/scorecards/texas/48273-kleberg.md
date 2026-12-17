@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Christus Spohn Hospital Kleberg (Kingsville) | Acute Care Hospitals | Yes | 2 | 17 | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Christus Spohn Hospital Kleberg (Kingsville) | Acute Care Hospitals | Yes | 2 | 17 | 0 | 2 → 2 → 2 → 3 → 2 → 3 → 2 → 2 |
 
 ## Commitments
 
@@ -60,18 +60,18 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Noria Hondo Solar LLC | chapter 313 | 1 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1640) |
-| Noria Hondo Solar LLC | chapter 313 | $15,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1640) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1985) |
-| 1PointFive USA, LLC | chapter 313 | $5,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1985) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1986) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2032-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1987) |
-| 1PointFive USA, LLC | chapter 313 | $1,789,672,852 qualified investment proposed in the application | 2032-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1987) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2034-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1988) |
-| 1PointFive USA, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2034-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1988) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2036-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1989) |
-| 1PointFive USA, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2036-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1989) |
-| 1PointFive USA, LLC | chapter 313 | 10 qualified jobs committed in the application | 2038-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1990) |
-| 1PointFive USA, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2038-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1990) |
+| Noria Hondo Solar LLC | Chapter 313 | 1 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1640) |
+| Noria Hondo Solar LLC | Chapter 313 | $15,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1640) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1985) |
+| 1PointFive USA, LLC | Chapter 313 | $5,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1985) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1986) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2032-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1987) |
+| 1PointFive USA, LLC | Chapter 313 | $1,789,672,852 qualified investment proposed in the application | 2032-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1987) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2034-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1988) |
+| 1PointFive USA, LLC | Chapter 313 | $10,000,000 qualified investment proposed in the application | 2034-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1988) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2036-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1989) |
+| 1PointFive USA, LLC | Chapter 313 | $10,000,000 qualified investment proposed in the application | 2036-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1989) |
+| 1PointFive USA, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2038-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1990) |
+| 1PointFive USA, LLC | Chapter 313 | $10,000,000 qualified investment proposed in the application | 2038-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1990) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

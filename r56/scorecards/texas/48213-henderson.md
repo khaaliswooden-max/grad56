@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Ut Health East Texas Athens Hospital (Athens) | Acute Care Hospitals | Yes | 2 | 17 | 3 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ut Health East Texas Athens Hospital (Athens) | Acute Care Hospitals | Yes | 2 | 17 | 3 | 3 → 3 → 3 → 3 → 3 → 2 → 3 → 2 |
 
 ## Commitments
 

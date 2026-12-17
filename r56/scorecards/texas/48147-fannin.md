@@ -54,9 +54,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Tmc- Bonham Hospital (Bonham) | Critical Access Hospitals | Yes | not rated | — | 2 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Tmc- Bonham Hospital (Bonham) | Critical Access Hospitals | Yes | not rated | — | 2 | — → 3 → 3 → 2 → — → — → — → — |
 
 ## Commitments
 
@@ -64,7 +64,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| BT Coniglio Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
-| BT Coniglio Solar, LLC | chapter 313 | $103,950 qualified investment proposed in the application | 2021-01-01 | $186,739,861 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
+| BT Coniglio Solar, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2021-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
+| BT Coniglio Solar, LLC | Chapter 313 | $103,950 qualified investment proposed in the application | 2021-01-01 | $186,739,861 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1363) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

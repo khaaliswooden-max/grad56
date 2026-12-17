@@ -14,7 +14,7 @@ County view: every utility EIA lists as serving the county, with its scores.
 EIA does not report customers by county, so R56 lists utilities rather than
 averaging them into one county number.
 
-Usage: python electric_eia861.py 2021 2022 2023 2024 2025
+Usage: python electric_eia861.py            # 2019-2025
 """
 from __future__ import annotations
 
@@ -33,8 +33,10 @@ OUT_UTIL = DATA / "electric_utility_year.csv"
 OUT_COUNTY = DATA / "electric_county_utilities.csv"
 SIZE_BANDS = [0, 5_000, 20_000, 100_000, 1_000_000, float("inf")]
 SIZE_LABELS = ["<5k", "5k-20k", "20k-100k", "100k-1M", "1M+"]
-# positional columns in the Reliability sheets: three header rows, layout checked on 2021-2025.
-# 2019-2020 files use a different layout; parse them in v1 before adding them.
+# positional columns in the Reliability sheets, layout checked on 2019-2025: 2021 onward has three
+# header rows; 2019 and 2020 have two, and 2019 has an extra "Short Form" column after Ownership.
+HEADER_ROWS = {2019: 2, 2020: 2}
+COL_SHIFT = {2019: 1}
 IEEE = {"saidi_with_med": 5, "saifi_with_med": 6, "saidi_without_med": 8, "saifi_without_med": 9, "customers": 14}
 OTHER = {"saidi_with_med": 17, "saifi_with_med": 18, "saidi_without_med": 20, "saifi_without_med": 21, "customers": 23}
 
@@ -62,8 +64,9 @@ def reliability(z: zipfile.ZipFile, year: int) -> pd.DataFrame:
     name = _member(z, f"Reliability_{year}")
     frames = []
     for sheet in ("Reliability_States", "Reliability_Territories"):
-        raw = pd.read_excel(z.open(name), sheet_name=sheet, header=None, skiprows=3)
-        num = lambda c: pd.to_numeric(raw[c], errors="coerce")  # noqa: E731
+        raw = pd.read_excel(z.open(name), sheet_name=sheet, header=None, skiprows=HEADER_ROWS.get(year, 3))
+        sh = COL_SHIFT.get(year, 0)
+        num = lambda c: pd.to_numeric(raw[c + sh], errors="coerce")  # noqa: E731
         base = pd.DataFrame({"utility_id": pd.to_numeric(raw[1], errors="coerce").astype("Int64").astype(str), "utility_name": raw[2],
                              "state": raw[3], "ownership": raw[4]})
         ieee = pd.DataFrame({k: num(c) for k, c in IEEE.items()})
@@ -112,9 +115,9 @@ def county_names() -> pd.DataFrame:
 
 
 def main(years: list[int]) -> None:
-    bad = [y for y in years if y < 2021]
+    bad = [y for y in years if y < 2019]
     if bad:
-        raise SystemExit(f"layout not verified for {bad}; v0 supports 2021 onward")
+        raise SystemExit(f"layout not verified for {bad}; supported from 2019")
     names = county_names()
     us, ts = [], []
     for y in years:
@@ -129,4 +132,4 @@ def main(years: list[int]) -> None:
 
 
 if __name__ == "__main__":
-    main([int(a) for a in sys.argv[1:]] or list(range(2021, 2026)))
+    main([int(a) for a in sys.argv[1:]] or list(range(2019, 2026)))

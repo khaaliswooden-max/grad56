@@ -50,9 +50,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Hereford Regional Medical Center (Hereford) | Acute Care Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hereford Regional Medical Center (Hereford) | Acute Care Hospitals | Yes | not rated | — | 0 | 3 → 2 → 2 → — → — → — → — → — |
 
 ## Commitments
 
@@ -60,17 +60,17 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| HEREFORD WIND, LLC | chapter 313 | 6 qualified jobs committed in the application | 2016-01-01 | 6 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=268) |
-| HEREFORD WIND, LLC | chapter 313 | $285,000,000 qualified investment proposed in the application | 2016-01-01 | $261,859,751 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=268) |
-| BROADVIEW ENERGY JN, LLC | chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1105) |
-| BROADVIEW ENERGY JN, LLC | chapter 313 | $111,780,000 qualified investment proposed in the application | 2017-01-01 | $93,156,522 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1105) |
-| CANADIAN BREAKS, LLC | chapter 313 | 2 qualified jobs committed in the application | 2019-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1145) |
-| CANADIAN BREAKS, LLC | chapter 313 | $83,718,085 qualified investment proposed in the application | 2019-01-01 | $71,606,256 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1145) |
-| CANADIAN BREAKS, LLC | chapter 313 | 4 qualified jobs committed in the application | 2019-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1146) |
-| CANADIAN BREAKS, LLC | chapter 313 | $142,543,719 qualified investment proposed in the application | 2019-01-01 | $122,938,138 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1146) |
-| Renegade Renewables LLC d/b/a Dawn Solar | chapter 313 | 7 qualified jobs committed in the application | 2022-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1422) |
-| Renegade Renewables LLC d/b/a Dawn Solar | chapter 313 | $500,000,000 qualified investment proposed in the application | 2022-01-01 | $30,159,040 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1422) |
-| TIERRA BLANCO SOLAR, LLC | chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1610) |
-| TIERRA BLANCO SOLAR, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1610) |
+| HEREFORD WIND, LLC | Chapter 313 | 6 qualified jobs committed in the application | 2016-01-01 | 6 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=268) |
+| HEREFORD WIND, LLC | Chapter 313 | $285,000,000 qualified investment proposed in the application | 2016-01-01 | $261,859,751 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=268) |
+| BROADVIEW ENERGY JN, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2017-01-01 | 5 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1105) |
+| BROADVIEW ENERGY JN, LLC | Chapter 313 | $111,780,000 qualified investment proposed in the application | 2017-01-01 | $93,156,522 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1105) |
+| CANADIAN BREAKS, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2019-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1145) |
+| CANADIAN BREAKS, LLC | Chapter 313 | $83,718,085 qualified investment proposed in the application | 2019-01-01 | $71,606,256 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1145) |
+| CANADIAN BREAKS, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2019-01-01 | 7 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1146) |
+| CANADIAN BREAKS, LLC | Chapter 313 | $142,543,719 qualified investment proposed in the application | 2019-01-01 | $122,938,138 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1146) |
+| Renegade Renewables LLC d/b/a Dawn Solar | Chapter 313 | 7 qualified jobs committed in the application | 2022-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1422) |
+| Renegade Renewables LLC d/b/a Dawn Solar | Chapter 313 | $500,000,000 qualified investment proposed in the application | 2022-01-01 | $30,159,040 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1422) |
+| TIERRA BLANCO SOLAR, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1610) |
+| TIERRA BLANCO SOLAR, LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1610) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

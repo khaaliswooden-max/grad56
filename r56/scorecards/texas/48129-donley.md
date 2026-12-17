@@ -57,7 +57,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| SALT FORK WIND, LLC | chapter 313 | 4 qualified jobs committed in the application | 2017-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=386) |
-| SALT FORK WIND, LLC | chapter 313 | $167,487,805 qualified investment proposed in the application | 2017-01-01 | $156,471,902 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=386) |
+| SALT FORK WIND, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2017-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=386) |
+| SALT FORK WIND, LLC | Chapter 313 | $167,487,805 qualified investment proposed in the application | 2017-01-01 | $156,471,902 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=386) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

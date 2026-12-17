@@ -49,9 +49,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Muleshoe Area Medical Center (Muleshoe) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Muleshoe Area Medical Center (Muleshoe) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -59,9 +59,9 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| BLUE CLOUD WIND ENERGY, LLC | chapter 313 | 4 qualified jobs committed in the application | 2019-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1149) |
-| BLUE CLOUD WIND ENERGY, LLC | chapter 313 | $195,000,000 qualified investment proposed in the application | 2019-01-01 | $195,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1149) |
-| WILLING SOLAR ENERGY, LLC | chapter 313 | 2 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1600) |
-| WILLING SOLAR ENERGY, LLC | chapter 313 | $260,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1600) |
+| BLUE CLOUD WIND ENERGY, LLC | Chapter 313 | 4 qualified jobs committed in the application | 2019-01-01 | 4 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1149) |
+| BLUE CLOUD WIND ENERGY, LLC | Chapter 313 | $195,000,000 qualified investment proposed in the application | 2019-01-01 | $195,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1149) |
+| WILLING SOLAR ENERGY, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2026-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1600) |
+| WILLING SOLAR ENERGY, LLC | Chapter 313 | $260,000,000 qualified investment proposed in the application | 2026-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1600) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

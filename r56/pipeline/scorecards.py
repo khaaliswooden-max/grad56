@@ -43,6 +43,9 @@ def pint(v):
     return "—" if pd.isna(v) else str(int(v))
 
 
+KIND = {"chapter_313": "Chapter 313", "jeti_agreement": "JETI"}
+
+
 def money(v, unit):
     return ("$" if unit == "USD" else "") + f"{float(v):,.0f}"
 
@@ -75,8 +78,19 @@ def main() -> None:
     prov = pd.read_csv(DATA / "broadband_fcc_county_providers.csv", dtype={"fips": str, "provider_id": str})
     hosp = pd.read_csv(DATA / "health_hospitals.csv", dtype={"fips": str, "ccn": str})
     hosp["star_rating"] = hosp.star_rating.astype("Int64")
+    hh = pd.read_csv(DATA / "health_hospital_ratings_history.csv", dtype={"ccn": str})
+    hh["star_rating"] = hh.star_rating.astype("Int64")
+    hist = {k: g.sort_values("year") for k, g in hh.groupby("ccn")}
+
+    def history(ccn, now):
+        g = hist.get(ccn)
+        cells = [] if g is None else [("—" if pd.isna(v) else str(int(v))) for v in g.star_rating]
+        cells.append("—" if pd.isna(now) else str(int(now)))
+        return " → ".join(cells) if any(c != "—" for c in cells) else "not rated"
+    first_year = int(hh.year.min())
     hrel = hosp.cms_release.iloc[0]
     led = pd.read_csv(ROOT / "commitments" / "commitments.csv", dtype=str)
+    led["due_on"] = led.due_on.fillna("not set yet")  # JETI rows wait for the first biennial report
     OUTDIR.mkdir(parents=True, exist_ok=True)
     cards, index_rows = [], []
     for _, c in tx.iterrows():
@@ -150,13 +164,13 @@ def main() -> None:
         if hs.empty:
             lines += ["No Medicare-certified hospital in this county.", ""]
         else:
-            lines += ["| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |",
-                      "| --- | --- | --- | --- | --- | --- |"]
+            lines += [f"| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, {first_year} to now |",
+                      "| --- | --- | --- | --- | --- | --- | --- |"]
             for _, h in hs.iterrows():
                 worse = sum(int(h[f"{g}_worse"]) for g in ("mortality", "safety", "readmissions") if pd.notna(h[f"{g}_worse"]))
                 lines.append(f"| {h['name']} ({h.city}) | {h.hospital_type} | {h.emergency_services} | "
                              f"{'not rated' if pd.isna(h.star_rating) else int(h.star_rating)} | "
-                             f"{pint(h.star_pctile_in_type)} | {worse} |")
+                             f"{pint(h.star_pctile_in_type)} | {worse} | {history(h.ccn, h.star_rating)} |")
             lines.append("")
         cl = led[led.county_fips == c.fips].sort_values("due_on")
         lines += ["## Commitments", ""]
@@ -170,7 +184,7 @@ def main() -> None:
                       "| --- | --- | --- | --- | --- | --- | --- |"]
             for _, k in cl.iterrows():
                 dv = "—" if pd.isna(k.delivered_value) else money(k.delivered_value, k.unit)
-                lines.append(f"| {k.vendor} | {k.kind.replace('_', ' ')} | {money(k.promised_value, k.unit)} {k.metric} | "
+                lines.append(f"| {k.vendor} | {KIND.get(k.kind, k.kind)} | {money(k.promised_value, k.unit)} {k.metric} | "
                              f"{k.due_on} | {dv} | {k.status} | [{k.source_tier}]({k.source_url}) |")
             lines.append("")
         lines += [
@@ -186,9 +200,10 @@ def main() -> None:
                       "hospitals": [{"ccn": h.ccn, "name": h["name"], "city": h.city, "type": h.hospital_type,
                                      "emergency": h.emergency_services,
                                      "stars": None if pd.isna(h.star_rating) else int(h.star_rating),
-                                     "pctile": None if pd.isna(h.star_pctile_in_type) else int(h.star_pctile_in_type)}
+                                     "pctile": None if pd.isna(h.star_pctile_in_type) else int(h.star_pctile_in_type),
+                                     "history": history(h.ccn, h.star_rating)}
                                     for _, h in hs.iterrows()],
-                      "commitments": [{"vendor": k.vendor,
+                      "commitments": [{"vendor": k.vendor, "kind": KIND.get(k.kind, k.kind),
                                        "promise": f"{money(k.promised_value, k.unit)} {k.metric}",
                                        "due_on": k.due_on, "status": k.status,
                                        "delivered": None if pd.isna(k.delivered_value) else money(k.delivered_value, k.unit),
@@ -224,12 +239,13 @@ def main() -> None:
           f"CMS Care Compare, {hrel} release. {len(rh)} Medicare-certified hospitals in the {len(tx)} rural Texas "
           f"counties; {int(rh.star_rating.notna().sum())} carry a CMS star rating. Percentile is against hospitals of "
           "the same type nationwide (100 = best).", "",
-          "| Hospital | County | Type | Ownership | Emergency | Stars | Percentile in type | Mortality worse | Safety worse | Readmissions worse |",
-          "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+          f"| Hospital | County | Type | Ownership | Emergency | Stars | Percentile in type | Mortality worse | Safety worse | Readmissions worse | Stars by year, {first_year} to now |",
+          "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for _, h in rh.sort_values(["county", "name"]).iterrows():
         ht.append(f"| {h['name']} | {h.county} | {h.hospital_type} | {h.ownership} | {h.emergency_services} | "
                   f"{'not rated' if pd.isna(h.star_rating) else int(h.star_rating)} | {pint(h.star_pctile_in_type)} | "
-                  f"{pint(h.mortality_worse)} | {pint(h.safety_worse)} | {pint(h.readmissions_worse)} |")
+                  f"{pint(h.mortality_worse)} | {pint(h.safety_worse)} | {pint(h.readmissions_worse)} | "
+                  f"{history(h.ccn, h.star_rating)} |")
     (OUTDIR / "hospitals.md").write_text("\n".join(ht + [""]))
     # vendor view: promise record of every company with a commitment in a rural Texas county
     rl = led[led.county_fips.isin(tx.fips)].drop_duplicates(["vendor_id", "metric"])  # one row per promise, not per county
@@ -239,17 +255,21 @@ def main() -> None:
     vs["share_kept"] = vs.kept / vs.scored
     vs["open"] = rl[rl.status == "open"].groupby("vendor").size().reindex(vs.index, fill_value=0)
     lt = ["# R56 vendor scorecard: promises made in rural Texas", "",
-          f"Commitment Ledger, Chapter 313 agreements (Texas Comptroller, report year 2023). {rl.vendor_id.nunique()} "
-          f"agreements in rural Texas counties, {len(rl)} promises, {len(due)} already due. A promise is kept when the "
+          f"Commitment Ledger: Chapter 313 agreements (Texas Comptroller, report year 2023) and JETI agreements "
+          f"(Comptroller current-agreements list and 2026 biennial reports). {rl.vendor_id.nunique()} "
+          f"agreements in rural Texas counties ({rl[rl.kind == 'jeti_agreement'].vendor_id.nunique()} JETI), "
+          f"{len(rl)} promises, {len(due)} already due. A promise is kept when the "
           "reported value meets the promised value by the due date, partial at 80% or more, missed below that. "
-          "Investment promises are the estimate given in the application, not the legal minimum.", "",
+          "\"Proposed\" investment is the estimate given in the application; \"required\" is the legal minimum. "
+          "JETI promises fall due at the end of the first tax year of the incentive period (Gov't Code 403.604); "
+          "the first JETI promises come due on 2026-12-31, so none is scored yet.", "",
           "| Company | Promises due | Kept | Partial | Missed | Share kept | Not yet due |",
           "| --- | --- | --- | --- | --- | --- | --- |"]
     for v, r in vs.sort_values(["scored", "share_kept"], ascending=False).iterrows():
         lt.append(f"| {v} | {int(r.scored)} | {int(r.kept)} | {int(r.partial)} | {int(r.missed)} | {r.share_kept:.0%} | {int(r.open)} |")
     (OUTDIR / "commitments.md").write_text("\n".join(lt + [""]))
     (DATA / "scorecards_texas.json").write_text(json.dumps(
-        {"generated": today(), "period": latest, "electric_year": ey, "fcc_as_of": fcc_asof, "fcc_base": fcc_base, "cms_release": hrel,
+        {"generated": today(), "period": latest, "electric_year": ey, "fcc_as_of": fcc_asof, "fcc_base": fcc_base, "stars_from": first_year, "cms_release": hrel,
          "utilities": [{"id": u.utility_id, "name": u.utility_name, "ownership": u.ownership,
                         "customers": None if pd.isna(u.customers) else int(u.customers),
                         "saidi": None if pd.isna(u.saidi_without_med) else round(float(u.saidi_without_med), 1),

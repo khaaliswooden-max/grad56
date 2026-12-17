@@ -51,9 +51,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Grimes St Joseph Health Center (Navasota) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Grimes St Joseph Health Center (Navasota) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -61,13 +61,29 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Blue Jay Solar I LLC | chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1490) |
-| Blue Jay Solar I LLC | chapter 313 | $168,500,000 qualified investment proposed in the application | 2023-01-01 | $149,875,967 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1490) |
-| Grimes County Solar Project LLC | chapter 313 | 1 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1650) |
-| Grimes County Solar Project LLC | chapter 313 | $20,000,000 qualified investment proposed in the application | 2025-01-01 | $27,188,525 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1650) |
-| Smith Lake Solar, LLC | chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1781) |
-| Smith Lake Solar, LLC | chapter 313 | $372,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1781) |
-| BdPU Solar Maratua, LLC | chapter 313 | 2 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1894) |
-| BdPU Solar Maratua, LLC | chapter 313 | $20,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1894) |
+| Blue Jay Solar I LLC | Chapter 313 | 3 qualified jobs committed in the application | 2023-01-01 | 3 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1490) |
+| Blue Jay Solar I LLC | Chapter 313 | $168,500,000 qualified investment proposed in the application | 2023-01-01 | $149,875,967 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1490) |
+| Grimes County Solar Project LLC | Chapter 313 | 1 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1650) |
+| Grimes County Solar Project LLC | Chapter 313 | $20,000,000 qualified investment proposed in the application | 2025-01-01 | $27,188,525 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1650) |
+| Smith Lake Solar, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1781) |
+| Smith Lake Solar, LLC | Chapter 313 | $372,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1781) |
+| BdPU Solar Maratua, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1894) |
+| BdPU Solar Maratua, LLC | Chapter 313 | $20,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1894) |
+| TeraFab AI, LLC (Phase 1) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0035/J0035-terafabai-anderson-shiro-agmt.pdf) |
+| TeraFab AI, LLC (Phase 1) | JETI | $10,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 2) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0036/J0036-terafabai-anderson-shiro-agmt.pdf) |
+| TeraFab AI, LLC (Phase 2) | JETI | $24,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 3) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0037/J0037-terafabai-anderson-shiro-agmt.pdf) |
+| TeraFab AI, LLC (Phase 3) | JETI | $24,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 4) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0038/J0038-terafabai-anderson-shiro-agmt.pdf) |
+| TeraFab AI, LLC (Phase 4) | JETI | $16,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 1) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0039/J0039-terafabai-iola-agmt.pdf) |
+| TeraFab AI, LLC (Phase 1) | JETI | $6,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 2) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0040/J0040-terafabai-iola-agmt.pdf) |
+| TeraFab AI, LLC (Phase 2) | JETI | $15,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 3) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0041/J0041-terafabai-iola-agmt.pdf) |
+| TeraFab AI, LLC (Phase 3) | JETI | $15,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| TeraFab AI, LLC (Phase 4) | JETI | 10 required jobs (Gov't Code 403.604) | not set yet | — | open | [reported](https://assets.comptroller.texas.gov/open-data/jeti/J0042/J0042-terafabai-iola-agmt.pdf) |
+| TeraFab AI, LLC (Phase 4) | JETI | $10,000,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

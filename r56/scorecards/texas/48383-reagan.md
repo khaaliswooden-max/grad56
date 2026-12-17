@@ -51,9 +51,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Reagan Memorial Hospital (Big Lake) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Reagan Memorial Hospital (Big Lake) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -61,11 +61,11 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Santa Rita Wind Energy LLC | chapter 313 | 8 qualified jobs committed in the application | 2018-01-01 | 5 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1103) |
-| Santa Rita Wind Energy LLC | chapter 313 | $226,200,000 qualified investment proposed in the application | 2018-01-01 | $344,899,765 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1103) |
-| Targa Pipeline Mid-Continent Westtex, LLC | chapter 313 | 10 qualified jobs committed in the application | 2021-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1314) |
-| Targa Pipeline Mid-Continent Westtex, LLC | chapter 313 | $110,000,000 qualified investment proposed in the application | 2021-01-01 | $110,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1314) |
-| CI III KONTIKI WIND ENERGY, LLC | chapter 313 | 3 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1874) |
-| CI III KONTIKI WIND ENERGY, LLC | chapter 313 | $30,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1874) |
+| Santa Rita Wind Energy LLC | Chapter 313 | 8 qualified jobs committed in the application | 2018-01-01 | 5 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1103) |
+| Santa Rita Wind Energy LLC | Chapter 313 | $226,200,000 qualified investment proposed in the application | 2018-01-01 | $344,899,765 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1103) |
+| Targa Pipeline Mid-Continent Westtex, LLC | Chapter 313 | 10 qualified jobs committed in the application | 2021-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1314) |
+| Targa Pipeline Mid-Continent Westtex, LLC | Chapter 313 | $110,000,000 qualified investment proposed in the application | 2021-01-01 | $110,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1314) |
+| CI III KONTIKI WIND ENERGY, LLC | Chapter 313 | 3 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1874) |
+| CI III KONTIKI WIND ENERGY, LLC | Chapter 313 | $30,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1874) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

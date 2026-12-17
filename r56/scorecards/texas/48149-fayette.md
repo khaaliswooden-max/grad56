@@ -59,7 +59,7 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 7V Solar Ranch, LLC | chapter 313 | 1 qualified jobs committed in the application | 2023-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1446) |
-| 7V Solar Ranch, LLC | chapter 313 | $140,000,000 qualified investment proposed in the application | 2023-01-01 | $312,075,010 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1446) |
+| 7V Solar Ranch, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2023-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1446) |
+| 7V Solar Ranch, LLC | Chapter 313 | $140,000,000 qualified investment proposed in the application | 2023-01-01 | $312,075,010 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1446) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.

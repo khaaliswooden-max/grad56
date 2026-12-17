@@ -51,9 +51,9 @@ Every utility EIA lists as serving this county. Outage minutes and interruptions
 
 Every Medicare-certified hospital CMS lists in this county. Star rating is CMS's overall rating (1-5); percentile is against hospitals of the same type nationwide (100 = best). Most critical access hospitals report too few measures for a star rating. Measure columns count the hospital's mortality, safety and readmission measures CMS rates worse than the national rate.
 
-| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national |
-| --- | --- | --- | --- | --- | --- |
-| Seymour Hospital (Seymour) | Critical Access Hospitals | Yes | not rated | — | 0 |
+| Hospital | Type | Emergency | Stars | Percentile in type | Measures worse than national | Stars by year, 2019 to now |
+| --- | --- | --- | --- | --- | --- | --- |
+| Seymour Hospital (Seymour) | Critical Access Hospitals | Yes | not rated | — | 0 | not rated |
 
 ## Commitments
 
@@ -61,17 +61,17 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 
 | Vendor | Kind | Promise | Due | Delivered | Status | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Green Pastures Wind I, LLC;Green Pastures Wind II, LLC | chapter 313 | 8 qualified jobs committed in the application | 2016-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=328) |
-| Green Pastures Wind I, LLC;Green Pastures Wind II, LLC | chapter 313 | $10,000,000 qualified investment proposed in the application | 2016-01-01 | $371,082,278 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=328) |
-| Seymour Hill Wind Project, LLC | chapter 313 | 1 qualified jobs committed in the application | 2019-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1202) |
-| Seymour Hill Wind Project, LLC | chapter 313 | $38,250,000 qualified investment proposed in the application | 2019-01-01 | $49,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1202) |
-| Western Trail Wind, LLC | chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1489) |
-| Western Trail Wind, LLC | chapter 313 | $147,007,702 qualified investment proposed in the application | 2022-01-01 | $129,905,930 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1489) |
-| Diversion Wind Energy LLC | chapter 313 | 7 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1523) |
-| Diversion Wind Energy LLC | chapter 313 | $300,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1523) |
-| Rolling Plains Solar, LLC | chapter 313 | 5 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1820) |
-| Rolling Plains Solar, LLC | chapter 313 | $500,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1820) |
-| Felix 2, LLC | chapter 313 | 5 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1845) |
-| Felix 2, LLC | chapter 313 | $830,812,500 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1845) |
+| Green Pastures Wind I, LLC;Green Pastures Wind II, LLC | Chapter 313 | 8 qualified jobs committed in the application | 2016-01-01 | 10 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=328) |
+| Green Pastures Wind I, LLC;Green Pastures Wind II, LLC | Chapter 313 | $10,000,000 qualified investment proposed in the application | 2016-01-01 | $371,082,278 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=328) |
+| Seymour Hill Wind Project, LLC | Chapter 313 | 1 qualified jobs committed in the application | 2019-01-01 | 1 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1202) |
+| Seymour Hill Wind Project, LLC | Chapter 313 | $38,250,000 qualified investment proposed in the application | 2019-01-01 | $49,000,000 | kept | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1202) |
+| Western Trail Wind, LLC | Chapter 313 | 2 qualified jobs committed in the application | 2022-01-01 | 0 | missed | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1489) |
+| Western Trail Wind, LLC | Chapter 313 | $147,007,702 qualified investment proposed in the application | 2022-01-01 | $129,905,930 | partial | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1489) |
+| Diversion Wind Energy LLC | Chapter 313 | 7 qualified jobs committed in the application | 2025-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1523) |
+| Diversion Wind Energy LLC | Chapter 313 | $300,000,000 qualified investment proposed in the application | 2025-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1523) |
+| Rolling Plains Solar, LLC | Chapter 313 | 5 qualified jobs committed in the application | 2027-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1820) |
+| Rolling Plains Solar, LLC | Chapter 313 | $500,000,000 qualified investment proposed in the application | 2027-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1820) |
+| Felix 2, LLC | Chapter 313 | 5 qualified jobs committed in the application | 2028-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1845) |
+| Felix 2, LLC | Chapter 313 | $830,812,500 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1845) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.
