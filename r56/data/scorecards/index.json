@@ -1,0 +1,323 @@
+{
+ "generated": "2026-12-17",
+ "states": [
+  {
+   "fips": "01",
+   "state": "AL",
+   "name": "Alabama",
+   "counties": 36
+  },
+  {
+   "fips": "02",
+   "state": "AK",
+   "name": "Alaska",
+   "counties": 27
+  },
+  {
+   "fips": "04",
+   "state": "AZ",
+   "name": "Arizona",
+   "counties": 7
+  },
+  {
+   "fips": "05",
+   "state": "AR",
+   "name": "Arkansas",
+   "counties": 58
+  },
+  {
+   "fips": "06",
+   "state": "CA",
+   "name": "California",
+   "counties": 21
+  },
+  {
+   "fips": "08",
+   "state": "CO",
+   "name": "Colorado",
+   "counties": 47
+  },
+  {
+   "fips": "09",
+   "state": "CT",
+   "name": "Connecticut",
+   "counties": 2
+  },
+  {
+   "fips": "10",
+   "state": "DE",
+   "name": "Delaware",
+   "counties": 1
+  },
+  {
+   "fips": "12",
+   "state": "FL",
+   "name": "Florida",
+   "counties": 22
+  },
+  {
+   "fips": "13",
+   "state": "GA",
+   "name": "Georgia",
+   "counties": 85
+  },
+  {
+   "fips": "15",
+   "state": "HI",
+   "name": "Hawaii",
+   "counties": 2
+  },
+  {
+   "fips": "16",
+   "state": "ID",
+   "name": "Idaho",
+   "counties": 30
+  },
+  {
+   "fips": "17",
+   "state": "IL",
+   "name": "Illinois",
+   "counties": 65
+  },
+  {
+   "fips": "18",
+   "state": "IN",
+   "name": "Indiana",
+   "counties": 48
+  },
+  {
+   "fips": "19",
+   "state": "IA",
+   "name": "Iowa",
+   "counties": 77
+  },
+  {
+   "fips": "20",
+   "state": "KS",
+   "name": "Kansas",
+   "counties": 85
+  },
+  {
+   "fips": "21",
+   "state": "KY",
+   "name": "Kentucky",
+   "counties": 81
+  },
+  {
+   "fips": "22",
+   "state": "LA",
+   "name": "Louisiana",
+   "counties": 27
+  },
+  {
+   "fips": "23",
+   "state": "ME",
+   "name": "Maine",
+   "counties": 11
+  },
+  {
+   "fips": "24",
+   "state": "MD",
+   "name": "Maryland",
+   "counties": 7
+  },
+  {
+   "fips": "25",
+   "state": "MA",
+   "name": "Massachusetts",
+   "counties": 3
+  },
+  {
+   "fips": "26",
+   "state": "MI",
+   "name": "Michigan",
+   "counties": 53
+  },
+  {
+   "fips": "27",
+   "state": "MN",
+   "name": "Minnesota",
+   "counties": 60
+  },
+  {
+   "fips": "28",
+   "state": "MS",
+   "name": "Mississippi",
+   "counties": 62
+  },
+  {
+   "fips": "29",
+   "state": "MO",
+   "name": "Missouri",
+   "counties": 80
+  },
+  {
+   "fips": "30",
+   "state": "MT",
+   "name": "Montana",
+   "counties": 46
+  },
+  {
+   "fips": "31",
+   "state": "NE",
+   "name": "Nebraska",
+   "counties": 82
+  },
+  {
+   "fips": "32",
+   "state": "NV",
+   "name": "Nevada",
+   "counties": 12
+  },
+  {
+   "fips": "33",
+   "state": "NH",
+   "name": "New Hampshire",
+   "counties": 7
+  },
+  {
+   "fips": "35",
+   "state": "NM",
+   "name": "New Mexico",
+   "counties": 26
+  },
+  {
+   "fips": "36",
+   "state": "NY",
+   "name": "New York",
+   "counties": 25
+  },
+  {
+   "fips": "37",
+   "state": "NC",
+   "name": "North Carolina",
+   "counties": 55
+  },
+  {
+   "fips": "38",
+   "state": "ND",
+   "name": "North Dakota",
+   "counties": 45
+  },
+  {
+   "fips": "39",
+   "state": "OH",
+   "name": "Ohio",
+   "counties": 47
+  },
+  {
+   "fips": "40",
+   "state": "OK",
+   "name": "Oklahoma",
+   "counties": 59
+  },
+  {
+   "fips": "41",
+   "state": "OR",
+   "name": "Oregon",
+   "counties": 21
+  },
+  {
+   "fips": "42",
+   "state": "PA",
+   "name": "Pennsylvania",
+   "counties": 34
+  },
+  {
+   "fips": "45",
+   "state": "SC",
+   "name": "South Carolina",
+   "counties": 20
+  },
+  {
+   "fips": "46",
+   "state": "SD",
+   "name": "South Dakota",
+   "counties": 58
+  },
+  {
+   "fips": "47",
+   "state": "TN",
+   "name": "Tennessee",
+   "counties": 51
+  },
+  {
+   "fips": "48",
+   "state": "TX",
+   "name": "Texas",
+   "counties": 168
+  },
+  {
+   "fips": "49",
+   "state": "UT",
+   "name": "Utah",
+   "counties": 20
+  },
+  {
+   "fips": "50",
+   "state": "VT",
+   "name": "Vermont",
+   "counties": 11
+  },
+  {
+   "fips": "51",
+   "state": "VA",
+   "name": "Virginia",
+   "counties": 53
+  },
+  {
+   "fips": "53",
+   "state": "WA",
+   "name": "Washington",
+   "counties": 20
+  },
+  {
+   "fips": "54",
+   "state": "WV",
+   "name": "West Virginia",
+   "counties": 35
+  },
+  {
+   "fips": "55",
+   "state": "WI",
+   "name": "Wisconsin",
+   "counties": 45
+  },
+  {
+   "fips": "56",
+   "state": "WY",
+   "name": "Wyoming",
+   "counties": 21
+  },
+  {
+   "fips": "60",
+   "state": "AS",
+   "name": "American Samoa",
+   "counties": 3
+  },
+  {
+   "fips": "66",
+   "state": "GU",
+   "name": "Guam",
+   "counties": 1
+  },
+  {
+   "fips": "69",
+   "state": "MP",
+   "name": "Northern Mariana Islands",
+   "counties": 4
+  },
+  {
+   "fips": "72",
+   "state": "PR",
+   "name": "Puerto Rico",
+   "counties": 12
+  },
+  {
+   "fips": "78",
+   "state": "VI",
+   "name": "U.S. Virgin Islands",
+   "counties": 3
+  }
+ ]
+}

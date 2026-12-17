@@ -1,7 +1,8 @@
-// R56 benchmark page: county lookup and Texas utility table, from /r56/data/scorecards_texas.json.
+// R56 benchmark page: state and county lookup plus the state's utility table, from /r56/data/scorecards/<ST>.json.
 (function () {
   "use strict";
-  var DATA = "/r56/data/scorecards_texas.json";
+  var BASE = "/r56/data/scorecards/";
+  var SUFFIX = { LA: " Parish", AK: "", PR: " Municipio", VI: "", GU: "", AS: "", MP: "", CT: "", DC: "" };
   var LABEL = {
     mean_down_mbps: ["Download speed, measured", "Mbps"],
     mean_up_mbps: ["Upload speed, measured", "Mbps"],
@@ -16,6 +17,8 @@
   };
   var form = document.getElementById("r56-form");
   var input = document.getElementById("r56-q");
+  var pick = document.getElementById("r56-state");
+  var states = [];
   var status = document.getElementById("r56-status");
   var card = document.getElementById("r56-card");
   var db = null;
@@ -43,8 +46,13 @@
   }
   function td(v, num) { return "<td" + (num ? ' class="num"' : "") + ">" + v + "</td>"; }
 
+  function place(c) {
+    var sfx = /\scity$/i.test(c.name) ? "" : (SUFFIX[db.state] == null ? " County" : SUFFIX[db.state]);
+    return c.name + sfx + ", " + db.state_name;
+  }
+
   function find(q) {
-    q = String(q || "").trim().toLowerCase().replace(/\s+county$/, "");
+    q = String(q || "").trim().toLowerCase().replace(/,\s*[a-z .]+$/, "").replace(/\s+(county|parish|borough|census area|municipio)$/, "");
     if (!q) return null;
     return db.counties.find(function (c) { return c.fips === q || c.name.toLowerCase() === q; }) ||
       db.counties.find(function (c) { return c.name.toLowerCase().indexOf(q) === 0; }) || null;
@@ -53,9 +61,9 @@
   function render(c) {
     var util = {};
     db.utilities.forEach(function (u) { util[u.id] = u; });
-    var h = "<h2>" + esc(c.name) + " County, Texas</h2>";
+    var h = "<h2>" + esc(place(c)) + "</h2>";
     h += '<p class="r56-meta">FIPS ' + c.fips + " &middot; RUCC 2023 code " + c.rucc_2023 + " &middot; peer cohort " +
-      esc(c.cohort) + " &middot; population " + c.population.toLocaleString("en-US") + "</p>";
+      esc(c.cohort) + " &middot; population " + (c.population == null ? "not published" : c.population.toLocaleString("en-US")) + "</p>";
 
     h += "<h3>Broadband, measured (" + esc(c.period) + ")</h3>";
     h += '<p class="note">All providers combined, from Ookla open speed-test data. Percentile is against the peer cohort (100 = best).</p>';
@@ -85,7 +93,7 @@
     }
 
     h += "<h3>Electric reliability, by utility (" + db.electric_year + ")</h3>";
-    h += '<p class="note">Every utility EIA lists as serving this county. A utility&rsquo;s number covers its whole Texas system, not only this county.</p>';
+    h += '<p class="note">Every utility EIA lists as serving this county. A utility&rsquo;s number covers its whole system in the state, not only this county.</p>';
     var us = (c.utilities || []).map(function (id) { return util[id]; }).filter(Boolean)
       .sort(function (a, b) { return (b.customers || 0) - (a.customers || 0); });
     h += us.length ? table([["Utility"], ["Ownership"], ["Outage minutes", 1], ["Percentile", 1], ["Interruptions", 1], ["Percentile", 1]],
@@ -109,16 +117,46 @@
         cl.map(function (k) {
           return "<tr><th scope=\"row\">" + esc(k.vendor) + "</th>" + td(esc(k.kind || "")) + td(esc(k.promise)) + "<td style=\"white-space:nowrap\">" + esc(k.due_on) + "</td>" +
             td(dash(k.delivered), 1) + td(esc(k.status)) + td('<a href="' + esc(k.source_url) + '" rel="noopener">' + esc(k.source_tier) + "</a>") + "</tr>";
-        })) : '<p class="r56-empty">No vendor commitments recorded for this county yet.</p>';
+        })) : '<p class="r56-empty">' + (db.state === "TX" ? "No vendor commitments recorded for this county yet." :
+          "The Commitment Ledger covers Texas agreements so far; no promises are recorded for " + esc(db.state_name) + " yet.") + "</p>";
 
+    h += '<div id="r56-replies"></div>';
+    h += '<p class="note" style="margin-top:24px">Scored here? Vendors can <a href="/r56/claim">claim their profile and reply</a>. Replies never change a number.</p>';
     card.innerHTML = h;
+    replies(c);
+  }
+
+  // Published vendor replies: this county's, plus profile-wide replies from vendors on this card.
+  function replies(c) {
+    var mine = {};
+    (c.utilities || []).forEach(function (id) { mine["utility|" + id] = 1; });
+    (c.hospitals || []).forEach(function (x) { mine["hospital|" + x.ccn] = 1; });
+    (c.commitments || []).forEach(function (k) { mine["developer|" + k.vendor] = 1; });
+    var names = {};
+    (c.providers || []).forEach(function (p) { names[p.name] = 1; });
+    import("/assets/js/r56-replies.js").then(function (m) {
+      return Promise.all([m.publishedReplies({ p_fips: c.fips }), m.publishedReplies({})]);
+    }).then(function (res) {
+      var all = res[0].concat(res[1].filter(function (r) {
+        return !r.county_fips && (mine[r.vendor_type + "|" + r.vendor_ref] || (r.vendor_type === "broadband" && names[r.vendor_name]));
+      }));
+      var box = document.getElementById("r56-replies");
+      if (!all.length || !box || card.querySelector("h2").textContent.indexOf(c.name) !== 0) return;
+      box.innerHTML = "<h3>Vendor replies</h3>" +
+        '<p class="note">Published as written by a vendor with a verified claim. A reply adds context; it does not change any number above.</p>' +
+        all.map(function (r) {
+          return '<div class="r56-reply"><p><b>' + esc(r.vendor_name) + "</b> &middot; " + esc(r.topic) + " &middot; " +
+            esc(String(r.published_at || "").slice(0, 10)) + (r.county_fips ? "" : " &middot; whole profile") + "</p><p>" +
+            esc(r.body).replace(/\n/g, "<br>") + "</p></div>";
+        }).join("");
+    }).catch(function () {});
   }
 
   function show(q, push) {
     if (!db) return;
     var c = find(q);
-    if (!c) { status.textContent = "No rural Texas county matches \u201c" + q + "\u201d. R56 covers the 168 nonmetro counties."; return; }
-    status.textContent = db.counties.length + " counties \u00b7 broadband " + db.period + " \u00b7 generated " + db.generated;
+    if (!c) { status.textContent = "No rural " + db.state_name + " county matches \u201c" + q + "\u201d. R56 covers its " + db.counties.length + " nonmetro counties."; return; }
+    ready();
     input.value = c.name;
     render(c);
     if (push) history.replaceState(null, "", "?county=" + c.fips);
@@ -132,20 +170,49 @@
         td(u.customers == null ? "\u2014" : u.customers.toLocaleString("en-US"), 1) + td(dash(u.saidi), 1) +
         td(dash(u.saidi_pctile), 1) + td(dash(u.saifi), 1) + td(dash(u.saifi_pctile), 1) + "</tr>";
     }).join("");
-    document.getElementById("util-sub").insertAdjacentText("beforeend", " EIA-861 " + db.electric_year + ", " + rows.length + " utilities.");
+    document.getElementById("util-title").textContent = db.state_name + " electric utilities";
+    document.getElementById("util-count").textContent = " EIA-861 " + db.electric_year + ", " + rows.length + " utilities.";
+  }
+
+  function ready() {
+    status.textContent = db.counties.length + " rural counties in " + db.state_name + " \u00b7 broadband " + db.period + " \u00b7 generated " + db.generated;
+  }
+
+  function load(st) {
+    status.textContent = "Loading\u2026";
+    return fetch(BASE + st + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+      db = d;
+      pick.value = d.state;
+      document.getElementById("r56-counties").innerHTML = d.counties.map(function (c) { return '<option value="' + esc(c.name) + '">'; }).join("");
+      input.placeholder = d.counties.length ? d.counties[0].name : "";
+      ready();
+      utilities();
+    });
+  }
+
+  function fail() {
+    status.textContent = "The scorecard data did not load. Reload the page, or read the scorecards in the repository.";
   }
 
   form.addEventListener("submit", function (e) { e.preventDefault(); show(input.value, true); });
   input.addEventListener("change", function () { show(input.value, true); });
-
-  fetch(DATA).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    db = d;
-    document.getElementById("r56-counties").innerHTML = d.counties.map(function (c) { return '<option value="' + esc(c.name) + '">'; }).join("");
-    status.textContent = d.counties.length + " counties \u00b7 broadband " + d.period + " \u00b7 generated " + d.generated;
-    utilities();
-    var q = new URLSearchParams(location.search).get("county");
-    if (q) show(q, false);
-  }).catch(function () {
-    status.textContent = "The scorecard data did not load. Reload the page, or read the scorecards in the repository.";
+  pick.addEventListener("change", function () {
+    input.value = "";
+    card.innerHTML = '<p class="r56-empty">Pick a county above to see its scorecard.</p>';
+    history.replaceState(null, "", "?state=" + pick.value);
+    load(pick.value).catch(fail);
   });
+
+  fetch(BASE + "index.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (ix) {
+    states = ix.states;
+    pick.innerHTML = states.map(function (s) {
+      return '<option value="' + esc(s.state) + '">' + esc(s.name) + " (" + s.counties + ")</option>";
+    }).join("");
+    var p = new URLSearchParams(location.search), q = p.get("county") || "", st = (p.get("state") || "").toUpperCase();
+    var byFips = /^\d{5}$/.test(q) && states.find(function (s) { return s.fips === q.slice(0, 2); });
+    var byName = (q.match(/,\s*([A-Za-z]{2})\s*$/) || [])[1];
+    st = (byFips && byFips.state) || (byName && byName.toUpperCase()) || st;
+    if (!states.some(function (s) { return s.state === st; })) st = "TX";
+    return load(st).then(function () { if (q) show(q, false); });
+  }).catch(fail);
 })();

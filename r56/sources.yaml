@@ -57,4 +57,4 @@ tx-comptroller-jeti:
   table: https://api.comptroller.texas.gov/open-data/v1/tables/jeti?limit=1000
   files: https://assets.comptroller.texas.gov/open-data/jeti/ (agreements, 2026 biennial reports)
   vintage: current-agreements list and 2026 biennial reports, retrieved 2026-12-17
-  status: in_use (Commitment Ledger; contact and signer names in the reports are not read)
+  status: in_use (Commitment Ledger; contact and signer names in the reports are not read; scanned agreements read by OCR for Exhibit A only)

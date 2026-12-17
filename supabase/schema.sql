@@ -160,3 +160,74 @@ grant select, insert on public.check_attempts to authenticated;
 grant select on public.certificates to authenticated;
 -- Nothing on the website needs these; the Data API can't issue them, but don't leave them lying around.
 revoke truncate, trigger, references on public.modules, public.members, public.check_attempts, public.certificates from anon, authenticated;
+
+-- ---------------------------------------------------------------------------------------------
+-- R56 benchmark: vendors claim their profile and reply. Vendors comment; buyers decide.
+-- A claim starts "pending". GRAD staff verify it (the claimant's email domain belongs to the
+-- vendor, or a call to the vendor's published number) and set status to "verified" in the Table
+-- Editor. Only a verified claim can file replies. Replies start "pending" and are shown on /r56
+-- only once staff set them to "published". A reply never changes a number; a sourced correction
+-- goes through the corrections log. Nothing here takes payment, and no score can be bought.
+
+create table if not exists public.r56_claims (
+  id              bigint generated always as identity primary key,
+  member_id       uuid not null references public.members (id) on delete cascade,
+  vendor_type     text not null check (vendor_type in ('utility', 'hospital', 'broadband', 'developer')),
+  vendor_ref      text not null check (char_length(vendor_ref) between 1 and 120),
+  vendor_name     text not null check (char_length(vendor_name) between 2 and 160),
+  claimant_name   text not null check (char_length(claimant_name) between 2 and 80),
+  claimant_title  text not null check (char_length(claimant_title) between 2 and 80),
+  status          text not null default 'pending' check (status in ('pending', 'verified', 'rejected')),
+  created_at      timestamptz not null default now(),
+  reviewed_at     timestamptz,
+  unique (member_id, vendor_type, vendor_ref)
+);
+alter table public.r56_claims enable row level security;
+drop policy if exists "claims read own" on public.r56_claims;
+create policy "claims read own" on public.r56_claims for select using (member_id = auth.uid());
+drop policy if exists "claims insert own, pending only" on public.r56_claims;
+create policy "claims insert own, pending only" on public.r56_claims for insert
+  with check (member_id = auth.uid() and status = 'pending' and reviewed_at is null);
+revoke insert, update, delete on public.r56_claims from anon, authenticated;
+grant select on public.r56_claims to authenticated;
+grant insert (member_id, vendor_type, vendor_ref, vendor_name, claimant_name, claimant_title) on public.r56_claims to authenticated;
+
+create table if not exists public.r56_replies (
+  id            bigint generated always as identity primary key,
+  claim_id      bigint not null references public.r56_claims (id) on delete cascade,
+  member_id     uuid not null references public.members (id) on delete cascade,
+  county_fips   text check (county_fips ~ '^[0-9]{5}$'),
+  topic         text not null check (char_length(topic) between 3 and 120),
+  body          text not null check (char_length(body) between 20 and 2000),
+  status        text not null default 'pending' check (status in ('pending', 'published', 'rejected')),
+  created_at    timestamptz not null default now(),
+  published_at  timestamptz
+);
+create index if not exists r56_replies_county on public.r56_replies (county_fips) where status = 'published';
+alter table public.r56_replies enable row level security;
+drop policy if exists "replies read own" on public.r56_replies;
+create policy "replies read own" on public.r56_replies for select using (member_id = auth.uid());
+drop policy if exists "replies insert own, verified claims only" on public.r56_replies;
+create policy "replies insert own, verified claims only" on public.r56_replies for insert
+  with check (
+    member_id = auth.uid() and status = 'pending' and published_at is null
+    and exists (select 1 from public.r56_claims c where c.id = claim_id and c.member_id = auth.uid() and c.status = 'verified')
+  );
+revoke insert, update, delete on public.r56_replies from anon, authenticated;
+grant select on public.r56_replies to authenticated;
+grant insert (claim_id, member_id, county_fips, topic, body) on public.r56_replies to authenticated;
+
+-- Published replies, for anyone: vendor, topic, text and date only. No claimant details.
+create or replace function public.r56_published_replies(p_fips text default null, p_vendor_type text default null, p_vendor_ref text default null)
+returns table (vendor_type text, vendor_ref text, vendor_name text, county_fips text, topic text, body text, published_at timestamptz)
+language sql security definer set search_path = public stable as $$
+  select c.vendor_type, c.vendor_ref, c.vendor_name, r.county_fips, r.topic, r.body, r.published_at
+  from public.r56_replies r join public.r56_claims c on c.id = r.claim_id
+  where r.status = 'published' and c.status = 'verified'
+    and (p_fips is null or r.county_fips = p_fips)
+    and (p_vendor_type is null or c.vendor_type = p_vendor_type)
+    and (p_vendor_ref is null or c.vendor_ref = p_vendor_ref)
+  order by r.published_at desc
+  limit 200;
+$$;
+grant execute on function public.r56_published_replies(text, text, text) to anon, authenticated;

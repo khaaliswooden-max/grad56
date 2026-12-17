@@ -5,6 +5,7 @@ GRAD's working denominator since 2026-12-17.
 """
 from __future__ import annotations
 
+import functools
 import json
 import re
 
@@ -43,6 +44,39 @@ def pint(v):
     return "—" if pd.isna(v) else str(int(v))
 
 
+@functools.lru_cache(maxsize=None)
+def _read(name: str, dtype_key: str) -> pd.DataFrame:
+    dtype = str if dtype_key == "str" else {k: str for k in json.loads(dtype_key)} if dtype_key else None
+    return pd.read_csv(DATA / name, dtype=dtype)
+
+
+def read(name: str, dtype=None) -> pd.DataFrame:
+    """Read a data file once per run; every state reuses it."""
+    key = "str" if dtype is str else json.dumps(sorted(dtype)) if dtype else ""
+    return _read(name, key).copy()
+
+
+# FIPS state code -> USPS abbreviation and name, for every state-level area with a nonmetro county
+STATES = {
+    "01": ("AL", "Alabama"), "02": ("AK", "Alaska"), "04": ("AZ", "Arizona"), "05": ("AR", "Arkansas"),
+    "06": ("CA", "California"), "08": ("CO", "Colorado"), "09": ("CT", "Connecticut"), "10": ("DE", "Delaware"),
+    "11": ("DC", "District of Columbia"), "12": ("FL", "Florida"), "13": ("GA", "Georgia"), "15": ("HI", "Hawaii"),
+    "16": ("ID", "Idaho"), "17": ("IL", "Illinois"), "18": ("IN", "Indiana"), "19": ("IA", "Iowa"),
+    "20": ("KS", "Kansas"), "21": ("KY", "Kentucky"), "22": ("LA", "Louisiana"), "23": ("ME", "Maine"),
+    "24": ("MD", "Maryland"), "25": ("MA", "Massachusetts"), "26": ("MI", "Michigan"), "27": ("MN", "Minnesota"),
+    "28": ("MS", "Mississippi"), "29": ("MO", "Missouri"), "30": ("MT", "Montana"), "31": ("NE", "Nebraska"),
+    "32": ("NV", "Nevada"), "33": ("NH", "New Hampshire"), "34": ("NJ", "New Jersey"), "35": ("NM", "New Mexico"),
+    "36": ("NY", "New York"), "37": ("NC", "North Carolina"), "38": ("ND", "North Dakota"), "39": ("OH", "Ohio"),
+    "40": ("OK", "Oklahoma"), "41": ("OR", "Oregon"), "42": ("PA", "Pennsylvania"), "44": ("RI", "Rhode Island"),
+    "45": ("SC", "South Carolina"), "46": ("SD", "South Dakota"), "47": ("TN", "Tennessee"), "48": ("TX", "Texas"),
+    "49": ("UT", "Utah"), "50": ("VT", "Vermont"), "51": ("VA", "Virginia"), "53": ("WA", "Washington"),
+    "54": ("WV", "West Virginia"), "55": ("WI", "Wisconsin"), "56": ("WY", "Wyoming"), "60": ("AS", "American Samoa"),
+    "66": ("GU", "Guam"), "69": ("MP", "Northern Mariana Islands"), "72": ("PR", "Puerto Rico"),
+    "78": ("VI", "U.S. Virgin Islands"),
+}
+ABBR = {k: v[0] for k, v in STATES.items()}
+STATE_NAME = {v[0]: v[1] for v in STATES.values()}
+
 KIND = {"chapter_313": "Chapter 313", "jeti_agreement": "JETI"}
 
 
@@ -56,29 +90,31 @@ def fmt_chg(v, unit):
     return f"{v * 100:+.0f} pts" if unit == "share" else f"{v:+,.1f}"
 
 
-def main() -> None:
-    ctx = pd.read_csv(DATA / "context_county.csv", dtype={"fips": str})
-    sc = pd.read_csv(DATA / "scores_broadband_county_quarter.csv.gz", dtype={"fips": str})
+def main(st: str = "48", write_md: bool = True) -> int:
+    abbr = ABBR[st]
+    ctx = read("context_county.csv", {"fips": str})
+    sc = read("scores_broadband_county_quarter.csv.gz", {"fips": str})
     ctx["rucc_2023"] = ctx.rucc_2023.astype("Int64")
-    tx = ctx[(ctx.state_fips.astype(str).str.zfill(2) == "48") & ctx.rural].sort_values("name")
+    tx = ctx[(ctx.state_fips.astype(str).str.zfill(2) == st) & ctx.rural.fillna(False).astype(bool)].sort_values("name")
     latest = sc.period.max()
-    eu_all = pd.read_csv(DATA / "electric_utility_year.csv", dtype={"utility_id": str})
-    eu_all = eu_all[eu_all.state == "TX"]
-    ey = int(eu_all.year.max())
+    eu_all = read("electric_utility_year.csv", {"utility_id": str})
+    eu_all = eu_all[eu_all.state == abbr]
+    ey = int(eu_all.year.max()) if len(eu_all) else int(read("electric_utility_year.csv").year.max())
     prior = eu_all[eu_all.year == ey - 1].set_index("utility_id").saidi_without_med
     eu = eu_all[eu_all.year == ey].copy()
     eu["saidi_chg_1y"] = eu.utility_id.map(prior).rsub(eu.saidi_without_med)
-    ter = pd.read_csv(DATA / "electric_county_utilities.csv", dtype={"utility_id": str, "fips": str})
+    ter = read("electric_county_utilities.csv", {"utility_id": str, "fips": str})
     ter = ter[ter.year == ey][["utility_id", "fips"]]
     first = sc.period[sc.period.str.endswith(latest[-1])].min()
-    fcc = pd.read_csv(DATA / "broadband_fcc_county.csv.gz", dtype={"fips": str})
+    sc = sc[(sc.period == latest) & sc.fips.isin(tx.fips)]
+    fcc = read("broadband_fcc_county.csv.gz", {"fips": str})
     fcc_asof = fcc.as_of.max()
     fcc_base = fcc.as_of.min()
     fcc = fcc[fcc.as_of == fcc_asof].set_index(["fips", "metric"])
-    prov = pd.read_csv(DATA / "broadband_fcc_county_providers.csv", dtype={"fips": str, "provider_id": str})
-    hosp = pd.read_csv(DATA / "health_hospitals.csv", dtype={"fips": str, "ccn": str})
+    prov = read("broadband_fcc_county_providers.csv", {"fips": str, "provider_id": str})
+    hosp = read("health_hospitals.csv", {"fips": str, "ccn": str})
     hosp["star_rating"] = hosp.star_rating.astype("Int64")
-    hh = pd.read_csv(DATA / "health_hospital_ratings_history.csv", dtype={"ccn": str})
+    hh = read("health_hospital_ratings_history.csv", {"ccn": str})
     hh["star_rating"] = hh.star_rating.astype("Int64")
     hist = {k: g.sort_values("year") for k, g in hh.groupby("ccn")}
 
@@ -89,16 +125,18 @@ def main() -> None:
         return " → ".join(cells) if any(c != "—" for c in cells) else "not rated"
     first_year = int(hh.year.min())
     hrel = hosp.cms_release.iloc[0]
-    led = pd.read_csv(ROOT / "commitments" / "commitments.csv", dtype=str)
+    led = read("../commitments/commitments.csv", str)
     led["due_on"] = led.due_on.fillna("not set yet")  # JETI rows wait for the first biennial report
-    OUTDIR.mkdir(parents=True, exist_ok=True)
+    if write_md:
+        OUTDIR.mkdir(parents=True, exist_ok=True)
     cards, index_rows = [], []
     for _, c in tx.iterrows():
         rows = sc[(sc.fips == c.fips) & (sc.period == latest)].set_index("metric")
         metrics = []
         lines = [f"# {c['name']} County, Texas: R56 scorecard", "",
-                 f"FIPS {c.fips} · RUCC 2023 code {c.rucc_2023} · peer cohort `{c.cohort}` · "
-                 f"population {int(c.population):,} ({c.population_source}; {c.pop_change_since_2020:+.1%} since 2020) · "
+                 f"FIPS {c.fips} · RUCC 2023 code {c.rucc_2023} · peer cohort `{c.cohort}` · " +
+                 (f"population {int(c.population):,} ({c.population_source}; {c.pop_change_since_2020:+.1%} since 2020) · "
+                  if pd.notna(c.population) else "population not published · ") +
                  f"generated {today()}", "",
                  f"## Broadband, measured ({latest})", "",
                  "All providers combined, from Ookla open speed-test data. Percentile is against the county's "
@@ -191,9 +229,10 @@ def main() -> None:
                   "Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: "
                   "[r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.", ""]
         fname = f"{c.fips}-{slug(c['name'])}.md"
-        (OUTDIR / fname).write_text("\n".join(lines))
+        if write_md:
+            (OUTDIR / fname).write_text("\n".join(lines))
         cards.append({"fips": c.fips, "name": c["name"], "rucc_2023": int(c.rucc_2023), "cohort": c.cohort,
-                      "population": int(c.population), "period": latest, "suppressed": supp, "broadband": metrics,
+                      "population": None if pd.isna(c.population) else int(c.population), "period": latest, "suppressed": supp, "broadband": metrics,
                       "utilities": serv.utility_id.tolist(),
                       "fcc": fm,
                       "providers": [{"name": r.provider, "share": round(float(r.share_residential), 4)} for _, r in pv.iterrows()],
@@ -210,9 +249,24 @@ def main() -> None:
                                        "source_url": k.source_url, "source_tier": k.source_tier}
                                       for _, k in cl.iterrows()]})
         dl = rows.loc["mean_down_mbps"] if "mean_down_mbps" in rows.index else None
-        index_rows.append(f"| [{c['name']}]({fname}) | {c.rucc_2023} | {int(c.population):,} | "
+        index_rows.append(f"| [{c['name']}]({fname}) | {c.rucc_2023} | {pint(c.population) if pd.isna(c.population) else f"{int(c.population):,}"} | "
                           f"{fmt(None if dl is None else dl.value, 'Mbps')} | "
                           f"{'—' if dl is None or pd.isna(dl.pctile) else int(dl.pctile)} |")
+    payload = json.dumps(
+        {"generated": today(), "period": latest, "electric_year": ey, "fcc_as_of": fcc_asof, "fcc_base": fcc_base, "stars_from": first_year, "cms_release": hrel,
+         "utilities": [{"id": u.utility_id, "name": u.utility_name, "ownership": u.ownership,
+                        "customers": None if pd.isna(u.customers) else int(u.customers),
+                        "saidi": None if pd.isna(u.saidi_without_med) else round(float(u.saidi_without_med), 1),
+                        "saidi_pctile": None if pd.isna(u.saidi_without_med_pctile) else int(u.saidi_without_med_pctile),
+                        "saifi": None if pd.isna(u.saifi_without_med) else round(float(u.saifi_without_med), 2),
+                        "saifi_pctile": None if pd.isna(u.saifi_without_med_pctile) else int(u.saifi_without_med_pctile),
+                        "peer_group": u.peer_group} for _, u in eu.iterrows()],
+         "state": abbr, "state_name": STATE_NAME[abbr], "counties": cards}, separators=(",", ":"))
+    (DATA / "scorecards").mkdir(exist_ok=True)
+    (DATA / "scorecards" / f"{abbr}.json").write_text(payload)
+    if not write_md:
+        return len(tx)
+    (DATA / "scorecards_texas.json").write_text(payload)  # kept for links made before the national pages
     (OUTDIR / "README.md").write_text("\n".join([
         "# R56 scorecards: rural Texas", "",
         f"{len(tx)} Texas counties are nonmetro under RUCC 2023 (codes 4-9). The GRAD monopoly plan's working "
@@ -268,18 +322,43 @@ def main() -> None:
     for v, r in vs.sort_values(["scored", "share_kept"], ascending=False).iterrows():
         lt.append(f"| {v} | {int(r.scored)} | {int(r.kept)} | {int(r.partial)} | {int(r.missed)} | {r.share_kept:.0%} | {int(r.open)} |")
     (OUTDIR / "commitments.md").write_text("\n".join(lt + [""]))
-    (DATA / "scorecards_texas.json").write_text(json.dumps(
-        {"generated": today(), "period": latest, "electric_year": ey, "fcc_as_of": fcc_asof, "fcc_base": fcc_base, "stars_from": first_year, "cms_release": hrel,
-         "utilities": [{"id": u.utility_id, "name": u.utility_name, "ownership": u.ownership,
-                        "customers": None if pd.isna(u.customers) else int(u.customers),
-                        "saidi": None if pd.isna(u.saidi_without_med) else round(float(u.saidi_without_med), 1),
-                        "saidi_pctile": None if pd.isna(u.saidi_without_med_pctile) else int(u.saidi_without_med_pctile),
-                        "saifi": None if pd.isna(u.saifi_without_med) else round(float(u.saifi_without_med), 2),
-                        "saifi_pctile": None if pd.isna(u.saifi_without_med_pctile) else int(u.saifi_without_med_pctile),
-                        "peer_group": u.peer_group} for _, u in eu.iterrows()],
-         "counties": cards}, indent=1))
     print(len(tx), "Texas rural scorecards written for", latest)
+    return len(tx)
+
+
+def main_all() -> None:
+    """Texas with its Markdown pages and vendor views, then every other state as JSON for /r56."""
+    ctx = read("context_county.csv", {"fips": str})
+    states = sorted(ctx[ctx.rural.fillna(False).astype(bool)].state_fips.astype(str).str.zfill(2).unique())
+    index = []
+    for st in states:
+        n = main(st, write_md=(st == "48"))
+        index.append({"fips": st, "state": ABBR[st], "name": STATES[st][1], "counties": n})
+    (DATA / "scorecards" / "index.json").write_text(json.dumps({"generated": today(), "states": index}, indent=1))
+    print(sum(i["counties"] for i in index), "rural counties in", len(index), "state-level areas")
+    vendors()
+
+
+def vendors() -> None:
+    """Every vendor R56 scores, for the claim-your-profile page: type, public id, name, states."""
+    eu = read("electric_utility_year.csv", {"utility_id": str})
+    eu = eu[eu.year == eu.year.max()]
+    hosp = read("health_hospitals.csv", {"fips": str, "ccn": str})
+    prov = read("broadband_fcc_county_providers.csv", {"fips": str, "provider_id": str})
+    prov["state"] = prov.fips.str[:2].map(ABBR)
+    led = read("../commitments/commitments.csv", str)
+    rows = []
+    for _, g in eu.groupby("utility_id"):
+        rows.append(["utility", g.utility_id.iloc[0], g.utility_name.iloc[0], sorted(g.state.unique())])
+    rows += [["hospital", h.ccn, h["name"] + " (" + str(h.city).title() + ")", [h.state]] for _, h in hosp.iterrows()]
+    for pid, g in prov.groupby("provider_id"):
+        rows.append(["broadband", pid, g.provider.iloc[0], sorted(g.state.dropna().unique())])
+    for name in sorted(led.vendor.dropna().unique()):  # one company can hold many agreements
+        rows.append(["developer", name, name, ["TX"]])
+    (DATA / "scorecards" / "vendors.json").write_text(json.dumps(
+        {"generated": today(), "fields": ["type", "id", "name", "states"], "vendors": rows}, separators=(",", ":")))
+    print(len(rows), "vendors listed for claims")
 
 
 if __name__ == "__main__":
-    main()
+    main_all()

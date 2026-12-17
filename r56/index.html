@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R56 benchmark: rural Texas | Get Rural America Done</title>
-<meta name="description" content="How vendors perform in the 168 rural Texas counties: measured broadband, electric reliability by utility, hospital quality, and the public promises vendors made, county by county. Free to read.">
+<meta name="description" content="How vendors perform in the 1,981 rural U.S. counties: measured broadband, electric reliability by utility, hospital quality, and the public promises vendors made, county by county. Free to read.">
 <meta name="theme-color" content="#0E1A2B">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/brand/avatar-navy.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="R56 benchmark: rural Texas">
-<meta property="og:description" content="Vendor performance in the 168 rural Texas counties, county by county, from public federal and state data.">
+<meta property="og:description" content="Vendor performance in every rural U.S. county, county by county, from public federal and state data.">
 <meta property="og:url" content="https://getruralamericadone.com/r56">
 <meta property="og:image" content="https://getruralamericadone.com/assets/brand/og.png">
 <link rel="canonical" href="https://getruralamericadone.com/r56">
@@ -29,6 +29,9 @@
   .r56-card .dtable td.num, .r56-card .dtable th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .r56-empty { font-size: 15px; color: var(--muted); }
   #r56-utilities td:last-child { color: inherit; }
+  .lookup select { flex: 1; min-width: 0; height: 44px; padding: 0 10px; margin-bottom: 14px; border-radius: var(--pro-r); border: 1px solid var(--rule-dark); background: rgba(246,244,239,.06); color: var(--paper); font: 400 16px/1 var(--sans); }
+  .lookup select option { color: #0E1A2B; }
+  .r56-reply { border-left: 2px solid var(--rule, #d9d5cc); padding: 4px 0 4px 16px; margin: 0 0 16px; max-width: 72ch; }
   @media print { .console { display: none; } }
 </style>
 </head>
@@ -58,18 +61,22 @@
   <section class="console" aria-labelledby="r56-title">
     <div class="wrap console__inner">
       <div>
-        <span class="eyebrow">R56 benchmark &middot; rural Texas</span>
+        <span class="eyebrow">R56 benchmark &middot; rural America</span>
         <h1 class="console__h" id="r56-title">How vendors perform in the counties they serve.</h1>
-        <p class="console__sub">Measured and provider-reported broadband, electric reliability by utility, hospital quality, and the public promises vendors made, for each of the 168 rural Texas counties. Every number comes from a public federal or state file, and every file is logged with its date and checksum.</p>
+        <p class="console__sub">Measured and provider-reported broadband, electric reliability by utility, hospital quality, and the public promises vendors made, for each of the 1,981 rural (nonmetro) counties in the United States, 168 of them in Texas. The Commitment Ledger covers Texas so far. Every number comes from a public federal or state file, and every file is logged with its date and checksum.</p>
       </div>
       <form class="lookup" role="search" id="r56-form">
+        <label for="r56-state">State</label>
+        <div class="lookup__row">
+          <select id="r56-state" name="state" aria-label="State"><option value="TX">Texas</option></select>
+        </div>
         <label for="r56-q">Look up a county</label>
         <div class="lookup__row">
           <input id="r56-q" name="county" type="search" list="r56-counties" placeholder="Anderson" autocomplete="off" maxlength="60">
           <datalist id="r56-counties"></datalist>
           <button class="btn btn--solid" type="submit"><span>Show scorecard</span><span>Show scorecard</span></button>
         </div>
-        <span class="lookup__note" id="r56-status">Loading 168 county scorecards&hellip;</span>
+        <span class="lookup__note" id="r56-status">Loading county scorecards&hellip;</span>
       </form>
     </div>
   </section>
@@ -84,7 +91,7 @@
     <div class="wrap">
       <div class="sec-head">
         <h2 class="sec-h" id="util-title">Texas electric utilities</h2>
-        <p class="sec-sub" id="util-sub">Outage minutes and interruptions per customer, excluding major event days, from EIA Form 861. Percentile is against peer utilities nationwide with the same ownership type and size (100 = most reliable).</p>
+        <p class="sec-sub" id="util-sub">Outage minutes and interruptions per customer, excluding major event days, from EIA Form 861. Percentile is against peer utilities nationwide with the same ownership type and size (100 = most reliable).<span id="util-count"></span></p>
       </div>
       <table class="dtable" id="r56-utilities">
         <thead><tr><th scope="col">Utility</th><th scope="col">Ownership</th><th scope="col" class="num">Customers</th><th scope="col" class="num">Outage minutes</th><th scope="col" class="num">Percentile</th><th scope="col" class="num">Interruptions</th><th scope="col" class="num">Percentile</th></tr></thead>
@@ -98,12 +105,12 @@
       <h2 class="sec-h" id="method-title">How R56 scores</h2>
       <ul>
         <li><b>Peers, not averages.</b> A county is ranked against counties of the same rurality (USDA Rural-Urban Continuum Code 2023) in the same Census region. A utility is ranked against utilities of the same ownership type and size, and a hospital against hospitals of the same type.</li>
-        <li><b>Rural Texas.</b> The 168 Texas counties with RUCC 2023 codes 4 to 9 (nonmetro).</li>
+        <li><b>Rural.</b> Every county with a USDA RUCC 2023 code of 4 to 9 (nonmetro): 1,981 nationwide, 168 in Texas.</li>
         <li><b>No composite score.</b> Each metric stands on its own, with its source and date. Values from fewer than 100 speed tests in a quarter are suppressed.</li>
         <li><b>Promises are scored when due.</b> The Commitment Ledger records what a vendor promised in a public document, when it is due, and what was delivered.</li>
         <li><b>Sources.</b> Broadband measured: Ookla for Good open data (CC BY-NC-SA 4.0, by Ookla). Broadband reported: FCC National Broadband Map. Electric: EIA Form 861. Hospitals: CMS Care Compare. Rurality: USDA ERS. Population: Census PEP. Full method: <a href="/r56/METHOD.md">METHOD.md</a>.</li>
       </ul>
-      <p>See a wrong number? Email <a href="mailto:ruralamerica56@gmail.com?subject=R56%20correction">ruralamerica56@gmail.com</a> with the county and the row. Vendors can ask to have their profile checked the same way.</p>
+      <p>See a wrong number? Email <a href="mailto:ruralamerica56@gmail.com?subject=R56%20correction">ruralamerica56@gmail.com</a> with the county and the row. Vendors can <a href="/r56/claim">claim their profile and reply</a>: replies are published beside the data and never change a number.</p>
     </div>
   </section>
 </main>

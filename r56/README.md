@@ -4,7 +4,7 @@ R56 measures how the vendors that serve rural America perform in the places they
 
 The public layer is computed for every U.S. county. Adoption and sales work is focused on rural Texas.
 
-## Status (phase 3, December 2026)
+## Status (phase 3 plus extras, December 2026)
 
 | Part | State |
 | --- | --- |
@@ -18,6 +18,9 @@ The public layer is computed for every U.S. county. Adoption and sales work is f
 | Hospital star ratings by year, one CMS release per year from 2019 (`data/health_hospital_ratings_history.csv`) | Built (phase 3) |
 | Commitment Ledger: Chapter 313 jobs and investment promises vs reported results, 1,629 rows (`commitments/commitments.csv`) | Built (phase 2) |
 | Commitment Ledger: JETI agreements, 26 agreements, 55 promises, 8 with a 2026 biennial report (`commitments/commitments.csv`) | Built (phase 3) |
+| JETI due dates read from the scanned agreements by OCR, every agreement dated (`data/jeti_agreement_terms.csv`) | Built (extras) |
+| Scorecards for all 1,981 rural U.S. counties, one JSON file per state, state picker on /r56 (`data/scorecards/`) | Built (extras) |
+| Vendor claim-your-profile and reply flow: /r56/claim, published replies on county cards (`claim.html`, `claim.js`, `supabase/schema.sql`) | Built (extras); needs the schema run once in Supabase |
 | Vendor views: Texas utilities, rural Texas hospitals, promises made in rural Texas (`scorecards/texas/`) | Built |
 | Public page with county lookup: getruralamericadone.com/r56 (`index.html`, `r56.js`) | Built (phase 2) |
 | Broadband coverage reported by providers, every county, 8 FCC releases from Dec 2022, plus fixed providers per rural county (`data/broadband_fcc_county.csv.gz`, `data/broadband_fcc_county_providers.csv`) | Built (phase 2) |
@@ -35,9 +38,10 @@ FCC_BDC_USERNAME=... FCC_BDC_TOKEN=... python broadband_fcc.py   # FCC National 
 python health_cms.py                 # CMS hospital general information, current release
 python health_cms_history.py         # one CMS archive release per year since 2019 -> star history
 python commitments_tx313.py          # Comptroller Chapter 313 reports -> Commitment Ledger
+python jeti_ocr.py                   # OCR Exhibit A of each scanned JETI agreement (needs pdftoppm + tesseract)
 python commitments_tx_jeti.py        # Comptroller JETI agreements + biennial reports -> Commitment Ledger (needs pdftotext)
 python score.py
-python scorecards.py
+python scorecards.py                 # Texas Markdown + vendor views; JSON for every state; vendors.json for claims
 ```
 
 Every downloaded file is logged in `data/source-archive.jsonl` with its URL, retrieval date, size and SHA-256, so each score can be traced to the exact file it came from.

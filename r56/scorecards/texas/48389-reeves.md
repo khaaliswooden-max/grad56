@@ -90,6 +90,6 @@ Dated, sourced promises from public documents, scored when due. Status is comput
 | VPN 4420 LLC | Chapter 313 | $1,000,000,000 qualified investment proposed in the application | 2028-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1993) |
 | VPN 4420 LLC | Chapter 313 | 10 qualified jobs committed in the application | 2030-01-01 | 0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1994) |
 | VPN 4420 LLC | Chapter 313 | $1,000,000,000 qualified investment proposed in the application | 2030-01-01 | $0 | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/ch313/ch313-biennial-details.php?id=1994) |
-| Energy Forge One LLC | JETI | $6,500,000,000 investment proposed in the application | not set yet | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
+| Energy Forge One LLC | JETI | $6,500,000,000 investment proposed in the application | 2030-12-31 | — | open | [reported](https://comptroller.texas.gov/economy/development/prop-tax/jeti/current-agreements.php) |
 
 Method: [r56/METHOD.md](../../METHOD.md). Sources and archive: [r56/sources.yaml](../../sources.yaml), `r56/data/source-archive.jsonl`.
