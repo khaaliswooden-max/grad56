@@ -12,7 +12,7 @@ create table if not exists public.modules (
   opens_on date not null
 );
 insert into public.modules (n, title, opens_on) values
-  (1,  'The Wire to Your Porch',                '2027-01-05'),
+  (1,  'The Wire to Your Porch',                '2027-01-19'),
   (2,  'Who Pays for the Substation?',          '2027-02-02'),
   (3,  'Why AI Eats Power',                     '2027-03-02'),
   (4,  'The Water Question',                    '2027-04-06'),

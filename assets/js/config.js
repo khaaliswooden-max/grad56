@@ -9,9 +9,11 @@ export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiO
 /* Fallback newsletter while accounts are off. */
 export const SUBSTACK_URL = "https://getrural56done.substack.com";
 
-/* The Field Guide calendar: modules open on the first Tuesday of their month (Central time). */
+/* The Field Guide calendar: modules open on the first Tuesday of their month (Central time).
+   Module 1 is the exception: it opens on launch day, Tuesday, Jan 19, 2027 (moved from Jan 5).
+   supabase/schema.sql and OPENS_AT in api/earl.js carry the same launch date. */
 export const MODULES = [
-  { n: 1,  slug: "01-wire-to-your-porch",      title: "The Wire to Your Porch",                opens: "2027-01-05", decision: "Understanding your co-op or utility before anyone asks you to vote" },
+  { n: 1,  slug: "01-wire-to-your-porch",      title: "The Wire to Your Porch",                opens: "2027-01-19", decision: "Understanding your co-op or utility before anyone asks you to vote" },
   { n: 2,  slug: "02-who-pays-for-the-substation", title: "Who Pays for the Substation?",     opens: "2027-02-02", decision: "Commenting on a large-load tariff; co-op annual meetings" },
   { n: 3,  slug: "03-why-ai-eats-power",       title: "Why AI Eats Power",                     opens: "2027-03-02", decision: "Reading an energy claim critically" },
   { n: 4,  slug: "04-the-water-question",      title: "The Water Question",                    opens: "2027-04-06", decision: "Evaluating a water-use permit or claim" },

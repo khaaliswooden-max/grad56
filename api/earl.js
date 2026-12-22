@@ -105,9 +105,9 @@ function cleanMessages(input) {
   return merged;
 }
 
-/* Earl opens to the public at midnight Central, Jan 5, 2027 (06:00 UTC), even if the key is set earlier.
+/* Earl opens to the public at midnight Central, Jan 19, 2027 (06:00 UTC), even if the key is set earlier.
    Before then the page shows the offline notice. Test requests on a preview skip this. */
-const OPENS_AT = Date.parse("2027-01-05T06:00:00Z");
+const OPENS_AT = Date.parse("2027-01-19T06:00:00Z");
 const opened = () => Date.now() >= OPENS_AT;
 
 function nowFor(req) {
@@ -149,7 +149,7 @@ async function handler(req, res) {
     if (!String(req.headers["content-type"] || "").includes("application/json")) return send(res, 415, "type", "Send JSON.");
   }
   if (!process.env.ANTHROPIC_API_KEY) return send(res, 503, "offline", "Earl's chat isn't switched on yet.");
-  if (!test && !opened()) return send(res, 503, "offline", "Earl opens January 5, 2027.");
+  if (!test && !opened()) return send(res, 503, "offline", "Earl opens January 19, 2027.");
 
   const wait = test ? 0 : rateLimit(clientKey(req), Date.now());
   if (wait) {
