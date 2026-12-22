@@ -17,7 +17,8 @@ The sign-in email is not here: it lives in `supabase/templates/sign-in-link.html
 - Sender: `Grid & Grain <fieldguide@getruralamericadone.com>`. Replies forward to the Gmail inbox.
 - `{{{RESEND_UNSUBSCRIBE_URL}}}` stays exactly as written, in both files. Resend swaps in each
   reader's own link. A note with no unsubscribe link must not be sent.
-- Replace `POSTAL ADDRESS GOES HERE` with the mailing address before the first send, in both files.
+- The footer carries GRAD's mailing address in both files: Get Rural America Done (GRAD),
+  5900 Balcones Drive #35911, Austin, TX 78731. If the address changes, change it here and in the next note.
 - No images, web fonts, or tracking pixels. Tables and inline styles only, 600px wide, so it holds
   up in Gmail, Outlook, and Apple Mail and reads the same with images blocked.
 - Colors: ink `#0E1A2B`, paper `#F6F4EF`, paper-2 `#EDEAE2`, field blue `#2B4C7E` (links and labels),
