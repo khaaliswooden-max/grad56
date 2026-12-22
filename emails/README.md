@@ -1,7 +1,7 @@
 # Member email
 
 Sources for the Grid & Grain monthly member note. One note a month, sent as a Resend Broadcast on
-the day a module opens (first Tuesday), then mirrored to Substack.
+the day a module opens (first Tuesday; January 2027 goes out on launch day, Tuesday, Jan 19), then mirrored to Substack.
 
 | File | What it is |
 | --- | --- |

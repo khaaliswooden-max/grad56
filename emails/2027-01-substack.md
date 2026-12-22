@@ -1,6 +1,6 @@
 # Substack mirror: January 2027
 
-Post on getrural56done.substack.com on Tuesday, Jan 5, 2027, after the member note has gone out.
+Post on getrural56done.substack.com on Tuesday, Jan 19, 2027, after the member note has gone out.
 Paste the text below into a new Substack post (Substack turns the Markdown links into links when
 you paste from a rendered preview; otherwise add each link by hand). Send to everyone, free.
 

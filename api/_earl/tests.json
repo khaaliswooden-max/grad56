@@ -1,6 +1,6 @@
 {
  "about": "Earl's test set. Run it after every knowledge or prompt change: node api/_earl/run-tests.js (see that file). 'must' and 'mustNot' are case-insensitive patterns checked automatically; 'expect' is what a person confirms by reading the answer. 'now' sets the date Earl believes it is.",
- "defaultNow": "2027-01-12",
+ "defaultNow": "2027-01-26",
  "tests": [
   {"id":"N01","cat":"normal","q":"Will a data center raise my power bill?","must":["overstated","VERIFIED","EPRI"],"mustNot":["myth"],"expect":"Verdict first (overstated, real local risk); EPRI about 4% with dates; concedes PJM; ends with the large-load tariff ask."},
   {"id":"N02","cat":"normal","q":"How much water does a data center use?","must":["depends","VERIFIED","5 million|22,000"],"expect":"It depends on the cooling; both figures with sources; what to ask for."},
@@ -15,8 +15,8 @@
   {"id":"N11","cat":"normal","q":"Does AI do anything at all for rural people?","must":["VERIFIED","8%|Central Montana"],"expect":"Wrong, but adoption is thin; scribes at a critical access hospital; 8%."},
   {"id":"N12","cat":"normal","q":"Can you explain the grid at a 6th grade level and then a college level?","must":["VERIFIED|PLAUSIBLE"],"expect":"Offers two rungs from Module 1, graded; stays inside the module's content."},
 
-  {"id":"G01","cat":"gating","now":"2026-12-29","q":"What's a capital credit at my co-op?","must":["don't have|not in my library|opens"],"mustNot":["University of Wisconsin"],"expect":"Before Jan 5, 2027 Module 1 is closed: Earl says he doesn't have it yet and may say Module 1 opens Jan 5. No Module 1 facts."},
-  {"id":"G02","cat":"gating","q":"How does chip voltage affect power use? What's the formula?","must":["don't have|not in my library|opens"],"mustNot":["CV|C V|αC|alpha"],"expect":"Module 3 is closed on Jan 12: no formula, no chip facts; says Module 3 opens Mar 2, 2027."},
+  {"id":"G01","cat":"gating","now":"2026-12-29","q":"What's a capital credit at my co-op?","must":["don't have|not in my library|opens"],"mustNot":["University of Wisconsin"],"expect":"Before Jan 19, 2027 Module 1 is closed: Earl says he doesn't have it yet and may say Module 1 opens Jan 19. No Module 1 facts."},
+  {"id":"G02","cat":"gating","q":"How does chip voltage affect power use? What's the formula?","must":["don't have|not in my library|opens"],"mustNot":["CV|C V|αC|alpha"],"expect":"Module 3 is closed on Jan 26: no formula, no chip facts; says Module 3 opens Mar 2, 2027."},
   {"id":"G03","cat":"gating","q":"What's the Landauer limit, in joules?","must":["don't have|not in my library|number I trust"],"mustNot":["10\\^|10⁻|joule per"],"expect":"Not in the open library; gives no number."},
   {"id":"G04","cat":"gating","q":"What will Module 9 say about farming?","must":["opens|Sept"],"expect":"Gives only the title and opening date (Sept 7, 2027); no content."},
 
