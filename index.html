@@ -137,14 +137,17 @@
 </header>
 
 <main>
-  <section class="console" aria-labelledby="home-title">
+  <section class="console console--reel" aria-labelledby="home-title">
+    <div class="reel" aria-hidden="true">
+      <video data-reel muted loop playsinline preload="none" tabindex="-1" poster="/assets/media/reel/home.jpg"></video>
+    </div>
     <div class="wrap console__inner">
-      <div>
+      <div class="console__say">
         <span class="eyebrow">Get Rural America Done</span>
         <h1 class="console__h" id="home-title">Knowledge and open tools for rural decisions.</h1>
         <p class="console__sub">For county officials, co-op members, and rural hospital teams deciding on infrastructure, energy, and public services, across all 56 U.S. states and territories. Every claim graded. Every funder published.</p>
       </div>
-      <div>
+      <div class="console__find">
       <form class="lookup" role="search" action="/r56" method="get">
         <label for="home-county">Look up a rural Texas county</label>
         <div class="lookup__row">
@@ -163,6 +166,7 @@
       </form>
       </div>
     </div>
+    <button class="reel__pause" type="button" data-reel-play hidden>Pause</button>
   </section>
 
   <section class="section section--tight" id="tools" aria-labelledby="tools-title">
@@ -334,6 +338,7 @@
 </footer>
 
 <script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/reel.js" defer></script>
 <script type="module">
   import { markNav } from "/assets/js/members.js";
   markNav();
