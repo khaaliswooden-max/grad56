@@ -1,5 +1,6 @@
 /* Home reel: a silent loop behind the headline and lookups. The poster is in the HTML; the video is fetched only after
-   the page loads, and never on its own for reduced motion, Save-Data, or 2G/3G (there the button reads Play). */
+   the page loads, and never on its own for reduced motion, Save-Data, or 2G/3G (they keep the still).
+   Nothing on screen controls it: a click or tap on the footage pauses or resumes, and a button appears on keyboard focus. */
 (() => {
   const v = document.querySelector("[data-reel]");
   const btn = document.querySelector("[data-reel-play]");
@@ -23,6 +24,10 @@
   v.addEventListener("play", label);
   v.addEventListener("pause", label);
   btn.addEventListener("click", () => { if (v.paused) start(); else v.pause(); });
+  v.closest(".console").addEventListener("click", e => {
+    if (!v.childElementCount || e.target.closest("a, button, form") || String(getSelection())) return;
+    if (v.paused) start(); else v.pause();
+  });
   btn.hidden = false;
   label();
   const net = navigator.connection;

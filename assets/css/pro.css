@@ -9,7 +9,7 @@
   --row: 14px;
 }
 
-/* ---------- Motion: nothing moves unless the person moves it (one exception: the home reel, which has a pause button) ---------- */
+/* ---------- Motion: nothing moves unless the person moves it (one exception: the home reel, which a click on the footage pauses) ---------- */
 html { scroll-behavior: auto; }
 /* .reveal is now a no-op: the scroll-in animation was removed. */
 .btn span { transition: none; }
@@ -72,6 +72,8 @@ kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px s
 .console--reel .lookup input { background: rgba(7,13,23,.62); border-color: rgba(246,244,239,.42); }
 .reel__pause { position: absolute; top: 14px; right: var(--gutter); height: 44px; min-width: 68px; padding: 0 12px; border: 1px solid rgba(246,244,239,.42); border-radius: var(--pro-r); background: rgba(7,13,23,.62); color: var(--paper); font: 500 14px/1 var(--sans); cursor: pointer; }
 .reel__pause[hidden] { display: none; }
+/* No visible control: it appears only when reached by keyboard. Clicking the footage also pauses it (reel.js). */
+.reel__pause:not(:focus-visible) { opacity: 0; pointer-events: none; }
 .reel__pause:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
 @media (min-width: 981px) {
   /* Wide screens: headline and lookups down the left; the video runs off the right edge so each shot's subject clears the text. */
