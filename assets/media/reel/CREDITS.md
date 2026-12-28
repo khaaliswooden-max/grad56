@@ -2,7 +2,7 @@
 
 `home.webm`, `home.mp4` and `home.jpg` are recut from TrueCounty's opening reel (truecounty repo, ADR-016;
 the served file was removed in its PR 21). TrueCounty's interface shots, county figures and frame marks were left out,
-and each remaining shot was slowed to 4 seconds. The footage is illustrative: no shot is presented as a particular
+and each remaining shot was slowed to 4 seconds and brightened. The footage is illustrative: no shot is presented as a particular
 place, person or project, and no agency or person shown endorses this site.
 Licenses below are as recorded in the truecounty repo's `apps/web/reel/CREDITS.md`.
 

@@ -65,10 +65,11 @@ kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px s
 .console--reel { position: relative; isolation: isolate; display: grid; min-height: calc(100svh - 56px); }
 .reel { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: var(--night); }
 .reel video { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 42% 50%; }
-.reel::after { content: ""; position: absolute; inset: 0; background: rgba(7,13,23,.70); }
+.reel::after { content: ""; position: absolute; inset: 0; background: rgba(7,13,23,.58); }
 .console--reel .console__inner { width: 100%; align-content: space-between; gap: 28px; padding-top: 32px; padding-bottom: 28px; }
-.console--reel .console__sub { color: #E1E5EB; }
-.console--reel .eyebrow, .console--reel .lookup label, .console--reel .lookup__note, .console--reel .lookup input::placeholder { color: #C3CAD6; }
+/* White type, so the shade behind it can stay light and the footage bright. */
+.console--reel :is(.console__h, .console__sub, .eyebrow, label, .lookup__note) { color: #fff; text-shadow: 0 1px 2px rgba(7,13,23,.55), 0 0 14px rgba(7,13,23,.45); }
+.console--reel .lookup input::placeholder { color: #D5DAE3; }
 .console--reel .lookup input { background: rgba(7,13,23,.62); border-color: rgba(246,244,239,.42); }
 .reel__pause { position: absolute; top: 14px; right: var(--gutter); height: 44px; min-width: 68px; padding: 0 12px; border: 1px solid rgba(246,244,239,.42); border-radius: var(--pro-r); background: rgba(7,13,23,.62); color: var(--paper); font: 500 14px/1 var(--sans); cursor: pointer; }
 .reel__pause[hidden] { display: none; }
@@ -79,7 +80,7 @@ kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px s
   /* Wide screens: headline and lookups down the left; the video runs off the right edge so each shot's subject clears the text. */
   .console--reel .console__inner { grid-template-columns: minmax(0, 500px); align-content: center; gap: 36px; padding-top: 40px; padding-bottom: 40px; }
   .reel video { width: 118%; max-width: none; object-position: 50% 50%; }
-  .reel::after { --text: calc(max(var(--gutter), (100vw - var(--wrap)) / 2 + var(--gutter)) + 500px); background: linear-gradient(90deg, rgba(7,13,23,.80) 0%, rgba(7,13,23,.72) var(--text), rgba(7,13,23,0) calc(var(--text) + 22vw)); }
+  .reel::after { --text: calc(max(var(--gutter), (100vw - var(--wrap)) / 2 + var(--gutter)) + 500px); background: linear-gradient(90deg, rgba(7,13,23,.62) 0%, rgba(7,13,23,.58) var(--text), rgba(7,13,23,.24) calc(var(--text) + 9vw), rgba(7,13,23,0) calc(var(--text) + 22vw)); }
   .reel__pause { top: auto; bottom: 24px; }
 }
 
