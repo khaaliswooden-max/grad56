@@ -137,7 +137,10 @@
 </header>
 
 <main>
-  <section class="console" aria-labelledby="home-title">
+  <section class="console console--reel" aria-labelledby="home-title">
+    <div class="reel" aria-hidden="true">
+      <video data-reel muted loop playsinline preload="none" tabindex="-1" poster="/assets/media/reel/lessons.jpg"></video>
+    </div>
     <div class="wrap console__inner">
       <div>
         <span class="eyebrow">Get Rural America Done</span>
@@ -162,6 +165,46 @@
         <span class="lookup__note">Searches the graded Straight Talk library. Press <kbd>/</kbd> on any page with a search box to jump to it.</span>
       </form>
       </div>
+    </div>
+    <div class="wrap lesson" role="group" aria-label="Seven claims you may hear, checked">
+      <span class="lesson__k">A claim you may hear</span>
+        <ol class="lesson__list">
+          <li class="is-on" data-lesson>
+            <p class="lesson__q">&ldquo;Data centers are why my power bill went up.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Overstated, with a real local risk. <a href="/straight-talk/power-bills">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;My farm data is mine automatically.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> It depends on what you signed. <a href="/straight-talk/farm-data">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;AI does nothing for rural people.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Wrong, but adoption is thin. <a href="/straight-talk/rural-benefits">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;These deals are done in secret.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Often right. <a href="/straight-talk/secret-deals">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;It&rsquo;ll bring hundreds of jobs.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Wrong for permanent jobs. <a href="/straight-talk/jobs">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;There&rsquo;s nothing we can do; they&rsquo;ll build anyway.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Wrong. <a href="/straight-talk/nothing-we-can-do">See the evidence</a></p>
+          </li>
+          <li data-lesson>
+            <p class="lesson__q">&ldquo;AI already uses most of America&rsquo;s electricity.&rdquo;</p>
+            <p class="lesson__v"><b>Verdict</b> Wrong nationally; the local share is what matters. <a href="/straight-talk/share-of-electricity">See the evidence</a></p>
+          </li>
+        </ol>
+      <div class="lesson__ctl" data-reel-ctl hidden>
+        <button type="button" data-reel-step="-1" aria-label="Previous claim">&larr;</button>
+        <span class="lesson__n" data-reel-n>1 / 7</span>
+        <button type="button" data-reel-step="1" aria-label="Next claim">&rarr;</button>
+        <button type="button" data-reel-play>Pause</button>
+      </div>
+      <span class="lesson__note">Footage is illustrative.</span>
     </div>
   </section>
 
@@ -334,6 +377,7 @@
 </footer>
 
 <script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/reel.js" defer></script>
 <script type="module">
   import { markNav } from "/assets/js/members.js";
   markNav();

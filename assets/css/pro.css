@@ -9,7 +9,7 @@
   --row: 14px;
 }
 
-/* ---------- Motion: nothing moves unless the person moves it ---------- */
+/* ---------- Motion: nothing moves unless the person moves it (one exception: the home reel, which has a pause button) ---------- */
 html { scroll-behavior: auto; }
 /* .reveal is now a no-op: the scroll-in animation was removed. */
 .btn span { transition: none; }
@@ -59,6 +59,42 @@ html { scroll-behavior: auto; }
 .lookup .btn { height: 44px; cursor: pointer; background: var(--paper); color: var(--ink); }
 .lookup__note { display: block; margin-top: 10px; font-size: 13px; color: var(--muted-dark); }
 kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px solid currentColor; border-radius: 2px; opacity: .85; }
+
+/* ---------- Home reel: each shot carries one graded claim. Remove this block, the markup in index.html and reel.js to roll back ---------- */
+.console--reel { display: grid; grid-template-columns: minmax(0, 1fr); }
+.reel { position: relative; order: 1; aspect-ratio: 2 / 1; max-height: 46svh; width: 100%; overflow: hidden; background: var(--night); }
+.reel video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.reel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, var(--ink) 0%, rgba(14,26,43,0) 35%); }
+.lesson { order: 2; width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 32px; align-items: end; padding-bottom: 20px; }
+.console--reel .console__inner { order: 3; width: 100%; padding-top: 28px; border-top: 1px solid var(--rule-dark); }
+.lesson__k, .lesson__n, .lesson__note { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; color: #C3CAD6; }
+.lesson__k { grid-column: 1 / -1; text-transform: uppercase; }
+.lesson__list { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; }
+.lesson__list li { grid-area: 1 / 1; visibility: hidden; }
+.lesson__list li.is-on { visibility: visible; }
+.lesson__q { font-family: var(--serif); font-size: clamp(22px, 2.2vw, 28px); line-height: 1.2; }
+.lesson__v { margin-top: 6px; font-size: 16px; color: #E1E5EB; }
+.lesson__v b { font-weight: 500; color: var(--paper); }
+.lesson__v b::after { content: ":"; }
+.lesson__v a { margin-left: 8px; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.lesson__ctl { grid-column: 1; margin-top: 10px; display: flex; align-items: center; gap: 8px; }
+.lesson__ctl[hidden] { display: none; }
+.lesson__n { min-width: 5ch; text-align: center; }
+.lesson__ctl button { min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid rgba(246,244,239,.42); border-radius: var(--pro-r); background: rgba(7,13,23,.62); color: var(--paper); font: 500 14px/1 var(--sans); cursor: pointer; }
+.lesson__ctl [data-reel-play] { min-width: 68px; }
+.lesson__ctl button:focus-visible, .lesson a:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
+.lesson__note { grid-column: 2; align-self: center; justify-self: end; text-align: right; margin-top: 10px; }
+@media (max-width: 400px) { .lesson__note { grid-column: 1 / -1; justify-self: start; margin-top: 0; } }
+@media (min-width: 981px) {
+  /* Wide screens: tools on the left on solid ink, the reel clear on the right with its claim across the bottom. */
+  .console--reel { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); min-height: min(780px, calc(100svh - 56px)); }
+  .reel, .lesson { grid-column: 2; grid-row: 1; order: 0; }
+  .reel { aspect-ratio: auto; max-height: none; min-height: 100%; height: 0; }
+  .reel::after { background: linear-gradient(0deg, rgba(7,13,23,.94) 0%, rgba(7,13,23,.80) 28%, rgba(7,13,23,0) 58%); }
+  .lesson { align-self: end; position: relative; max-width: none; margin: 0; padding: 0 var(--gutter) 28px 32px; }
+  .console--reel .console__inner { grid-column: 1; grid-row: 1; order: 0; grid-template-columns: minmax(0, 1fr); align-content: center; gap: 36px; margin: 0; max-width: none; border-top: 0;
+    padding: 40px 40px 40px max(var(--gutter), calc((100vw - var(--wrap)) / 2 + var(--gutter))); }
+}
 
 /* ---------- Section heads ---------- */
 .sec-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 8px clamp(28px, 5vw, 72px); align-items: baseline; margin-bottom: 20px; }
