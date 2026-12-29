@@ -88,7 +88,7 @@ def owner(rel: str) -> str:
         return "straight-talk"
     if p.startswith("/grid-and-grain"):
         return "family"
-    if p.startswith(("/about", "/conflicts", "/corrections", "/privacy", "/brand")):
+    if p.startswith(("/about", "/aldrich-khaalis-wooden", "/conflicts", "/corrections", "/privacy", "/brand")):
         return "about"
     return ""  # home
 
