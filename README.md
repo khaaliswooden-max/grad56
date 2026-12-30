@@ -1,16 +1,10 @@
 # Get Rural America Done (closed)
 
-This site is retired. `vercel.json` sends every address to RuralSim except four pages that still have a job:
+This site is retired. `vercel.json` sends every address to the closing notice at `/closed`, except `/account`, `/sign-in` and `/privacy`: members can still see and delete what we hold. No new accounts are made.
 
-| Page | Why it stays |
-|---|---|
-| `/account`, `/sign-in` | Members can still see and delete what we hold. No new accounts. |
-| `/privacy` | We still hold that data. |
-| `/aldrich-khaalis-wooden` | The founder's identity page. Search engines and RuralSim's markup point to it. |
-
-- **Nothing was deleted.** Every page, the Field Guide, the kits and the R56 code, data and scorecards (`r56/`) are in this repository as they were. R56 has ended: no new scores.
-- **To bring the site back:** revert the pull request that added this notice. The redirect is temporary (307), so browsers do not remember it. The next deploy restores every page and reopens Ask Earl, whose modules open by date.
-- **Do not let the domain lapse.** Sign-in emails are sent from it, and its DNS holds the mail and search-verification records.
+- **No content was deleted.** Every page, the Field Guide, the kits and the R56 code, data and scorecards (`r56/`) are in this repository as they were. R56 has ended: no new scores.
+- **To bring the site back:** revert the pull request that added this notice. The redirect is temporary (307), so browsers do not remember it. Restoring it also restores Ask Earl and the modules, which open by date.
+- **Keep the domain registered while accounts exist.** Sign-in emails are sent from it, and its DNS holds the mail records.
 
 Everything below describes the site as it was.
 

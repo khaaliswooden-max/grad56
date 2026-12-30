@@ -34,8 +34,8 @@
       "permanent": true
     },
     {
-      "source": "/((?!(?:account|sign-in|privacy|aldrich-khaalis-wooden)(?:\\.html)?$|assets/(?!media/)|favicon\\.svg$|robots\\.txt$|sitemap\\.xml$).*)",
-      "destination": "https://www.ruralsim.io/company#closed",
+      "source": "/((?!(?:closed|account|sign-in|privacy)(?:\\.html)?$|assets/(?!media/)|favicon\\.svg$|robots\\.txt$|sitemap\\.xml$).*)",
+      "destination": "/closed",
       "permanent": false
     }
   ],
