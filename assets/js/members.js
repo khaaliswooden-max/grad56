@@ -38,7 +38,7 @@ function signupSource() {
   return "direct";
 }
 
-export async function sendLink(email, { ageConfirmed, wantsNote, next }) {
+export async function sendLink(email, { ageConfirmed, wantsNote, next, existingOnly = false }) {
   const sb = await client();
   if (!sb) return { off: true };
   const redirect = new URL("/account", location.origin);
@@ -47,8 +47,8 @@ export async function sendLink(email, { ageConfirmed, wantsNote, next }) {
     email,
     options: {
       emailRedirectTo: redirect.toString(),
-      shouldCreateUser: true,
-      data: { age_13_confirmed: Boolean(ageConfirmed), wants_monthly_note: Boolean(wantsNote), signup_source: signupSource() }
+      shouldCreateUser: !existingOnly,
+      data: existingOnly ? undefined : { age_13_confirmed: Boolean(ageConfirmed), wants_monthly_note: Boolean(wantsNote), signup_source: signupSource() }
     }
   });
   return { error };

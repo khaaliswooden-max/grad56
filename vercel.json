@@ -32,6 +32,11 @@
       "source": "/straight-talk/schools",
       "destination": "/straight-talk/schools-and-taxes",
       "permanent": true
+    },
+    {
+      "source": "/((?!(?:account|sign-in|privacy|aldrich-khaalis-wooden)(?:\\.html)?$|assets/(?!media/)|favicon\\.svg$|robots\\.txt$|sitemap\\.xml$).*)",
+      "destination": "https://www.ruralsim.io/company#closed",
+      "permanent": false
     }
   ],
   "rewrites": [

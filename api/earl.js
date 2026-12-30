@@ -132,6 +132,9 @@ function testAccess(req) {
 }
 
 async function handler(req, res) {
+  /* Closed with Grid & Grain. Answers before any model call, so it can never spend. */
+  return send(res, 410, "closed", "Ask Earl is closed.");
+
   res.setHeader("X-Robots-Tag", "noindex");
   const test = testAccess(req);
   if (req.method === "GET" && !(test && test.get("q"))) {
