@@ -1,6 +1,6 @@
 # Get Rural America Done — website
 
-Static site for **Get Rural America Done** (@GetRural56Done), the parent company of RuralSim and TrueCounty and home of the Grid & Grain education program. GRAD builds the knowledge and open tools rural communities need to make their own decisions about infrastructure, energy, and public services, across all 56 U.S. states and territories.
+Static site for **Get Rural America Done** (@GetRural56Done), the home of the Grid & Grain education series. RuralSim and its product TrueCounty have the same owner but are run separately from this site. GRAD builds the knowledge and open tools rural communities need to make their own decisions about infrastructure, energy, and public services, across all 56 U.S. states and territories.
 
 - No build step. Plain HTML, CSS, and JS; deploys on Vercel as a static site.
 - `assets/css/pro.css` — loads last on every page: square corners, no decorative motion, denser lists and tables. Delete its `<link>` lines to roll the professional pass back.

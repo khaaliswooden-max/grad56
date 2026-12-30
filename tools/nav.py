@@ -51,7 +51,7 @@ ST = [  # Straight Talk entries, by number
 GROUPS = [
     ("tools", "Tools", [
         (None, [
-            ("/r56", "R56 Benchmark", "County scorecards: broadband, electric, hospitals, promises. 168 rural Texas counties.", False),
+            ("/r56", "R56 Benchmark", "County scorecards for every rural U.S. county: broadband, electric, hospitals, promises.", False),
             ("/kits", "County Kits", "One-page checklists to hold a draft ordinance, tariff, or agreement against.", False),
             ("/earl", "Ask Earl", "Plain questions on power, chips, and data centers, answered from the graded library.", False),
         ]),
@@ -70,7 +70,7 @@ GROUPS = [
             ("/grid-and-grain", "Grid & Grain", "Our education program: start where you sit, official, co-op, or resident.", False),
             ("/grid-and-grain#subscribe", "The monthly note", "One note a month. No spin.", False),
             ("https://ruralsim.io", "RuralSim", "Simulate a county choice before living with it.", True),
-            ("https://truecounty.org", "TrueCounty", "Record what was decided and check whether it held.", True),
+            ("https://truecounty.org", "TrueCounty", "A RuralSim product. Record what was decided and check whether it held.", True),
         ]),
     ]),
 ]
