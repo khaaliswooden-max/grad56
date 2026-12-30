@@ -1,3 +1,15 @@
+# Get Rural America Done (closed)
+
+This site is retired. `vercel.json` sends every address to the closing notice at `/closed`, except `/account`, `/sign-in` and `/privacy`: members can still see and delete what we hold. No new accounts are made.
+
+- **No content was deleted.** Every page, the Field Guide, the kits and the R56 code, data and scorecards (`r56/`) are in this repository as they were. R56 has ended: no new scores.
+- **To bring the site back:** revert the pull request that added this notice. The redirect is temporary (307), so browsers do not remember it. Restoring it also restores Ask Earl and the modules, which open by date.
+- **Keep the domain registered while accounts exist.** Sign-in emails are sent from it, and its DNS holds the mail records.
+
+Everything below describes the site as it was.
+
+---
+
 # Get Rural America Done — website
 
 Static site for **Get Rural America Done** (@GetRural56Done), the parent company of RuralSim and TrueCounty and home of the Grid & Grain education program. GRAD builds the knowledge and open tools rural communities need to make their own decisions about infrastructure, energy, and public services, across all 56 U.S. states and territories.

@@ -32,6 +32,11 @@
       "source": "/straight-talk/schools",
       "destination": "/straight-talk/schools-and-taxes",
       "permanent": true
+    },
+    {
+      "source": "/((?!(?:closed|account|sign-in|privacy)(?:\\.html)?$|assets/(?!media/)|favicon\\.svg$|robots\\.txt$|sitemap\\.xml$).*)",
+      "destination": "/closed",
+      "permanent": false
     }
   ],
   "rewrites": [
