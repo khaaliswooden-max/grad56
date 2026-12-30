@@ -51,7 +51,7 @@ ST = [  # Straight Talk entries, by number
 GROUPS = [
     ("tools", "Tools", [
         (None, [
-            ("/r56", "R56 Benchmark", "County scorecards for every rural U.S. county: broadband, electric, hospitals, promises.", False),
+            ("/r56", "R56 Benchmark", "Paused: no new scores. County scorecards for every rural U.S. county: broadband, electric, hospitals, promises.", False),
             ("/kits", "County Kits", "One-page checklists to hold a draft ordinance, tariff, or agreement against.", False),
             ("/earl", "Ask Earl", "Plain questions on power, chips, and data centers, answered from the graded library.", False),
         ]),

@@ -166,3 +166,8 @@ kbd { font-family: var(--mono); font-size: 12px; padding: 1px 5px; border: 1px s
 @media print {
   .console, .lookup { display: none; }
 }
+
+/* R56 pause notice: a plain band above the page title */
+.r56-paused { background: #FBF3DC; border-bottom: 1px solid #C9A227; color: #0E1A2B; }
+.r56-paused p { margin: 0; padding: 16px 0; max-width: 90ch; font-size: 15px; line-height: 1.5; }
+.r56-paused a { color: inherit; text-decoration: underline; }

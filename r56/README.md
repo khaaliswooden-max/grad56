@@ -1,5 +1,7 @@
 # R56: the Rural America benchmark
 
+**Paused December 30, 2026.** R56 scores vendors, and its owner also owns RuralSim, which builds paid tools for the same counties. No new data, scores, verified claims or published replies until someone independent runs it. Corrections continue. Nothing published is removed.
+
 R56 measures how the vendors that serve rural America perform in the places they serve: the place (context), what was delivered (performance), and what was promised (commitments), on one county grain and one time axis. It is the measurement layer of GRAD's Rural Ontology. The method is in [METHOD.md](METHOD.md); every source is in [sources.yaml](sources.yaml).
 
 The public layer is computed for every U.S. county. Adoption and sales work is focused on rural Texas.
